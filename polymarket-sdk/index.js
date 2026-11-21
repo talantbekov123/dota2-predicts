@@ -12,10 +12,12 @@ const { config, hasTradingCreds } = require('./config');
 const markets = require('./markets');
 const prices = require('./prices');
 const orders = require('./orders');
+const { createTradingClient } = require('./trading');
 
 module.exports = {
   config,
   hasTradingCreds,
+  createTradingClient,
   ...markets,
   ...prices,
   ...orders,

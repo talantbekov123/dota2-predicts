@@ -102,10 +102,36 @@ async function getMarketPrices(parsedMarket) {
   return rows;
 }
 
+/**
+ * Polymarket price (0–1) → bookmaker-style decimal odds.
+ * buy 0.40 → ~2.50
+ * @param {number|null|undefined} price
+ */
+function toDecimalOdds(price) {
+  const p = Number(price);
+  if (!Number.isFinite(p) || p <= 0) return null;
+  return Number((1 / p).toFixed(3));
+}
+
+/**
+ * Attach decimal odds to getMarketPrices rows.
+ * @param {Array<{ name: string, buy: number|null, sell: number|null }>} rows
+ */
+function withDecimalOdds(rows) {
+  return (rows || []).map((row) => ({
+    ...row,
+    buyOdds: toDecimalOdds(row.buy),
+    sellOdds: toDecimalOdds(row.sell),
+    impliedProb: row.buy != null ? Number(row.buy) : null,
+  }));
+}
+
 module.exports = {
   getPrice,
   getMidpoint,
   getOrderBook,
   getLastTradePrice,
   getMarketPrices,
+  toDecimalOdds,
+  withDecimalOdds,
 };

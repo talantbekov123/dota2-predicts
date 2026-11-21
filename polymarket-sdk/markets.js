@@ -69,18 +69,102 @@ async function getMarket(idOrSlug) {
 
 /**
  * List events (group of related markets).
- * @param {{ limit?: number, offset?: number, active?: boolean, closed?: boolean, slug?: string }} [params]
+ * @param {{
+ *   limit?: number,
+ *   offset?: number,
+ *   active?: boolean,
+ *   closed?: boolean,
+ *   slug?: string,
+ *   id?: number|string,
+ *   tag_id?: number|string,
+ *   tag_slug?: string,
+ *   order?: string,
+ *   ascending?: boolean,
+ *   end_date_min?: string,
+ *   end_date_max?: string,
+ *   start_date_min?: string,
+ *   start_date_max?: string,
+ * }} [params]
  */
 async function listEvents(params = {}) {
   return gamma('/events', {
     query: {
       limit: params.limit ?? 20,
       offset: params.offset ?? 0,
+      id: params.id,
       active: params.active,
       closed: params.closed,
       slug: params.slug,
+      tag_id: params.tag_id,
+      tag_slug: params.tag_slug,
+      order: params.order,
+      ascending: params.ascending,
+      end_date_min: params.end_date_min,
+      end_date_max: params.end_date_max,
+      start_date_min: params.start_date_min,
+      start_date_max: params.start_date_max,
     },
   });
+}
+
+/**
+ * Open / soon Dota 2 events on Polymarket.
+ *
+ * Prefer Gamma tag `dota-2`, then keep events that still have open markets.
+ * Optional `withinHours` keeps events whose endDate is within that window
+ * (ongoing + starting soon). Pass null to skip the time filter.
+ *
+ * @param {{ limit?: number, withinHours?: number|null, query?: string }} [opts]
+ */
+async function listOpenDotaEvents(opts = {}) {
+  const limit = opts.limit ?? 30;
+  const withinHours = opts.withinHours === undefined ? 24 : opts.withinHours;
+  const now = Date.now();
+  const maxTs =
+    withinHours == null ? null : now + withinHours * 60 * 60 * 1000;
+
+  let events = await listEvents({
+    tag_slug: 'dota-2',
+    active: true,
+    closed: false,
+    limit,
+    order: 'endDate',
+    ascending: true,
+  });
+
+  // Fallback: public search (often fresher for live BLAST / DL matches)
+  if (!Array.isArray(events) || events.length === 0) {
+    const hits = await searchMarkets(opts.query || 'dota 2', { limit });
+    events = hits?.events || [];
+  }
+
+  const open = [];
+  for (const event of events) {
+    const markets = (event.markets || []).filter((m) => m && m.closed !== true);
+    if (!markets.length) continue;
+
+    const endTs = event.endDate ? Date.parse(event.endDate) : NaN;
+    if (maxTs != null && Number.isFinite(endTs) && endTs > maxTs) continue;
+    // drop clearly stale ends far in the past (> 6h ago)
+    if (Number.isFinite(endTs) && endTs < now - 6 * 60 * 60 * 1000) continue;
+
+    open.push({
+      id: event.id,
+      title: event.title,
+      slug: event.slug,
+      startDate: event.startDate || null,
+      endDate: event.endDate || null,
+      markets: markets.map((m) => ({
+        id: m.id,
+        question: m.question,
+        slug: m.slug,
+        endDate: m.endDate || null,
+        closed: Boolean(m.closed),
+      })),
+    });
+  }
+
+  return open;
 }
 
 /**
@@ -143,5 +227,6 @@ module.exports = {
   listMarkets,
   getMarket,
   listEvents,
+  listOpenDotaEvents,
   parseMarketTokens,
 };

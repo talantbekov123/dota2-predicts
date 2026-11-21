@@ -163,13 +163,26 @@ async function getTournamentHeroWinrates(leagueIds, options = {}) {
 (async () => {
   // Заполни массив нужными лигами — кэш общий для всех
   const leagueIds = [
-    // 19785, // EWC 2026
-    // 20009, // 1win essence
-    // 19719, // International 2026
-    // 20279, // PGL Wallachia 2026 Season 9"
-    // 19102, // BLAST SLAM VIII
-    20359, // DreamLeague Season 30 Qualifiers 
-    19944, // EPL Masters 2026
+    19719, // The International 2026
+    20279, // PGL Wallachia 2026 Season 9
+    19543, // PGL Wallachia Season 8
+    19435, // PGL Wallachia Season 7
+    19102, // BLAST SLAM VIII
+    19101, // BLAST SLAM VII
+    19099, // BLAST SLAM VI
+    19696, // DreamLeague Season 29
+    19269, // DreamLeague Season 28
+    19290, // DreamLeague Division 2 Season 3
+    19785, // Esports World Cup 2026
+    20009, // 1win Essence II
+    19656, // 1win Essence I
+    19917, // Games of the Future 2026
+    19255, // PREMIER SERIES
+    19575, // ESL Challenger China Season 2
+    19422, // ESL One Birmingham 2026
+    19239, // FISSURE Universe: Episode 8
+    // 20359, // DreamLeague Season 30 Qualifiers
+    // 19944, // EPL Masters 2026
   ];
 
   const winrates = await getTournamentHeroWinrates(leagueIds);

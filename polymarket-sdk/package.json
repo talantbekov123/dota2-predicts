@@ -1,0 +1,15 @@
+{
+  "name": "polymarket-sdk",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Polymarket markets, prices, and (later) bets for dota2-prediction",
+  "main": "index.js",
+  "scripts": {
+    "create-api-key": "node create-api-key.js",
+    "example": "node example.js"
+  },
+  "dependencies": {
+    "@ethersproject/wallet": "^5.8.0",
+    "@polymarket/clob-client": "^4.22.8"
+  }
+}

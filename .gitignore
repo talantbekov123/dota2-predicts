@@ -5,3 +5,11 @@ matches-cache.json
 matches-slim.json
 matches-short.json
 
+# Secrets
+.env
+**/.env
+
+# Dependencies
+node_modules/
+**/node_modules/
+

@@ -19,6 +19,8 @@ const MAX_PRICE_AGE_SEC = 90;
 const START_BANK = 100;
 const STAKE_FRAC = 0.1;
 const FEE = 0.5;
+const CLOCK_PATH = path.join(DATA, "clock-calibration.json");
+const SENSITIVITY_SHIFTS = [8, 10, 12, 14, 15, 16, 17, 18, 20];
 
 const EXTRA_ALIASES = {
   "L1GA TEAM": "Huligani",
@@ -103,6 +105,26 @@ function goldAt(arr, minute) {
   return Number(arr[minute]);
 }
 
+function pauseMinutesBefore(map, minute) {
+  let seconds = 0;
+  for (const pause of map.pauses) if (pause.time < minute * 60) seconds += pause.duration;
+  return seconds / 60;
+}
+
+// Wall-clock time at which a game minute is known to the market.
+function wallMs(map, minute, shiftMin) {
+  return (map.startTime + (minute + pauseMinutesBefore(map, minute) + shiftMin) * 60) * 1000;
+}
+
+function loadClock() {
+  if (!fs.existsSync(CLOCK_PATH)) {
+    throw new Error("data/clock-calibration.json is missing. Run: node calibrate-clock.js");
+  }
+  const clock = JSON.parse(fs.readFileSync(CLOCK_PATH, "utf8"));
+  if (!(clock.defaultShiftMin > 0)) throw new Error("clock-calibration.json has no valid defaultShiftMin");
+  return clock;
+}
+
 function firstLead(arr) {
   for (let minute = MIN_MINUTE; minute <= MAX_MINUTE; minute += 1) {
     const gold = goldAt(arr, minute);
@@ -140,6 +162,7 @@ function loadMaps() {
         radiant: detail.radiant_name,
         dire: detail.dire_name,
         gold: detail.radiant_gold_adv || [],
+        pauses: detail.pauses || [],
         fixtureId: series.fixtureId,
         p1Name: fixture?.participant1Name || null,
         p2Name: fixture?.participant2Name || null,
@@ -165,7 +188,7 @@ function sidePoints(map, radiant) {
     .sort((a, b) => Date.parse(a.createdAt) - Date.parse(b.createdAt));
 }
 
-function evaluateMap(map) {
+function evaluateMap(map, shiftMin) {
   const skip = (reason) => ({ bet: null, reason });
   if (map.mapNo > 3) return skip("map_after_3");
   if (!map.fixtureId) return skip("no_fixture");
@@ -185,9 +208,8 @@ function evaluateMap(map) {
   if (later == null) return skip("no_gold_at_check");
   if (lead.leadRadiant ? later <= 0 : later >= 0) return skip("lead_gone_at_t8");
 
-  const startMs = map.startTime * 1000;
-  const checkMs = startMs + (lead.minute + WAIT_AHEAD) * 60 * 1000;
-  const betMs = startMs + betMinute * 60 * 1000;
+  const checkMs = wallMs(map, lead.minute + WAIT_AHEAD, shiftMin);
+  const betMs = wallMs(map, betMinute, shiftMin);
   const quote = liveQuote(sidePoints(map, lead.leadRadiant), betMs, checkMs);
   if (!quote) return skip("no_fresh_price");
   if (quote.price < MIN_ODDS) return skip("odds_below_2");
@@ -204,6 +226,8 @@ function evaluateMap(map) {
       startTime: map.startTime,
       date: new Date(map.startTime * 1000).toISOString().slice(0, 10),
       betTime: new Date(betMs).toISOString(),
+      settleTime: new Date(wallMs(map, map.duration / 60, shiftMin)).toISOString(),
+      clockShiftMin: shiftMin,
       signalMinute: lead.minute,
       checkMinute: lead.minute + WAIT_AHEAD,
       betMinute,
@@ -241,40 +265,52 @@ function unitResult(bets) {
   };
 }
 
-function simulateBank(bets) {
-  let bank = START_BANK;
-  let peak = START_BANK;
-  let minBank = START_BANK;
+// Bets settle only when their map ends, so a stake never uses a result that is not known yet.
+// A bet with `legs` is a rollover ticket and pays the fee once per leg.
+function simulate(bets, stakeFor, feePerBet = FEE, startBank = START_BANK) {
+  let bank = startBank;
+  let peak = startBank;
+  let minBank = startBank;
   let maxDdPct = 0;
   let fees = 0;
   let skippedBank = 0;
   let loseStreak = 0;
   let maxLoseStreak = 0;
+  let open = [];
   const path = [];
+  const settled = [];
+
+  const settleUntil = (ms) => {
+    open.sort((x, y) => x.settleMs - y.settleMs);
+    while (open.length && open[0].settleMs <= ms) {
+      const { bet, stake, step } = open.shift();
+      bank += bet.won ? stake * (bet.odds - 1) : -stake;
+      loseStreak = bet.won ? 0 : loseStreak + 1;
+      maxLoseStreak = Math.max(maxLoseStreak, loseStreak);
+      peak = Math.max(peak, bank);
+      minBank = Math.min(minBank, bank);
+      maxDdPct = Math.max(maxDdPct, (peak - bank) / peak);
+      step.bank = Number(bank.toFixed(2));
+      settled.push(step);
+    }
+  };
 
   for (const bet of bets) {
-    const stake = bank * STAKE_FRAC;
-    if (stake <= 0 || stake + FEE > bank) {
+    settleUntil(Date.parse(bet.betTime));
+    const stake = stakeFor(bank);
+    const fee = feePerBet * (bet.legs?.length || 1);
+    const available = bank - open.reduce((sum, item) => sum + item.stake, 0);
+    if (stake <= 0 || stake + fee > available) {
       skippedBank += 1;
       continue;
     }
     const before = bank;
-    bank -= FEE;
-    fees += FEE;
-    if (bet.won) {
-      bank += stake * (bet.odds - 1);
-      loseStreak = 0;
-    } else {
-      bank -= stake;
-      loseStreak += 1;
-      maxLoseStreak = Math.max(maxLoseStreak, loseStreak);
-    }
-    peak = Math.max(peak, bank);
-    minBank = Math.min(minBank, bank);
-    maxDdPct = Math.max(maxDdPct, peak ? (peak - bank) / peak : 0);
-    path.push({
+    bank -= fee;
+    fees += fee;
+    const step = {
       n: path.length + 1,
       date: bet.date,
+      settleTime: bet.settleTime,
       tournament: bet.tournament,
       matchId: bet.matchId,
       mapNo: bet.mapNo,
@@ -283,16 +319,20 @@ function simulateBank(bets) {
       odds: Number(bet.odds.toFixed(3)),
       won: bet.won,
       stake: Number(stake.toFixed(2)),
-      fee: FEE,
+      fee,
+      openBets: open.length,
       bankBefore: Number(before.toFixed(2)),
-      bank: Number(bank.toFixed(2)),
-    });
+      bank: null,
+    };
+    path.push(step);
+    open.push({ bet, stake, step, settleMs: Date.parse(bet.settleTime) });
   }
+  settleUntil(Infinity);
 
   return {
-    start: START_BANK,
+    start: startBank,
     end: Number(bank.toFixed(2)),
-    profit: Number((bank - START_BANK).toFixed(2)),
+    profit: Number((bank - startBank).toFixed(2)),
     bets: path.length,
     skippedBank,
     wins: path.filter((p) => p.won).length,
@@ -303,65 +343,51 @@ function simulateBank(bets) {
     maxDdPct: Number((maxDdPct * 100).toFixed(1)),
     maxLoseStreak,
     path,
+    settled,
   };
 }
 
-function simulateFlat(bets, stake) {
-  let bank = START_BANK;
-  let minBank = START_BANK;
-  const path = [];
-  for (const bet of bets) {
-    if (stake + FEE > bank) break;
-    bank -= FEE;
-    if (bet.won) bank += stake * (bet.odds - 1);
-    else bank -= stake;
-    minBank = Math.min(minBank, bank);
-    path.push(bank);
-  }
-  return {
-    stake,
-    end: Number(bank.toFixed(2)),
-    minBank: Number(minBank.toFixed(2)),
-    bets: path.length,
-  };
-}
-
-function simulateCapped(bets, cap) {
-  let bank = START_BANK;
-  let minBank = START_BANK;
-  let peak = START_BANK;
-  let maxDdPct = 0;
-  for (const bet of bets) {
-    const stake = Math.min(bank * STAKE_FRAC, cap);
-    if (stake + FEE > bank) break;
-    bank -= FEE;
-    if (bet.won) bank += stake * (bet.odds - 1);
-    else bank -= stake;
-    peak = Math.max(peak, bank);
-    minBank = Math.min(minBank, bank);
-    maxDdPct = Math.max(maxDdPct, peak ? (peak - bank) / peak : 0);
-  }
-  return {
-    cap,
-    end: Number(bank.toFixed(2)),
-    minBank: Number(minBank.toFixed(2)),
-    maxDdPct: Number((maxDdPct * 100).toFixed(1)),
-  };
-}
-
-function main() {
-  const maps = loadMaps();
+function collectBets(maps, shiftFor) {
   const skips = {};
   const bets = [];
   for (const map of maps) {
-    const result = evaluateMap(map);
+    const result = evaluateMap(map, shiftFor(map));
     skips[result.reason] = (skips[result.reason] || 0) + 1;
     if (result.bet) bets.push(result.bet);
   }
   bets.sort((a, b) => Date.parse(a.betTime) - Date.parse(b.betTime) || a.matchId - b.matchId);
+  return { bets, skips };
+}
 
+function roiMargin95(bets) {
+  if (bets.length < 2) return null;
+  const returns = bets.map((bet) => (bet.won ? bet.odds - 1 : -1));
+  const mean = returns.reduce((s, r) => s + r, 0) / returns.length;
+  const variance = returns.reduce((s, r) => s + (r - mean) ** 2, 0) / (returns.length - 1);
+  return Number((196 * Math.sqrt(variance / returns.length)).toFixed(1));
+}
+
+function main() {
+  const maps = loadMaps();
+  const clock = loadClock();
+  const { bets, skips } = collectBets(maps, (map) => clock.shiftByMatch[map.matchId] ?? clock.defaultShiftMin);
   const units = unitResult(bets);
-  const bank = simulateBank(bets);
+  const tenPercent = (bank) => bank * STAKE_FRAC;
+  const bank = simulate(bets, tenPercent);
+  const flat = simulate(bets, () => 10);
+  const capped = simulate(bets, (value) => Math.min(value * STAKE_FRAC, 100));
+  const sensitivity = SENSITIVITY_SHIFTS.map((shift) => {
+    const run = collectBets(maps, () => shift).bets;
+    const unit = unitResult(run);
+    return {
+      shiftMin: shift,
+      bets: unit.bets,
+      hitRate: Number((unit.hitRate * 100).toFixed(1)),
+      roi: Number((unit.roi * 100).toFixed(1)),
+      roiMargin95: roiMargin95(run),
+      bank10pctEnd: simulate(run, tenPercent).end,
+    };
+  });
   const byTournament = {};
   for (const bet of bets) {
     byTournament[bet.tournament] ||= { bets: 0, wins: 0, profit: 0, odds: 0 };
@@ -383,8 +409,8 @@ function main() {
   }
 
   const monthly = {};
-  for (const step of bank.path) {
-    const month = step.date.slice(0, 7);
+  for (const step of bank.settled) {
+    const month = step.settleTime.slice(0, 7);
     monthly[month] ||= { bets: 0, wins: 0, end: step.bank };
     monthly[month].bets += 1;
     if (step.won) monthly[month].wins += 1;
@@ -407,6 +433,12 @@ function main() {
       mapsWithMapWinnerOdds: mapsWithMapOdds,
       mapsWithFixture: maps.filter((m) => m.fixtureId).length,
     },
+    clock: {
+      defaultShiftMin: clock.defaultShiftMin,
+      pooledPeakMin: clock.pooledPeakMin,
+      betsWithFittedShift: bets.filter((bet) => clock.shiftByMatch[bet.matchId] != null).length,
+      sensitivity,
+    },
     skips,
     unit: {
       bets: units.bets,
@@ -416,6 +448,7 @@ function main() {
       avgOdds: Number(units.avgOdds.toFixed(2)),
       profit: Number(units.profit.toFixed(2)),
       roi: Number((units.roi * 100).toFixed(1)),
+      roiMargin95: roiMargin95(bets),
     },
     bank10pct: {
       start: bank.start,
@@ -432,8 +465,8 @@ function main() {
       skippedBank: bank.skippedBank,
     },
     otherBanks: {
-      flat10: simulateFlat(bets, 10),
-      pct10Cap100: simulateCapped(bets, 100),
+      flat10: { stake: 10, end: flat.end, minBank: flat.minBank, bets: flat.bets },
+      pct10Cap100: { cap: 100, end: capped.end, minBank: capped.minBank, maxDdPct: capped.maxDdPct },
     },
     byTournament,
     monthly,
@@ -446,4 +479,6 @@ function main() {
   console.log(JSON.stringify(summary, null, 2));
 }
 
-main();
+if (require.main === module) main();
+
+module.exports = { namesMatch, loadMaps, sidePoints, pauseMinutesBefore, wallMs, evaluateMap, simulate };

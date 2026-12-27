@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-26T23:00:15.690Z",
+  "generatedAt": "2026-12-27T06:19:40.299Z",
   "source": "oddspapi",
   "bookmaker": "pinnacle+30",
   "window": {
     "from": "2026-01-01T00:00:00.000Z",
-    "to": "2026-12-21T16:05:52.000Z"
+    "to": "2026-12-28T17:56:07.000Z"
   },
-  "downloadedMaps": 5445,
-  "downloadedSeries": 2538,
-  "oddspapiFixturesInWindow": 2822,
-  "matchedSeries": 1699,
-  "seriesWithHistoricalOdds": 1150,
-  "seriesWithMapOdds": 906,
-  "mapsWithMapWinnerOdds": 2037,
+  "downloadedMaps": 5657,
+  "downloadedSeries": 2627,
+  "oddspapiFixturesInWindow": 2930,
+  "matchedSeries": 1783,
+  "seriesWithHistoricalOdds": 1166,
+  "seriesWithMapOdds": 922,
+  "mapsWithMapWinnerOdds": 2075,
   "mapsWithSeriesOddsOnly": 481,
-  "mapsWithNoFixture": 1760,
-  "mapsWithFixtureNoHistory": 1167,
+  "mapsWithNoFixture": 1770,
+  "mapsWithFixtureNoHistory": 1331,
   "byTournament": {
     "ESL Challenger China Season 2": {
       "series": 31,
@@ -290,12 +290,12 @@
       "mapsWithMapWinnerOdds": 119
     },
     "EPL Masters II-IV": {
-      "series": 203,
-      "maps": 439,
-      "matchedSeries": 134,
-      "seriesWithHistoricalOdds": 56,
-      "seriesWithMapOdds": 56,
-      "mapsWithMapWinnerOdds": 122
+      "series": 229,
+      "maps": 499,
+      "matchedSeries": 157,
+      "seriesWithHistoricalOdds": 72,
+      "seriesWithMapOdds": 72,
+      "mapsWithMapWinnerOdds": 160
     },
     "NEXUS SERIES I": {
       "series": 11,
@@ -394,25 +394,33 @@
       "mapsWithMapWinnerOdds": 202
     },
     "PREMIER SERIES 2": {
-      "series": 20,
-      "maps": 45,
-      "matchedSeries": 16,
+      "series": 46,
+      "maps": 106,
+      "matchedSeries": 40,
       "seriesWithHistoricalOdds": 6,
       "seriesWithMapOdds": 6,
       "mapsWithMapWinnerOdds": 15
     },
     "IESF World Esports Championship 2026": {
-      "series": 37,
-      "maps": 45,
-      "matchedSeries": 36,
+      "series": 38,
+      "maps": 47,
+      "matchedSeries": 37,
       "seriesWithHistoricalOdds": 0,
       "seriesWithMapOdds": 0,
       "mapsWithMapWinnerOdds": 0
     },
     "1win Streamers League #4": {
-      "series": 9,
-      "maps": 20,
-      "matchedSeries": 8,
+      "series": 19,
+      "maps": 46,
+      "matchedSeries": 18,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "WINLINE Star Series Season 5": {
+      "series": 26,
+      "maps": 63,
+      "matchedSeries": 26,
       "seriesWithHistoricalOdds": 0,
       "seriesWithMapOdds": 0,
       "mapsWithMapWinnerOdds": 0

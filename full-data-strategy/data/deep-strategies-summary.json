@@ -1,0 +1,394 @@
+{
+  "slow-lead": {
+    "unit": {
+      "bets": 175,
+      "wins": 130,
+      "hitRate": 74.3,
+      "avgOdds": 1.604,
+      "roi": 15.4,
+      "profit": 26.93,
+      "margin95": 11.5
+    },
+    "train": {
+      "bets": 93,
+      "wins": 69,
+      "hitRate": 74.2,
+      "avgOdds": 1.589,
+      "roi": 14.3,
+      "profit": 13.28,
+      "margin95": 15.6
+    },
+    "test": {
+      "bets": 82,
+      "wins": 61,
+      "hitRate": 74.4,
+      "avgOdds": 1.62,
+      "roi": 16.7,
+      "profit": 13.66,
+      "margin95": 17.0
+    },
+    "late90": {
+      "bets": 107,
+      "wins": 77,
+      "hitRate": 72.0,
+      "avgOdds": 1.623,
+      "roi": 10.5,
+      "profit": 11.2,
+      "margin95": 15.0
+    },
+    "bank10": {
+      "start": 1000.0,
+      "end": 8942.13,
+      "bankRoi": 794.2,
+      "bets": 175,
+      "skipped": 0,
+      "maxDdPct": 38.2,
+      "minBank": 823.01
+    },
+    "bank20": {
+      "start": 1000.0,
+      "end": 32438.48,
+      "bankRoi": 3143.8,
+      "bets": 175,
+      "skipped": 0,
+      "maxDdPct": 65.2,
+      "minBank": 605.36
+    }
+  },
+  "slow-rax": {
+    "unit": {
+      "bets": 217,
+      "wins": 164,
+      "hitRate": 75.6,
+      "avgOdds": 1.556,
+      "roi": 14.0,
+      "profit": 30.28,
+      "margin95": 9.9
+    },
+    "train": {
+      "bets": 125,
+      "wins": 95,
+      "hitRate": 76.0,
+      "avgOdds": 1.532,
+      "roi": 12.8,
+      "profit": 16.03,
+      "margin95": 12.8
+    },
+    "test": {
+      "bets": 92,
+      "wins": 69,
+      "hitRate": 75.0,
+      "avgOdds": 1.588,
+      "roi": 15.5,
+      "profit": 14.25,
+      "margin95": 15.7
+    },
+    "late90": {
+      "bets": 132,
+      "wins": 99,
+      "hitRate": 75.0,
+      "avgOdds": 1.58,
+      "roi": 12.7,
+      "profit": 16.71,
+      "margin95": 13.0
+    },
+    "bank10": {
+      "start": 1000.0,
+      "end": 11688.9,
+      "bankRoi": 1068.9,
+      "bets": 217,
+      "skipped": 0,
+      "maxDdPct": 40.5,
+      "minBank": 945.68
+    },
+    "bank20": {
+      "start": 1000.0,
+      "end": 48914.36,
+      "bankRoi": 4791.4,
+      "bets": 217,
+      "skipped": 0,
+      "maxDdPct": 67.7,
+      "minBank": 892.35
+    }
+  },
+  "weaker-rax": {
+    "unit": {
+      "bets": 162,
+      "wins": 123,
+      "hitRate": 75.9,
+      "avgOdds": 1.565,
+      "roi": 16.3,
+      "profit": 26.46,
+      "margin95": 11.6
+    },
+    "train": {
+      "bets": 90,
+      "wins": 68,
+      "hitRate": 75.6,
+      "avgOdds": 1.555,
+      "roi": 14.4,
+      "profit": 12.92,
+      "margin95": 15.4
+    },
+    "test": {
+      "bets": 72,
+      "wins": 55,
+      "hitRate": 76.4,
+      "avgOdds": 1.577,
+      "roi": 18.8,
+      "profit": 13.54,
+      "margin95": 17.5
+    },
+    "late90": {
+      "bets": 103,
+      "wins": 76,
+      "hitRate": 73.8,
+      "avgOdds": 1.594,
+      "roi": 15.1,
+      "profit": 15.5,
+      "margin95": 14.9
+    },
+    "bank10": {
+      "start": 1000.0,
+      "end": 9121.39,
+      "bankRoi": 812.1,
+      "bets": 162,
+      "skipped": 0,
+      "maxDdPct": 33.8,
+      "minBank": 899.5
+    },
+    "bank20": {
+      "start": 1000.0,
+      "end": 37945.26,
+      "bankRoi": 3694.5,
+      "bets": 162,
+      "skipped": 0,
+      "maxDdPct": 60.9,
+      "minBank": 799.5
+    }
+  },
+  "weaker30-rax-gold": {
+    "unit": {
+      "bets": 260,
+      "wins": 195,
+      "hitRate": 75.0,
+      "avgOdds": 1.554,
+      "roi": 13.9,
+      "profit": 36.15,
+      "margin95": 9.0
+    },
+    "train": {
+      "bets": 148,
+      "wins": 111,
+      "hitRate": 75.0,
+      "avgOdds": 1.545,
+      "roi": 12.5,
+      "profit": 18.51,
+      "margin95": 11.9
+    },
+    "test": {
+      "bets": 112,
+      "wins": 84,
+      "hitRate": 75.0,
+      "avgOdds": 1.565,
+      "roi": 15.7,
+      "profit": 17.64,
+      "margin95": 13.9
+    },
+    "late90": {
+      "bets": 164,
+      "wins": 119,
+      "hitRate": 72.6,
+      "avgOdds": 1.562,
+      "roi": 10.0,
+      "profit": 16.47,
+      "margin95": 11.5
+    },
+    "bank10": {
+      "start": 1000.0,
+      "end": 18729.2,
+      "bankRoi": 1772.9,
+      "bets": 260,
+      "skipped": 0,
+      "maxDdPct": 40.2,
+      "minBank": 945.18
+    },
+    "bank20": {
+      "start": 1000.0,
+      "end": 94007.86,
+      "bankRoi": 9300.8,
+      "bets": 260,
+      "skipped": 0,
+      "maxDdPct": 70.2,
+      "minBank": 891.85
+    }
+  },
+  "vol-gap30": {
+    "unit": {
+      "bets": 225,
+      "wins": 156,
+      "hitRate": 69.3,
+      "avgOdds": 1.682,
+      "roi": 13.8,
+      "profit": 31.04,
+      "margin95": 10.8
+    },
+    "train": {
+      "bets": 125,
+      "wins": 84,
+      "hitRate": 67.2,
+      "avgOdds": 1.664,
+      "roi": 9.2,
+      "profit": 11.49,
+      "margin95": 14.3
+    },
+    "test": {
+      "bets": 100,
+      "wins": 72,
+      "hitRate": 72.0,
+      "avgOdds": 1.704,
+      "roi": 19.5,
+      "profit": 19.54,
+      "margin95": 16.4
+    },
+    "late90": {
+      "bets": 141,
+      "wins": 91,
+      "hitRate": 64.5,
+      "avgOdds": 1.743,
+      "roi": 5.7,
+      "profit": 8.01,
+      "margin95": 14.2
+    },
+    "bank10": {
+      "start": 1000.0,
+      "end": 10427.56,
+      "bankRoi": 942.8,
+      "bets": 225,
+      "skipped": 0,
+      "maxDdPct": 53.5,
+      "minBank": 940.54
+    },
+    "bank20": {
+      "start": 1000.0,
+      "end": 26439.45,
+      "bankRoi": 2543.9,
+      "bets": 225,
+      "skipped": 0,
+      "maxDdPct": 83.5,
+      "minBank": 795.16
+    }
+  },
+  "train-picked": {
+    "unit": {
+      "bets": 153,
+      "wins": 121,
+      "hitRate": 79.1,
+      "avgOdds": 1.53,
+      "roi": 17.9,
+      "profit": 27.46,
+      "margin95": 11.5
+    },
+    "train": {
+      "bets": 85,
+      "wins": 68,
+      "hitRate": 80.0,
+      "avgOdds": 1.515,
+      "roi": 17.6,
+      "profit": 14.98,
+      "margin95": 15.3
+    },
+    "test": {
+      "bets": 68,
+      "wins": 53,
+      "hitRate": 77.9,
+      "avgOdds": 1.547,
+      "roi": 18.3,
+      "profit": 12.47,
+      "margin95": 17.6
+    },
+    "late90": {
+      "bets": 93,
+      "wins": 72,
+      "hitRate": 77.4,
+      "avgOdds": 1.558,
+      "roi": 16.0,
+      "profit": 14.85,
+      "margin95": 15.2
+    },
+    "bank10": {
+      "start": 1000.0,
+      "end": 10774.64,
+      "bankRoi": 977.5,
+      "bets": 153,
+      "skipped": 0,
+      "maxDdPct": 26.2,
+      "minBank": 945.68
+    },
+    "bank20": {
+      "start": 1000.0,
+      "end": 60074.35,
+      "bankRoi": 5907.4,
+      "bets": 153,
+      "skipped": 0,
+      "maxDdPct": 48.4,
+      "minBank": 892.35
+    }
+  },
+  "slow-rax-gold": {
+    "unit": {
+      "bets": 241,
+      "wins": 179,
+      "hitRate": 74.3,
+      "avgOdds": 1.549,
+      "roi": 11.8,
+      "profit": 28.34,
+      "margin95": 9.4
+    },
+    "train": {
+      "bets": 139,
+      "wins": 104,
+      "hitRate": 74.8,
+      "avgOdds": 1.528,
+      "roi": 11.0,
+      "profit": 15.3,
+      "margin95": 12.1
+    },
+    "test": {
+      "bets": 102,
+      "wins": 75,
+      "hitRate": 73.5,
+      "avgOdds": 1.577,
+      "roi": 12.8,
+      "profit": 13.03,
+      "margin95": 14.7
+    },
+    "late90": {
+      "bets": 152,
+      "wins": 112,
+      "hitRate": 73.7,
+      "avgOdds": 1.559,
+      "roi": 9.4,
+      "profit": 14.32,
+      "margin95": 11.9
+    },
+    "bank10": {
+      "start": 1000.0,
+      "end": 8799.61,
+      "bankRoi": 780.0,
+      "bets": 241,
+      "skipped": 0,
+      "maxDdPct": 38.4,
+      "minBank": 944.21
+    },
+    "bank20": {
+      "start": 1000.0,
+      "end": 22833.37,
+      "bankRoi": 2183.3,
+      "bets": 241,
+      "skipped": 0,
+      "maxDdPct": 66.7,
+      "minBank": 723.84
+    }
+  }
+}

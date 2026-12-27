@@ -1,0 +1,8227 @@
+{
+  "generatedAt": "2026-12-27T14:15:11.268547+00:00",
+  "sample": {
+    "mapsWithPrices": 1971,
+    "months": [
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "split": "2026-09",
+    "note": "Train = months before 2026-09. Test = Sep-Dec. Walk-forward bets a month only after earlier months selected the rule."
+  },
+  "namedRules": 1394,
+  "scored": 1423,
+  "holdoutOk": [
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 50,
+        "wins": 39,
+        "hitRate": 78.0,
+        "avgOdds": 1.622,
+        "roi": 24.9,
+        "profit": 12.43,
+        "margin95": 21.9
+      },
+      "train": {
+        "bets": 26,
+        "wins": 20,
+        "hitRate": 76.9,
+        "avgOdds": 1.628,
+        "roi": 25.0,
+        "profit": 6.51,
+        "margin95": 30.5
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.617,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.4
+      },
+      "late90": {
+        "bets": 33,
+        "wins": 23,
+        "hitRate": 69.7,
+        "avgOdds": 1.696,
+        "roi": 11.0,
+        "profit": 3.64,
+        "margin95": 28.5
+      },
+      "zTrain": 1.61,
+      "zAll": 2.23
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 63,
+        "wins": 49,
+        "hitRate": 77.8,
+        "avgOdds": 1.635,
+        "roi": 24.8,
+        "profit": 15.63,
+        "margin95": 19.7
+      },
+      "train": {
+        "bets": 33,
+        "wins": 25,
+        "hitRate": 75.8,
+        "avgOdds": 1.644,
+        "roi": 22.5,
+        "profit": 7.42,
+        "margin95": 27.4
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.625,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.3
+      },
+      "late90": {
+        "bets": 40,
+        "wins": 27,
+        "hitRate": 67.5,
+        "avgOdds": 1.69,
+        "roi": 6.9,
+        "profit": 2.74,
+        "margin95": 25.7
+      },
+      "zTrain": 1.61,
+      "zAll": 2.47
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 62,
+        "wins": 48,
+        "hitRate": 77.4,
+        "avgOdds": 1.609,
+        "roi": 22.2,
+        "profit": 13.76,
+        "margin95": 19.4
+      },
+      "train": {
+        "bets": 32,
+        "wins": 24,
+        "hitRate": 75.0,
+        "avgOdds": 1.606,
+        "roi": 17.4,
+        "profit": 5.55,
+        "margin95": 27.0
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.612,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.0
+      },
+      "late90": {
+        "bets": 38,
+        "wins": 26,
+        "hitRate": 68.4,
+        "avgOdds": 1.644,
+        "roi": 6.5,
+        "profit": 2.48,
+        "margin95": 25.5
+      },
+      "zTrain": 1.26,
+      "zAll": 2.24
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 49,
+        "wins": 38,
+        "hitRate": 77.6,
+        "avgOdds": 1.589,
+        "roi": 21.6,
+        "profit": 10.56,
+        "margin95": 21.5
+      },
+      "train": {
+        "bets": 25,
+        "wins": 19,
+        "hitRate": 76.0,
+        "avgOdds": 1.578,
+        "roi": 18.5,
+        "profit": 4.64,
+        "margin95": 29.8
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.6,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.0
+      },
+      "late90": {
+        "bets": 31,
+        "wins": 22,
+        "hitRate": 71.0,
+        "avgOdds": 1.64,
+        "roi": 10.9,
+        "profit": 3.38,
+        "margin95": 28.2
+      },
+      "zTrain": 1.22,
+      "zAll": 1.97
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 115,
+        "wins": 85,
+        "hitRate": 73.9,
+        "avgOdds": 1.644,
+        "roi": 19.5,
+        "profit": 22.44,
+        "margin95": 14.7
+      },
+      "train": {
+        "bets": 57,
+        "wins": 41,
+        "hitRate": 71.9,
+        "avgOdds": 1.658,
+        "roi": 16.6,
+        "profit": 9.45,
+        "margin95": 21.1
+      },
+      "test": {
+        "bets": 58,
+        "wins": 44,
+        "hitRate": 75.9,
+        "avgOdds": 1.63,
+        "roi": 22.4,
+        "profit": 12.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 49,
+        "hitRate": 67.1,
+        "avgOdds": 1.674,
+        "roi": 11.0,
+        "profit": 7.99,
+        "margin95": 18.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.61
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 84,
+        "hitRate": 74.3,
+        "avgOdds": 1.624,
+        "roi": 19.0,
+        "profit": 21.48,
+        "margin95": 14.6
+      },
+      "train": {
+        "bets": 56,
+        "wins": 40,
+        "hitRate": 71.4,
+        "avgOdds": 1.628,
+        "roi": 13.4,
+        "profit": 7.49,
+        "margin95": 20.8
+      },
+      "test": {
+        "bets": 57,
+        "wins": 44,
+        "hitRate": 77.2,
+        "avgOdds": 1.619,
+        "roi": 24.5,
+        "profit": 13.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 71,
+        "wins": 48,
+        "hitRate": 67.6,
+        "avgOdds": 1.646,
+        "roi": 9.2,
+        "profit": 6.51,
+        "margin95": 18.7
+      },
+      "zTrain": 1.26,
+      "zAll": 2.56
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 72,
+        "wins": 51,
+        "hitRate": 70.8,
+        "avgOdds": 1.682,
+        "roi": 18.1,
+        "profit": 13.01,
+        "margin95": 19.1
+      },
+      "train": {
+        "bets": 34,
+        "wins": 22,
+        "hitRate": 64.7,
+        "avgOdds": 1.736,
+        "roi": 10.6,
+        "profit": 3.61,
+        "margin95": 28.8
+      },
+      "test": {
+        "bets": 38,
+        "wins": 29,
+        "hitRate": 76.3,
+        "avgOdds": 1.633,
+        "roi": 24.7,
+        "profit": 9.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 45,
+        "wins": 28,
+        "hitRate": 62.2,
+        "avgOdds": 1.705,
+        "roi": 6.5,
+        "profit": 2.92,
+        "margin95": 24.5
+      },
+      "zTrain": 0.72,
+      "zAll": 1.86
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 116,
+        "wins": 84,
+        "hitRate": 72.4,
+        "avgOdds": 1.671,
+        "roi": 18.0,
+        "profit": 20.9,
+        "margin95": 14.9
+      },
+      "train": {
+        "bets": 61,
+        "wins": 42,
+        "hitRate": 68.9,
+        "avgOdds": 1.682,
+        "roi": 12.7,
+        "profit": 7.74,
+        "margin95": 20.7
+      },
+      "test": {
+        "bets": 55,
+        "wins": 42,
+        "hitRate": 76.4,
+        "avgOdds": 1.657,
+        "roi": 23.9,
+        "profit": 13.15,
+        "margin95": 21.4
+      },
+      "late90": {
+        "bets": 75,
+        "wins": 52,
+        "hitRate": 69.3,
+        "avgOdds": 1.705,
+        "roi": 17.6,
+        "profit": 13.17,
+        "margin95": 19.0
+      },
+      "zTrain": 1.2,
+      "zAll": 2.37
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 70,
+        "wins": 50,
+        "hitRate": 71.4,
+        "avgOdds": 1.649,
+        "roi": 17.2,
+        "profit": 12.05,
+        "margin95": 18.9
+      },
+      "train": {
+        "bets": 33,
+        "wins": 21,
+        "hitRate": 63.6,
+        "avgOdds": 1.687,
+        "roi": 5.0,
+        "profit": 1.65,
+        "margin95": 28.3
+      },
+      "test": {
+        "bets": 37,
+        "wins": 29,
+        "hitRate": 78.4,
+        "avgOdds": 1.616,
+        "roi": 28.1,
+        "profit": 10.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 43,
+        "wins": 27,
+        "hitRate": 62.8,
+        "avgOdds": 1.66,
+        "roi": 3.3,
+        "profit": 1.44,
+        "margin95": 24.3
+      },
+      "zTrain": 0.35,
+      "zAll": 1.79
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 82,
+        "hitRate": 72.6,
+        "avgOdds": 1.644,
+        "roi": 16.5,
+        "profit": 18.69,
+        "margin95": 14.8
+      },
+      "train": {
+        "bets": 59,
+        "wins": 40,
+        "hitRate": 67.8,
+        "avgOdds": 1.65,
+        "roi": 7.7,
+        "profit": 4.53,
+        "margin95": 20.6
+      },
+      "test": {
+        "bets": 54,
+        "wins": 42,
+        "hitRate": 77.8,
+        "avgOdds": 1.639,
+        "roi": 26.2,
+        "profit": 14.15,
+        "margin95": 21.3
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 50,
+        "hitRate": 68.5,
+        "avgOdds": 1.662,
+        "roi": 12.4,
+        "profit": 9.05,
+        "margin95": 18.7
+      },
+      "zTrain": 0.73,
+      "zAll": 2.19
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 150,
+        "wins": 109,
+        "hitRate": 72.7,
+        "avgOdds": 1.642,
+        "roi": 15.9,
+        "profit": 23.88,
+        "margin95": 12.8
+      },
+      "train": {
+        "bets": 85,
+        "wins": 60,
+        "hitRate": 70.6,
+        "avgOdds": 1.638,
+        "roi": 11.4,
+        "profit": 9.68,
+        "margin95": 17.0
+      },
+      "test": {
+        "bets": 65,
+        "wins": 49,
+        "hitRate": 75.4,
+        "avgOdds": 1.646,
+        "roi": 21.9,
+        "profit": 14.21,
+        "margin95": 19.5
+      },
+      "late90": {
+        "bets": 96,
+        "wins": 64,
+        "hitRate": 66.7,
+        "avgOdds": 1.675,
+        "roi": 8.7,
+        "profit": 8.39,
+        "margin95": 16.4
+      },
+      "zTrain": 1.31,
+      "zAll": 2.43
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 155,
+        "wins": 111,
+        "hitRate": 71.6,
+        "avgOdds": 1.676,
+        "roi": 15.6,
+        "profit": 24.25,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 88,
+        "wins": 62,
+        "hitRate": 70.5,
+        "avgOdds": 1.676,
+        "roi": 13.5,
+        "profit": 11.88,
+        "margin95": 17.2
+      },
+      "test": {
+        "bets": 67,
+        "wins": 49,
+        "hitRate": 73.1,
+        "avgOdds": 1.676,
+        "roi": 18.5,
+        "profit": 12.37,
+        "margin95": 19.7
+      },
+      "late90": {
+        "bets": 98,
+        "wins": 65,
+        "hitRate": 66.3,
+        "avgOdds": 1.717,
+        "roi": 10.8,
+        "profit": 10.58,
+        "margin95": 16.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.37
+    },
+    {
+      "name": "slow-price lead gold>5000 min 12-30 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 175,
+        "wins": 130,
+        "hitRate": 74.3,
+        "avgOdds": 1.604,
+        "roi": 15.4,
+        "profit": 26.93,
+        "margin95": 11.5
+      },
+      "train": {
+        "bets": 93,
+        "wins": 69,
+        "hitRate": 74.2,
+        "avgOdds": 1.589,
+        "roi": 14.3,
+        "profit": 13.28,
+        "margin95": 15.6
+      },
+      "test": {
+        "bets": 82,
+        "wins": 61,
+        "hitRate": 74.4,
+        "avgOdds": 1.62,
+        "roi": 16.7,
+        "profit": 13.66,
+        "margin95": 17.0
+      },
+      "late90": {
+        "bets": 107,
+        "wins": 77,
+        "hitRate": 72.0,
+        "avgOdds": 1.623,
+        "roi": 10.5,
+        "profit": 11.2,
+        "margin95": 15.0
+      },
+      "zTrain": 1.79,
+      "zAll": 2.62
+    },
+    {
+      "name": "slow-price lead gold>5000 min 18-32 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 185,
+        "wins": 136,
+        "hitRate": 73.5,
+        "avgOdds": 1.632,
+        "roi": 14.9,
+        "profit": 27.56,
+        "margin95": 11.5
+      },
+      "train": {
+        "bets": 101,
+        "wins": 73,
+        "hitRate": 72.3,
+        "avgOdds": 1.626,
+        "roi": 13.1,
+        "profit": 13.24,
+        "margin95": 15.4
+      },
+      "test": {
+        "bets": 84,
+        "wins": 63,
+        "hitRate": 75.0,
+        "avgOdds": 1.64,
+        "roi": 17.1,
+        "profit": 14.33,
+        "margin95": 17.1
+      },
+      "late90": {
+        "bets": 120,
+        "wins": 86,
+        "hitRate": 71.7,
+        "avgOdds": 1.661,
+        "roi": 10.9,
+        "profit": 13.11,
+        "margin95": 14.5
+      },
+      "zTrain": 1.67,
+      "zAll": 2.55
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 149,
+        "wins": 108,
+        "hitRate": 72.5,
+        "avgOdds": 1.614,
+        "roi": 14.8,
+        "profit": 22.01,
+        "margin95": 12.6
+      },
+      "train": {
+        "bets": 80,
+        "wins": 57,
+        "hitRate": 71.2,
+        "avgOdds": 1.599,
+        "roi": 11.1,
+        "profit": 8.91,
+        "margin95": 17.0
+      },
+      "test": {
+        "bets": 69,
+        "wins": 51,
+        "hitRate": 73.9,
+        "avgOdds": 1.63,
+        "roi": 19.0,
+        "profit": 13.11,
+        "margin95": 18.7
+      },
+      "late90": {
+        "bets": 92,
+        "wins": 61,
+        "hitRate": 66.3,
+        "avgOdds": 1.648,
+        "roi": 6.5,
+        "profit": 5.99,
+        "margin95": 16.4
+      },
+      "zTrain": 1.29,
+      "zAll": 2.3
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 152,
+        "wins": 109,
+        "hitRate": 71.7,
+        "avgOdds": 1.636,
+        "roi": 14.6,
+        "profit": 22.13,
+        "margin95": 12.7
+      },
+      "train": {
+        "bets": 81,
+        "wins": 58,
+        "hitRate": 71.6,
+        "avgOdds": 1.621,
+        "roi": 13.4,
+        "profit": 10.86,
+        "margin95": 17.2
+      },
+      "test": {
+        "bets": 71,
+        "wins": 51,
+        "hitRate": 71.8,
+        "avgOdds": 1.653,
+        "roi": 15.9,
+        "profit": 11.27,
+        "margin95": 18.8
+      },
+      "late90": {
+        "bets": 94,
+        "wins": 61,
+        "hitRate": 64.9,
+        "avgOdds": 1.679,
+        "roi": 5.9,
+        "profit": 5.54,
+        "margin95": 16.7
+      },
+      "zTrain": 1.53,
+      "zAll": 2.25
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 10-22 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 60,
+        "wins": 52,
+        "hitRate": 86.7,
+        "avgOdds": 1.322,
+        "roi": 14.1,
+        "profit": 8.48,
+        "margin95": 14.4
+      },
+      "train": {
+        "bets": 28,
+        "wins": 24,
+        "hitRate": 85.7,
+        "avgOdds": 1.302,
+        "roi": 10.7,
+        "profit": 3.01,
+        "margin95": 20.4
+      },
+      "test": {
+        "bets": 32,
+        "wins": 28,
+        "hitRate": 87.5,
+        "avgOdds": 1.34,
+        "roi": 17.1,
+        "profit": 5.47,
+        "margin95": 20.2
+      },
+      "late90": {
+        "bets": 43,
+        "wins": 38,
+        "hitRate": 88.4,
+        "avgOdds": 1.31,
+        "roi": 15.0,
+        "profit": 6.44,
+        "margin95": 16.7
+      },
+      "zTrain": 1.03,
+      "zAll": 1.93
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-25 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 90,
+        "wins": 63,
+        "hitRate": 70.0,
+        "avgOdds": 1.656,
+        "roi": 13.8,
+        "profit": 12.41,
+        "margin95": 16.7
+      },
+      "train": {
+        "bets": 43,
+        "wins": 30,
+        "hitRate": 69.8,
+        "avgOdds": 1.683,
+        "roi": 14.6,
+        "profit": 6.28,
+        "margin95": 24.7
+      },
+      "test": {
+        "bets": 47,
+        "wins": 33,
+        "hitRate": 70.2,
+        "avgOdds": 1.632,
+        "roi": 13.0,
+        "profit": 6.13,
+        "margin95": 22.7
+      },
+      "late90": {
+        "bets": 59,
+        "wins": 37,
+        "hitRate": 62.7,
+        "avgOdds": 1.65,
+        "roi": 1.6,
+        "profit": 0.94,
+        "margin95": 20.6
+      },
+      "zTrain": 1.16,
+      "zAll": 1.61
+    },
+    {
+      "name": "gold-vs-price gap>0.25 min 12-28 odds 1.05-1.6",
+      "family": "gold-price",
+      "all": {
+        "bets": 127,
+        "wins": 97,
+        "hitRate": 76.4,
+        "avgOdds": 1.488,
+        "roi": 13.4,
+        "profit": 17.06,
+        "margin95": 12.1
+      },
+      "train": {
+        "bets": 67,
+        "wins": 51,
+        "hitRate": 76.1,
+        "avgOdds": 1.489,
+        "roi": 12.9,
+        "profit": 8.66,
+        "margin95": 16.7
+      },
+      "test": {
+        "bets": 60,
+        "wins": 46,
+        "hitRate": 76.7,
+        "avgOdds": 1.486,
+        "roi": 14.0,
+        "profit": 8.39,
+        "margin95": 17.6
+      },
+      "late90": {
+        "bets": 79,
+        "wins": 59,
+        "hitRate": 74.7,
+        "avgOdds": 1.469,
+        "roi": 6.9,
+        "profit": 5.44,
+        "margin95": 15.1
+      },
+      "zTrain": 1.51,
+      "zAll": 2.17
+    },
+    {
+      "name": "slow-price lead gold>5000 min 12-25 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 117,
+        "wins": 86,
+        "hitRate": 73.5,
+        "avgOdds": 1.601,
+        "roi": 13.3,
+        "profit": 15.54,
+        "margin95": 14.0
+      },
+      "train": {
+        "bets": 62,
+        "wins": 45,
+        "hitRate": 72.6,
+        "avgOdds": 1.569,
+        "roi": 10.0,
+        "profit": 6.17,
+        "margin95": 18.8
+      },
+      "test": {
+        "bets": 55,
+        "wins": 41,
+        "hitRate": 74.5,
+        "avgOdds": 1.637,
+        "roi": 17.0,
+        "profit": 9.37,
+        "margin95": 21.1
+      },
+      "late90": {
+        "bets": 72,
+        "wins": 50,
+        "hitRate": 69.4,
+        "avgOdds": 1.597,
+        "roi": 5.8,
+        "profit": 4.2,
+        "margin95": 17.8
+      },
+      "zTrain": 1.04,
+      "zAll": 1.85
+    },
+    {
+      "name": "slow-price lead gold>5000 min 15-28 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 141,
+        "wins": 103,
+        "hitRate": 73.0,
+        "avgOdds": 1.618,
+        "roi": 13.1,
+        "profit": 18.52,
+        "margin95": 13.0
+      },
+      "train": {
+        "bets": 74,
+        "wins": 55,
+        "hitRate": 74.3,
+        "avgOdds": 1.609,
+        "roi": 14.7,
+        "profit": 10.86,
+        "margin95": 17.8
+      },
+      "test": {
+        "bets": 67,
+        "wins": 48,
+        "hitRate": 71.6,
+        "avgOdds": 1.628,
+        "roi": 11.4,
+        "profit": 7.66,
+        "margin95": 19.0
+      },
+      "late90": {
+        "bets": 85,
+        "wins": 61,
+        "hitRate": 71.8,
+        "avgOdds": 1.632,
+        "roi": 9.8,
+        "profit": 8.34,
+        "margin95": 16.9
+      },
+      "zTrain": 1.62,
+      "zAll": 1.98
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-25 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 88,
+        "wins": 62,
+        "hitRate": 70.5,
+        "avgOdds": 1.63,
+        "roi": 13.0,
+        "profit": 11.45,
+        "margin95": 16.6
+      },
+      "train": {
+        "bets": 42,
+        "wins": 29,
+        "hitRate": 69.0,
+        "avgOdds": 1.643,
+        "roi": 10.3,
+        "profit": 4.32,
+        "margin95": 24.3
+      },
+      "test": {
+        "bets": 46,
+        "wins": 33,
+        "hitRate": 71.7,
+        "avgOdds": 1.618,
+        "roi": 15.5,
+        "profit": 7.13,
+        "margin95": 22.7
+      },
+      "late90": {
+        "bets": 57,
+        "wins": 36,
+        "hitRate": 63.2,
+        "avgOdds": 1.615,
+        "roi": -0.9,
+        "profit": -0.54,
+        "margin95": 20.4
+      },
+      "zTrain": 0.83,
+      "zAll": 1.54
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 84,
+        "wins": 70,
+        "hitRate": 83.3,
+        "avgOdds": 1.362,
+        "roi": 12.6,
+        "profit": 10.57,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 43,
+        "wins": 35,
+        "hitRate": 81.4,
+        "avgOdds": 1.367,
+        "roi": 10.1,
+        "profit": 4.33,
+        "margin95": 18.1
+      },
+      "test": {
+        "bets": 41,
+        "wins": 35,
+        "hitRate": 85.4,
+        "avgOdds": 1.358,
+        "roi": 15.2,
+        "profit": 6.24,
+        "margin95": 18.3
+      },
+      "late90": {
+        "bets": 61,
+        "wins": 50,
+        "hitRate": 82.0,
+        "avgOdds": 1.418,
+        "roi": 11.4,
+        "profit": 6.96,
+        "margin95": 16.2
+      },
+      "zTrain": 1.09,
+      "zAll": 1.92
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-25 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 121,
+        "wins": 85,
+        "hitRate": 70.2,
+        "avgOdds": 1.643,
+        "roi": 12.6,
+        "profit": 15.23,
+        "margin95": 14.3
+      },
+      "train": {
+        "bets": 62,
+        "wins": 45,
+        "hitRate": 72.6,
+        "avgOdds": 1.627,
+        "roi": 15.8,
+        "profit": 9.82,
+        "margin95": 19.7
+      },
+      "test": {
+        "bets": 59,
+        "wins": 40,
+        "hitRate": 67.8,
+        "avgOdds": 1.661,
+        "roi": 9.2,
+        "profit": 5.4,
+        "margin95": 20.7
+      },
+      "late90": {
+        "bets": 76,
+        "wins": 48,
+        "hitRate": 63.2,
+        "avgOdds": 1.631,
+        "roi": -0.1,
+        "profit": -0.06,
+        "margin95": 17.9
+      },
+      "zTrain": 1.58,
+      "zAll": 1.73
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 12-30 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 79,
+        "wins": 66,
+        "hitRate": 83.5,
+        "avgOdds": 1.348,
+        "roi": 11.9,
+        "profit": 9.38,
+        "margin95": 13.0
+      },
+      "train": {
+        "bets": 36,
+        "wins": 29,
+        "hitRate": 80.6,
+        "avgOdds": 1.339,
+        "roi": 6.9,
+        "profit": 2.49,
+        "margin95": 19.0
+      },
+      "test": {
+        "bets": 43,
+        "wins": 37,
+        "hitRate": 86.0,
+        "avgOdds": 1.356,
+        "roi": 16.0,
+        "profit": 6.88,
+        "margin95": 17.8
+      },
+      "late90": {
+        "bets": 57,
+        "wins": 48,
+        "hitRate": 84.2,
+        "avgOdds": 1.377,
+        "roi": 11.8,
+        "profit": 6.72,
+        "margin95": 15.9
+      },
+      "zTrain": 0.71,
+      "zAll": 1.79
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-25 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 117,
+        "wins": 83,
+        "hitRate": 70.9,
+        "avgOdds": 1.611,
+        "roi": 11.9,
+        "profit": 13.97,
+        "margin95": 14.2
+      },
+      "train": {
+        "bets": 61,
+        "wins": 44,
+        "hitRate": 72.1,
+        "avgOdds": 1.598,
+        "roi": 12.9,
+        "profit": 7.86,
+        "margin95": 19.4
+      },
+      "test": {
+        "bets": 56,
+        "wins": 39,
+        "hitRate": 69.6,
+        "avgOdds": 1.624,
+        "roi": 10.9,
+        "profit": 6.11,
+        "margin95": 20.7
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 47,
+        "hitRate": 64.4,
+        "avgOdds": 1.586,
+        "roi": -0.7,
+        "profit": -0.54,
+        "margin95": 17.6
+      },
+      "zTrain": 1.3,
+      "zAll": 1.65
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 167,
+        "wins": 133,
+        "hitRate": 79.6,
+        "avgOdds": 1.419,
+        "roi": 11.4,
+        "profit": 19.06,
+        "margin95": 9.8
+      },
+      "train": {
+        "bets": 86,
+        "wins": 66,
+        "hitRate": 76.7,
+        "avgOdds": 1.415,
+        "roi": 6.9,
+        "profit": 5.93,
+        "margin95": 13.6
+      },
+      "test": {
+        "bets": 81,
+        "wins": 67,
+        "hitRate": 82.7,
+        "avgOdds": 1.423,
+        "roi": 16.2,
+        "profit": 13.13,
+        "margin95": 14.2
+      },
+      "late90": {
+        "bets": 116,
+        "wins": 94,
+        "hitRate": 81.0,
+        "avgOdds": 1.453,
+        "roi": 15.1,
+        "profit": 17.46,
+        "margin95": 12.2
+      },
+      "zTrain": 0.99,
+      "zAll": 2.28
+    },
+    {
+      "name": "rax>=2 t3>=0 min 18-40 odds 1.2-1.8",
+      "family": "objectives",
+      "all": {
+        "bets": 57,
+        "wins": 47,
+        "hitRate": 82.5,
+        "avgOdds": 1.367,
+        "roi": 11.0,
+        "profit": 6.28,
+        "margin95": 15.7
+      },
+      "train": {
+        "bets": 40,
+        "wins": 33,
+        "hitRate": 82.5,
+        "avgOdds": 1.374,
+        "roi": 11.8,
+        "profit": 4.71,
+        "margin95": 18.9
+      },
+      "test": {
+        "bets": 17,
+        "wins": 14,
+        "hitRate": 82.4,
+        "avgOdds": 1.353,
+        "roi": 9.2,
+        "profit": 1.57,
+        "margin95": 28.2
+      },
+      "late90": {
+        "bets": 35,
+        "wins": 31,
+        "hitRate": 88.6,
+        "avgOdds": 1.403,
+        "roi": 24.2,
+        "profit": 8.47,
+        "margin95": 21.0
+      },
+      "zTrain": 1.22,
+      "zAll": 1.37
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 182,
+        "wins": 146,
+        "hitRate": 80.2,
+        "avgOdds": 1.4,
+        "roi": 11.0,
+        "profit": 20.01,
+        "margin95": 9.2
+      },
+      "train": {
+        "bets": 93,
+        "wins": 73,
+        "hitRate": 78.5,
+        "avgOdds": 1.384,
+        "roi": 7.3,
+        "profit": 6.83,
+        "margin95": 12.6
+      },
+      "test": {
+        "bets": 89,
+        "wins": 73,
+        "hitRate": 82.0,
+        "avgOdds": 1.416,
+        "roi": 14.8,
+        "profit": 13.19,
+        "margin95": 13.4
+      },
+      "late90": {
+        "bets": 124,
+        "wins": 98,
+        "hitRate": 79.0,
+        "avgOdds": 1.424,
+        "roi": 9.2,
+        "profit": 11.4,
+        "margin95": 11.5
+      },
+      "zTrain": 1.14,
+      "zAll": 2.35
+    },
+    {
+      "name": "slow-price lead gold>5000 min 20-35 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 197,
+        "wins": 138,
+        "hitRate": 70.1,
+        "avgOdds": 1.647,
+        "roi": 10.8,
+        "profit": 21.33,
+        "margin95": 11.2
+      },
+      "train": {
+        "bets": 108,
+        "wins": 74,
+        "hitRate": 68.5,
+        "avgOdds": 1.634,
+        "roi": 8.4,
+        "profit": 9.08,
+        "margin95": 15.0
+      },
+      "test": {
+        "bets": 89,
+        "wins": 64,
+        "hitRate": 71.9,
+        "avgOdds": 1.663,
+        "roi": 13.8,
+        "profit": 12.25,
+        "margin95": 16.9
+      },
+      "late90": {
+        "bets": 122,
+        "wins": 83,
+        "hitRate": 68.0,
+        "avgOdds": 1.665,
+        "roi": 4.6,
+        "profit": 5.66,
+        "margin95": 14.5
+      },
+      "zTrain": 1.1,
+      "zAll": 1.89
+    },
+    {
+      "name": "rax>=2 t3>=1 min 18-40 odds 1.2-1.8",
+      "family": "objectives",
+      "all": {
+        "bets": 56,
+        "wins": 46,
+        "hitRate": 82.1,
+        "avgOdds": 1.365,
+        "roi": 10.3,
+        "profit": 5.78,
+        "margin95": 15.8
+      },
+      "train": {
+        "bets": 40,
+        "wins": 33,
+        "hitRate": 82.5,
+        "avgOdds": 1.374,
+        "roi": 11.8,
+        "profit": 4.71,
+        "margin95": 18.9
+      },
+      "test": {
+        "bets": 16,
+        "wins": 13,
+        "hitRate": 81.2,
+        "avgOdds": 1.343,
+        "roi": 6.7,
+        "profit": 1.07,
+        "margin95": 28.7
+      },
+      "late90": {
+        "bets": 34,
+        "wins": 30,
+        "hitRate": 88.2,
+        "avgOdds": 1.398,
+        "roi": 23.3,
+        "profit": 7.91,
+        "margin95": 21.2
+      },
+      "zTrain": 1.22,
+      "zAll": 1.28
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 12-25 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 76,
+        "wins": 63,
+        "hitRate": 82.9,
+        "avgOdds": 1.329,
+        "roi": 9.8,
+        "profit": 7.43,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 38,
+        "wins": 31,
+        "hitRate": 81.6,
+        "avgOdds": 1.32,
+        "roi": 7.1,
+        "profit": 2.71,
+        "margin95": 18.0
+      },
+      "test": {
+        "bets": 38,
+        "wins": 32,
+        "hitRate": 84.2,
+        "avgOdds": 1.338,
+        "roi": 12.4,
+        "profit": 4.71,
+        "margin95": 18.5
+      },
+      "late90": {
+        "bets": 57,
+        "wins": 47,
+        "hitRate": 82.5,
+        "avgOdds": 1.327,
+        "roi": 7.8,
+        "profit": 4.42,
+        "margin95": 14.8
+      },
+      "zTrain": 0.78,
+      "zAll": 1.49
+    },
+    {
+      "name": "weaker100 ahead gold>6000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 48,
+        "wins": 38,
+        "hitRate": 79.2,
+        "avgOdds": 1.387,
+        "roi": 9.0,
+        "profit": 4.31,
+        "margin95": 17.6
+      },
+      "train": {
+        "bets": 26,
+        "wins": 19,
+        "hitRate": 73.1,
+        "avgOdds": 1.398,
+        "roi": 1.5,
+        "profit": 0.4,
+        "margin95": 24.2
+      },
+      "test": {
+        "bets": 22,
+        "wins": 19,
+        "hitRate": 86.4,
+        "avgOdds": 1.374,
+        "roi": 17.8,
+        "profit": 3.91,
+        "margin95": 25.6
+      },
+      "late90": {
+        "bets": 33,
+        "wins": 24,
+        "hitRate": 72.7,
+        "avgOdds": 1.467,
+        "roi": 2.3,
+        "profit": 0.76,
+        "margin95": 23.3
+      },
+      "zTrain": 0.12,
+      "zAll": 1.0
+    },
+    {
+      "name": "rax>=1 t3>=0 min 18-40 odds 1.2-1.8",
+      "family": "objectives",
+      "all": {
+        "bets": 79,
+        "wins": 63,
+        "hitRate": 79.7,
+        "avgOdds": 1.385,
+        "roi": 8.7,
+        "profit": 6.88,
+        "margin95": 13.7
+      },
+      "train": {
+        "bets": 55,
+        "wins": 44,
+        "hitRate": 80.0,
+        "avgOdds": 1.401,
+        "roi": 10.4,
+        "profit": 5.71,
+        "margin95": 16.7
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.347,
+        "roi": 4.9,
+        "profit": 1.17,
+        "margin95": 23.6
+      },
+      "late90": {
+        "bets": 49,
+        "wins": 40,
+        "hitRate": 81.6,
+        "avgOdds": 1.455,
+        "roi": 16.5,
+        "profit": 8.08,
+        "margin95": 18.9
+      },
+      "zTrain": 1.21,
+      "zAll": 1.25
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 231,
+        "wins": 180,
+        "hitRate": 77.9,
+        "avgOdds": 1.41,
+        "roi": 8.7,
+        "profit": 20.06,
+        "margin95": 8.3
+      },
+      "train": {
+        "bets": 128,
+        "wins": 99,
+        "hitRate": 77.3,
+        "avgOdds": 1.411,
+        "roi": 7.8,
+        "profit": 9.92,
+        "margin95": 11.1
+      },
+      "test": {
+        "bets": 103,
+        "wins": 81,
+        "hitRate": 78.6,
+        "avgOdds": 1.408,
+        "roi": 9.8,
+        "profit": 10.14,
+        "margin95": 12.3
+      },
+      "late90": {
+        "bets": 158,
+        "wins": 123,
+        "hitRate": 77.8,
+        "avgOdds": 1.445,
+        "roi": 9.4,
+        "profit": 14.92,
+        "margin95": 10.4
+      },
+      "zTrain": 1.37,
+      "zAll": 2.06
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 94,
+        "wins": 72,
+        "hitRate": 76.6,
+        "avgOdds": 1.437,
+        "roi": 8.7,
+        "profit": 8.13,
+        "margin95": 13.4
+      },
+      "train": {
+        "bets": 49,
+        "wins": 35,
+        "hitRate": 71.4,
+        "avgOdds": 1.425,
+        "roi": 0.1,
+        "profit": 0.06,
+        "margin95": 18.2
+      },
+      "test": {
+        "bets": 45,
+        "wins": 37,
+        "hitRate": 82.2,
+        "avgOdds": 1.45,
+        "roi": 17.9,
+        "profit": 8.07,
+        "margin95": 19.6
+      },
+      "late90": {
+        "bets": 58,
+        "wins": 43,
+        "hitRate": 74.1,
+        "avgOdds": 1.492,
+        "roi": 7.6,
+        "profit": 4.42,
+        "margin95": 18.0
+      },
+      "zTrain": 0.01,
+      "zAll": 1.27
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 12-30 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 114,
+        "wins": 93,
+        "hitRate": 81.6,
+        "avgOdds": 1.333,
+        "roi": 8.5,
+        "profit": 9.73,
+        "margin95": 10.6
+      },
+      "train": {
+        "bets": 56,
+        "wins": 46,
+        "hitRate": 82.1,
+        "avgOdds": 1.323,
+        "roi": 8.1,
+        "profit": 4.52,
+        "margin95": 14.9
+      },
+      "test": {
+        "bets": 58,
+        "wins": 47,
+        "hitRate": 81.0,
+        "avgOdds": 1.342,
+        "roi": 9.0,
+        "profit": 5.21,
+        "margin95": 15.1
+      },
+      "late90": {
+        "bets": 83,
+        "wins": 66,
+        "hitRate": 79.5,
+        "avgOdds": 1.359,
+        "roi": 5.0,
+        "profit": 4.11,
+        "margin95": 12.9
+      },
+      "zTrain": 1.06,
+      "zAll": 1.58
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 120,
+        "wins": 97,
+        "hitRate": 80.8,
+        "avgOdds": 1.349,
+        "roi": 8.5,
+        "profit": 10.18,
+        "margin95": 10.6
+      },
+      "train": {
+        "bets": 64,
+        "wins": 52,
+        "hitRate": 81.2,
+        "avgOdds": 1.351,
+        "roi": 8.4,
+        "profit": 5.36,
+        "margin95": 14.5
+      },
+      "test": {
+        "bets": 56,
+        "wins": 45,
+        "hitRate": 80.4,
+        "avgOdds": 1.347,
+        "roi": 8.6,
+        "profit": 4.82,
+        "margin95": 15.4
+      },
+      "late90": {
+        "bets": 86,
+        "wins": 67,
+        "hitRate": 77.9,
+        "avgOdds": 1.394,
+        "roi": 4.2,
+        "profit": 3.58,
+        "margin95": 13.3
+      },
+      "zTrain": 1.13,
+      "zAll": 1.57
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-25 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 145,
+        "wins": 115,
+        "hitRate": 79.3,
+        "avgOdds": 1.392,
+        "roi": 8.2,
+        "profit": 11.95,
+        "margin95": 10.2
+      },
+      "train": {
+        "bets": 73,
+        "wins": 57,
+        "hitRate": 78.1,
+        "avgOdds": 1.372,
+        "roi": 4.9,
+        "profit": 3.58,
+        "margin95": 14.0
+      },
+      "test": {
+        "bets": 72,
+        "wins": 58,
+        "hitRate": 80.6,
+        "avgOdds": 1.412,
+        "roi": 11.6,
+        "profit": 8.37,
+        "margin95": 14.8
+      },
+      "late90": {
+        "bets": 101,
+        "wins": 78,
+        "hitRate": 77.2,
+        "avgOdds": 1.377,
+        "roi": 1.2,
+        "profit": 1.24,
+        "margin95": 12.0
+      },
+      "zTrain": 0.69,
+      "zAll": 1.59
+    },
+    {
+      "name": "weaker60 ahead gold>3000 min 10-22 odds 1.03-1.25",
+      "family": "weaker",
+      "all": {
+        "bets": 140,
+        "wins": 130,
+        "hitRate": 92.9,
+        "avgOdds": 1.166,
+        "roi": 8.1,
+        "profit": 11.4,
+        "margin95": 6.8
+      },
+      "train": {
+        "bets": 83,
+        "wins": 75,
+        "hitRate": 90.4,
+        "avgOdds": 1.172,
+        "roi": 5.7,
+        "profit": 4.74,
+        "margin95": 8.9
+      },
+      "test": {
+        "bets": 57,
+        "wins": 55,
+        "hitRate": 96.5,
+        "avgOdds": 1.158,
+        "roi": 11.7,
+        "profit": 6.65,
+        "margin95": 10.3
+      },
+      "late90": {
+        "bets": 105,
+        "wins": 97,
+        "hitRate": 92.4,
+        "avgOdds": 1.175,
+        "roi": 8.1,
+        "profit": 8.54,
+        "margin95": 8.0
+      },
+      "zTrain": 1.26,
+      "zAll": 2.36
+    }
+  ],
+  "highWinRate": [
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 50,
+        "wins": 39,
+        "hitRate": 78.0,
+        "avgOdds": 1.622,
+        "roi": 24.9,
+        "profit": 12.43,
+        "margin95": 21.9
+      },
+      "train": {
+        "bets": 26,
+        "wins": 20,
+        "hitRate": 76.9,
+        "avgOdds": 1.628,
+        "roi": 25.0,
+        "profit": 6.51,
+        "margin95": 30.5
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.617,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.4
+      },
+      "late90": {
+        "bets": 33,
+        "wins": 23,
+        "hitRate": 69.7,
+        "avgOdds": 1.696,
+        "roi": 11.0,
+        "profit": 3.64,
+        "margin95": 28.5
+      },
+      "zTrain": 1.61,
+      "zAll": 2.23
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 63,
+        "wins": 49,
+        "hitRate": 77.8,
+        "avgOdds": 1.635,
+        "roi": 24.8,
+        "profit": 15.63,
+        "margin95": 19.7
+      },
+      "train": {
+        "bets": 33,
+        "wins": 25,
+        "hitRate": 75.8,
+        "avgOdds": 1.644,
+        "roi": 22.5,
+        "profit": 7.42,
+        "margin95": 27.4
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.625,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.3
+      },
+      "late90": {
+        "bets": 40,
+        "wins": 27,
+        "hitRate": 67.5,
+        "avgOdds": 1.69,
+        "roi": 6.9,
+        "profit": 2.74,
+        "margin95": 25.7
+      },
+      "zTrain": 1.61,
+      "zAll": 2.47
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 62,
+        "wins": 48,
+        "hitRate": 77.4,
+        "avgOdds": 1.609,
+        "roi": 22.2,
+        "profit": 13.76,
+        "margin95": 19.4
+      },
+      "train": {
+        "bets": 32,
+        "wins": 24,
+        "hitRate": 75.0,
+        "avgOdds": 1.606,
+        "roi": 17.4,
+        "profit": 5.55,
+        "margin95": 27.0
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.612,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.0
+      },
+      "late90": {
+        "bets": 38,
+        "wins": 26,
+        "hitRate": 68.4,
+        "avgOdds": 1.644,
+        "roi": 6.5,
+        "profit": 2.48,
+        "margin95": 25.5
+      },
+      "zTrain": 1.26,
+      "zAll": 2.24
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 49,
+        "wins": 38,
+        "hitRate": 77.6,
+        "avgOdds": 1.589,
+        "roi": 21.6,
+        "profit": 10.56,
+        "margin95": 21.5
+      },
+      "train": {
+        "bets": 25,
+        "wins": 19,
+        "hitRate": 76.0,
+        "avgOdds": 1.578,
+        "roi": 18.5,
+        "profit": 4.64,
+        "margin95": 29.8
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.6,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.0
+      },
+      "late90": {
+        "bets": 31,
+        "wins": 22,
+        "hitRate": 71.0,
+        "avgOdds": 1.64,
+        "roi": 10.9,
+        "profit": 3.38,
+        "margin95": 28.2
+      },
+      "zTrain": 1.22,
+      "zAll": 1.97
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 115,
+        "wins": 85,
+        "hitRate": 73.9,
+        "avgOdds": 1.644,
+        "roi": 19.5,
+        "profit": 22.44,
+        "margin95": 14.7
+      },
+      "train": {
+        "bets": 57,
+        "wins": 41,
+        "hitRate": 71.9,
+        "avgOdds": 1.658,
+        "roi": 16.6,
+        "profit": 9.45,
+        "margin95": 21.1
+      },
+      "test": {
+        "bets": 58,
+        "wins": 44,
+        "hitRate": 75.9,
+        "avgOdds": 1.63,
+        "roi": 22.4,
+        "profit": 12.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 49,
+        "hitRate": 67.1,
+        "avgOdds": 1.674,
+        "roi": 11.0,
+        "profit": 7.99,
+        "margin95": 18.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.61
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 84,
+        "hitRate": 74.3,
+        "avgOdds": 1.624,
+        "roi": 19.0,
+        "profit": 21.48,
+        "margin95": 14.6
+      },
+      "train": {
+        "bets": 56,
+        "wins": 40,
+        "hitRate": 71.4,
+        "avgOdds": 1.628,
+        "roi": 13.4,
+        "profit": 7.49,
+        "margin95": 20.8
+      },
+      "test": {
+        "bets": 57,
+        "wins": 44,
+        "hitRate": 77.2,
+        "avgOdds": 1.619,
+        "roi": 24.5,
+        "profit": 13.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 71,
+        "wins": 48,
+        "hitRate": 67.6,
+        "avgOdds": 1.646,
+        "roi": 9.2,
+        "profit": 6.51,
+        "margin95": 18.7
+      },
+      "zTrain": 1.26,
+      "zAll": 2.56
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 72,
+        "wins": 51,
+        "hitRate": 70.8,
+        "avgOdds": 1.682,
+        "roi": 18.1,
+        "profit": 13.01,
+        "margin95": 19.1
+      },
+      "train": {
+        "bets": 34,
+        "wins": 22,
+        "hitRate": 64.7,
+        "avgOdds": 1.736,
+        "roi": 10.6,
+        "profit": 3.61,
+        "margin95": 28.8
+      },
+      "test": {
+        "bets": 38,
+        "wins": 29,
+        "hitRate": 76.3,
+        "avgOdds": 1.633,
+        "roi": 24.7,
+        "profit": 9.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 45,
+        "wins": 28,
+        "hitRate": 62.2,
+        "avgOdds": 1.705,
+        "roi": 6.5,
+        "profit": 2.92,
+        "margin95": 24.5
+      },
+      "zTrain": 0.72,
+      "zAll": 1.86
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 116,
+        "wins": 84,
+        "hitRate": 72.4,
+        "avgOdds": 1.671,
+        "roi": 18.0,
+        "profit": 20.9,
+        "margin95": 14.9
+      },
+      "train": {
+        "bets": 61,
+        "wins": 42,
+        "hitRate": 68.9,
+        "avgOdds": 1.682,
+        "roi": 12.7,
+        "profit": 7.74,
+        "margin95": 20.7
+      },
+      "test": {
+        "bets": 55,
+        "wins": 42,
+        "hitRate": 76.4,
+        "avgOdds": 1.657,
+        "roi": 23.9,
+        "profit": 13.15,
+        "margin95": 21.4
+      },
+      "late90": {
+        "bets": 75,
+        "wins": 52,
+        "hitRate": 69.3,
+        "avgOdds": 1.705,
+        "roi": 17.6,
+        "profit": 13.17,
+        "margin95": 19.0
+      },
+      "zTrain": 1.2,
+      "zAll": 2.37
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 70,
+        "wins": 50,
+        "hitRate": 71.4,
+        "avgOdds": 1.649,
+        "roi": 17.2,
+        "profit": 12.05,
+        "margin95": 18.9
+      },
+      "train": {
+        "bets": 33,
+        "wins": 21,
+        "hitRate": 63.6,
+        "avgOdds": 1.687,
+        "roi": 5.0,
+        "profit": 1.65,
+        "margin95": 28.3
+      },
+      "test": {
+        "bets": 37,
+        "wins": 29,
+        "hitRate": 78.4,
+        "avgOdds": 1.616,
+        "roi": 28.1,
+        "profit": 10.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 43,
+        "wins": 27,
+        "hitRate": 62.8,
+        "avgOdds": 1.66,
+        "roi": 3.3,
+        "profit": 1.44,
+        "margin95": 24.3
+      },
+      "zTrain": 0.35,
+      "zAll": 1.79
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 82,
+        "hitRate": 72.6,
+        "avgOdds": 1.644,
+        "roi": 16.5,
+        "profit": 18.69,
+        "margin95": 14.8
+      },
+      "train": {
+        "bets": 59,
+        "wins": 40,
+        "hitRate": 67.8,
+        "avgOdds": 1.65,
+        "roi": 7.7,
+        "profit": 4.53,
+        "margin95": 20.6
+      },
+      "test": {
+        "bets": 54,
+        "wins": 42,
+        "hitRate": 77.8,
+        "avgOdds": 1.639,
+        "roi": 26.2,
+        "profit": 14.15,
+        "margin95": 21.3
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 50,
+        "hitRate": 68.5,
+        "avgOdds": 1.662,
+        "roi": 12.4,
+        "profit": 9.05,
+        "margin95": 18.7
+      },
+      "zTrain": 0.73,
+      "zAll": 2.19
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 150,
+        "wins": 109,
+        "hitRate": 72.7,
+        "avgOdds": 1.642,
+        "roi": 15.9,
+        "profit": 23.88,
+        "margin95": 12.8
+      },
+      "train": {
+        "bets": 85,
+        "wins": 60,
+        "hitRate": 70.6,
+        "avgOdds": 1.638,
+        "roi": 11.4,
+        "profit": 9.68,
+        "margin95": 17.0
+      },
+      "test": {
+        "bets": 65,
+        "wins": 49,
+        "hitRate": 75.4,
+        "avgOdds": 1.646,
+        "roi": 21.9,
+        "profit": 14.21,
+        "margin95": 19.5
+      },
+      "late90": {
+        "bets": 96,
+        "wins": 64,
+        "hitRate": 66.7,
+        "avgOdds": 1.675,
+        "roi": 8.7,
+        "profit": 8.39,
+        "margin95": 16.4
+      },
+      "zTrain": 1.31,
+      "zAll": 2.43
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 155,
+        "wins": 111,
+        "hitRate": 71.6,
+        "avgOdds": 1.676,
+        "roi": 15.6,
+        "profit": 24.25,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 88,
+        "wins": 62,
+        "hitRate": 70.5,
+        "avgOdds": 1.676,
+        "roi": 13.5,
+        "profit": 11.88,
+        "margin95": 17.2
+      },
+      "test": {
+        "bets": 67,
+        "wins": 49,
+        "hitRate": 73.1,
+        "avgOdds": 1.676,
+        "roi": 18.5,
+        "profit": 12.37,
+        "margin95": 19.7
+      },
+      "late90": {
+        "bets": 98,
+        "wins": 65,
+        "hitRate": 66.3,
+        "avgOdds": 1.717,
+        "roi": 10.8,
+        "profit": 10.58,
+        "margin95": 16.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.37
+    },
+    {
+      "name": "slow-price lead gold>5000 min 12-30 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 175,
+        "wins": 130,
+        "hitRate": 74.3,
+        "avgOdds": 1.604,
+        "roi": 15.4,
+        "profit": 26.93,
+        "margin95": 11.5
+      },
+      "train": {
+        "bets": 93,
+        "wins": 69,
+        "hitRate": 74.2,
+        "avgOdds": 1.589,
+        "roi": 14.3,
+        "profit": 13.28,
+        "margin95": 15.6
+      },
+      "test": {
+        "bets": 82,
+        "wins": 61,
+        "hitRate": 74.4,
+        "avgOdds": 1.62,
+        "roi": 16.7,
+        "profit": 13.66,
+        "margin95": 17.0
+      },
+      "late90": {
+        "bets": 107,
+        "wins": 77,
+        "hitRate": 72.0,
+        "avgOdds": 1.623,
+        "roi": 10.5,
+        "profit": 11.2,
+        "margin95": 15.0
+      },
+      "zTrain": 1.79,
+      "zAll": 2.62
+    },
+    {
+      "name": "slow-price lead gold>5000 min 18-32 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 185,
+        "wins": 136,
+        "hitRate": 73.5,
+        "avgOdds": 1.632,
+        "roi": 14.9,
+        "profit": 27.56,
+        "margin95": 11.5
+      },
+      "train": {
+        "bets": 101,
+        "wins": 73,
+        "hitRate": 72.3,
+        "avgOdds": 1.626,
+        "roi": 13.1,
+        "profit": 13.24,
+        "margin95": 15.4
+      },
+      "test": {
+        "bets": 84,
+        "wins": 63,
+        "hitRate": 75.0,
+        "avgOdds": 1.64,
+        "roi": 17.1,
+        "profit": 14.33,
+        "margin95": 17.1
+      },
+      "late90": {
+        "bets": 120,
+        "wins": 86,
+        "hitRate": 71.7,
+        "avgOdds": 1.661,
+        "roi": 10.9,
+        "profit": 13.11,
+        "margin95": 14.5
+      },
+      "zTrain": 1.67,
+      "zAll": 2.55
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 149,
+        "wins": 108,
+        "hitRate": 72.5,
+        "avgOdds": 1.614,
+        "roi": 14.8,
+        "profit": 22.01,
+        "margin95": 12.6
+      },
+      "train": {
+        "bets": 80,
+        "wins": 57,
+        "hitRate": 71.2,
+        "avgOdds": 1.599,
+        "roi": 11.1,
+        "profit": 8.91,
+        "margin95": 17.0
+      },
+      "test": {
+        "bets": 69,
+        "wins": 51,
+        "hitRate": 73.9,
+        "avgOdds": 1.63,
+        "roi": 19.0,
+        "profit": 13.11,
+        "margin95": 18.7
+      },
+      "late90": {
+        "bets": 92,
+        "wins": 61,
+        "hitRate": 66.3,
+        "avgOdds": 1.648,
+        "roi": 6.5,
+        "profit": 5.99,
+        "margin95": 16.4
+      },
+      "zTrain": 1.29,
+      "zAll": 2.3
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 152,
+        "wins": 109,
+        "hitRate": 71.7,
+        "avgOdds": 1.636,
+        "roi": 14.6,
+        "profit": 22.13,
+        "margin95": 12.7
+      },
+      "train": {
+        "bets": 81,
+        "wins": 58,
+        "hitRate": 71.6,
+        "avgOdds": 1.621,
+        "roi": 13.4,
+        "profit": 10.86,
+        "margin95": 17.2
+      },
+      "test": {
+        "bets": 71,
+        "wins": 51,
+        "hitRate": 71.8,
+        "avgOdds": 1.653,
+        "roi": 15.9,
+        "profit": 11.27,
+        "margin95": 18.8
+      },
+      "late90": {
+        "bets": 94,
+        "wins": 61,
+        "hitRate": 64.9,
+        "avgOdds": 1.679,
+        "roi": 5.9,
+        "profit": 5.54,
+        "margin95": 16.7
+      },
+      "zTrain": 1.53,
+      "zAll": 2.25
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 10-22 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 60,
+        "wins": 52,
+        "hitRate": 86.7,
+        "avgOdds": 1.322,
+        "roi": 14.1,
+        "profit": 8.48,
+        "margin95": 14.4
+      },
+      "train": {
+        "bets": 28,
+        "wins": 24,
+        "hitRate": 85.7,
+        "avgOdds": 1.302,
+        "roi": 10.7,
+        "profit": 3.01,
+        "margin95": 20.4
+      },
+      "test": {
+        "bets": 32,
+        "wins": 28,
+        "hitRate": 87.5,
+        "avgOdds": 1.34,
+        "roi": 17.1,
+        "profit": 5.47,
+        "margin95": 20.2
+      },
+      "late90": {
+        "bets": 43,
+        "wins": 38,
+        "hitRate": 88.4,
+        "avgOdds": 1.31,
+        "roi": 15.0,
+        "profit": 6.44,
+        "margin95": 16.7
+      },
+      "zTrain": 1.03,
+      "zAll": 1.93
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-25 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 90,
+        "wins": 63,
+        "hitRate": 70.0,
+        "avgOdds": 1.656,
+        "roi": 13.8,
+        "profit": 12.41,
+        "margin95": 16.7
+      },
+      "train": {
+        "bets": 43,
+        "wins": 30,
+        "hitRate": 69.8,
+        "avgOdds": 1.683,
+        "roi": 14.6,
+        "profit": 6.28,
+        "margin95": 24.7
+      },
+      "test": {
+        "bets": 47,
+        "wins": 33,
+        "hitRate": 70.2,
+        "avgOdds": 1.632,
+        "roi": 13.0,
+        "profit": 6.13,
+        "margin95": 22.7
+      },
+      "late90": {
+        "bets": 59,
+        "wins": 37,
+        "hitRate": 62.7,
+        "avgOdds": 1.65,
+        "roi": 1.6,
+        "profit": 0.94,
+        "margin95": 20.6
+      },
+      "zTrain": 1.16,
+      "zAll": 1.61
+    },
+    {
+      "name": "gold-vs-price gap>0.25 min 12-28 odds 1.05-1.6",
+      "family": "gold-price",
+      "all": {
+        "bets": 127,
+        "wins": 97,
+        "hitRate": 76.4,
+        "avgOdds": 1.488,
+        "roi": 13.4,
+        "profit": 17.06,
+        "margin95": 12.1
+      },
+      "train": {
+        "bets": 67,
+        "wins": 51,
+        "hitRate": 76.1,
+        "avgOdds": 1.489,
+        "roi": 12.9,
+        "profit": 8.66,
+        "margin95": 16.7
+      },
+      "test": {
+        "bets": 60,
+        "wins": 46,
+        "hitRate": 76.7,
+        "avgOdds": 1.486,
+        "roi": 14.0,
+        "profit": 8.39,
+        "margin95": 17.6
+      },
+      "late90": {
+        "bets": 79,
+        "wins": 59,
+        "hitRate": 74.7,
+        "avgOdds": 1.469,
+        "roi": 6.9,
+        "profit": 5.44,
+        "margin95": 15.1
+      },
+      "zTrain": 1.51,
+      "zAll": 2.17
+    },
+    {
+      "name": "slow-price lead gold>5000 min 12-25 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 117,
+        "wins": 86,
+        "hitRate": 73.5,
+        "avgOdds": 1.601,
+        "roi": 13.3,
+        "profit": 15.54,
+        "margin95": 14.0
+      },
+      "train": {
+        "bets": 62,
+        "wins": 45,
+        "hitRate": 72.6,
+        "avgOdds": 1.569,
+        "roi": 10.0,
+        "profit": 6.17,
+        "margin95": 18.8
+      },
+      "test": {
+        "bets": 55,
+        "wins": 41,
+        "hitRate": 74.5,
+        "avgOdds": 1.637,
+        "roi": 17.0,
+        "profit": 9.37,
+        "margin95": 21.1
+      },
+      "late90": {
+        "bets": 72,
+        "wins": 50,
+        "hitRate": 69.4,
+        "avgOdds": 1.597,
+        "roi": 5.8,
+        "profit": 4.2,
+        "margin95": 17.8
+      },
+      "zTrain": 1.04,
+      "zAll": 1.85
+    }
+  ],
+  "highRoi": [
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 50,
+        "wins": 39,
+        "hitRate": 78.0,
+        "avgOdds": 1.622,
+        "roi": 24.9,
+        "profit": 12.43,
+        "margin95": 21.9
+      },
+      "train": {
+        "bets": 26,
+        "wins": 20,
+        "hitRate": 76.9,
+        "avgOdds": 1.628,
+        "roi": 25.0,
+        "profit": 6.51,
+        "margin95": 30.5
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.617,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.4
+      },
+      "late90": {
+        "bets": 33,
+        "wins": 23,
+        "hitRate": 69.7,
+        "avgOdds": 1.696,
+        "roi": 11.0,
+        "profit": 3.64,
+        "margin95": 28.5
+      },
+      "zTrain": 1.61,
+      "zAll": 2.23
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 63,
+        "wins": 49,
+        "hitRate": 77.8,
+        "avgOdds": 1.635,
+        "roi": 24.8,
+        "profit": 15.63,
+        "margin95": 19.7
+      },
+      "train": {
+        "bets": 33,
+        "wins": 25,
+        "hitRate": 75.8,
+        "avgOdds": 1.644,
+        "roi": 22.5,
+        "profit": 7.42,
+        "margin95": 27.4
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.625,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.3
+      },
+      "late90": {
+        "bets": 40,
+        "wins": 27,
+        "hitRate": 67.5,
+        "avgOdds": 1.69,
+        "roi": 6.9,
+        "profit": 2.74,
+        "margin95": 25.7
+      },
+      "zTrain": 1.61,
+      "zAll": 2.47
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 62,
+        "wins": 48,
+        "hitRate": 77.4,
+        "avgOdds": 1.609,
+        "roi": 22.2,
+        "profit": 13.76,
+        "margin95": 19.4
+      },
+      "train": {
+        "bets": 32,
+        "wins": 24,
+        "hitRate": 75.0,
+        "avgOdds": 1.606,
+        "roi": 17.4,
+        "profit": 5.55,
+        "margin95": 27.0
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.612,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.0
+      },
+      "late90": {
+        "bets": 38,
+        "wins": 26,
+        "hitRate": 68.4,
+        "avgOdds": 1.644,
+        "roi": 6.5,
+        "profit": 2.48,
+        "margin95": 25.5
+      },
+      "zTrain": 1.26,
+      "zAll": 2.24
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 49,
+        "wins": 38,
+        "hitRate": 77.6,
+        "avgOdds": 1.589,
+        "roi": 21.6,
+        "profit": 10.56,
+        "margin95": 21.5
+      },
+      "train": {
+        "bets": 25,
+        "wins": 19,
+        "hitRate": 76.0,
+        "avgOdds": 1.578,
+        "roi": 18.5,
+        "profit": 4.64,
+        "margin95": 29.8
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.6,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.0
+      },
+      "late90": {
+        "bets": 31,
+        "wins": 22,
+        "hitRate": 71.0,
+        "avgOdds": 1.64,
+        "roi": 10.9,
+        "profit": 3.38,
+        "margin95": 28.2
+      },
+      "zTrain": 1.22,
+      "zAll": 1.97
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 115,
+        "wins": 85,
+        "hitRate": 73.9,
+        "avgOdds": 1.644,
+        "roi": 19.5,
+        "profit": 22.44,
+        "margin95": 14.7
+      },
+      "train": {
+        "bets": 57,
+        "wins": 41,
+        "hitRate": 71.9,
+        "avgOdds": 1.658,
+        "roi": 16.6,
+        "profit": 9.45,
+        "margin95": 21.1
+      },
+      "test": {
+        "bets": 58,
+        "wins": 44,
+        "hitRate": 75.9,
+        "avgOdds": 1.63,
+        "roi": 22.4,
+        "profit": 12.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 49,
+        "hitRate": 67.1,
+        "avgOdds": 1.674,
+        "roi": 11.0,
+        "profit": 7.99,
+        "margin95": 18.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.61
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 84,
+        "hitRate": 74.3,
+        "avgOdds": 1.624,
+        "roi": 19.0,
+        "profit": 21.48,
+        "margin95": 14.6
+      },
+      "train": {
+        "bets": 56,
+        "wins": 40,
+        "hitRate": 71.4,
+        "avgOdds": 1.628,
+        "roi": 13.4,
+        "profit": 7.49,
+        "margin95": 20.8
+      },
+      "test": {
+        "bets": 57,
+        "wins": 44,
+        "hitRate": 77.2,
+        "avgOdds": 1.619,
+        "roi": 24.5,
+        "profit": 13.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 71,
+        "wins": 48,
+        "hitRate": 67.6,
+        "avgOdds": 1.646,
+        "roi": 9.2,
+        "profit": 6.51,
+        "margin95": 18.7
+      },
+      "zTrain": 1.26,
+      "zAll": 2.56
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 72,
+        "wins": 51,
+        "hitRate": 70.8,
+        "avgOdds": 1.682,
+        "roi": 18.1,
+        "profit": 13.01,
+        "margin95": 19.1
+      },
+      "train": {
+        "bets": 34,
+        "wins": 22,
+        "hitRate": 64.7,
+        "avgOdds": 1.736,
+        "roi": 10.6,
+        "profit": 3.61,
+        "margin95": 28.8
+      },
+      "test": {
+        "bets": 38,
+        "wins": 29,
+        "hitRate": 76.3,
+        "avgOdds": 1.633,
+        "roi": 24.7,
+        "profit": 9.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 45,
+        "wins": 28,
+        "hitRate": 62.2,
+        "avgOdds": 1.705,
+        "roi": 6.5,
+        "profit": 2.92,
+        "margin95": 24.5
+      },
+      "zTrain": 0.72,
+      "zAll": 1.86
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 116,
+        "wins": 84,
+        "hitRate": 72.4,
+        "avgOdds": 1.671,
+        "roi": 18.0,
+        "profit": 20.9,
+        "margin95": 14.9
+      },
+      "train": {
+        "bets": 61,
+        "wins": 42,
+        "hitRate": 68.9,
+        "avgOdds": 1.682,
+        "roi": 12.7,
+        "profit": 7.74,
+        "margin95": 20.7
+      },
+      "test": {
+        "bets": 55,
+        "wins": 42,
+        "hitRate": 76.4,
+        "avgOdds": 1.657,
+        "roi": 23.9,
+        "profit": 13.15,
+        "margin95": 21.4
+      },
+      "late90": {
+        "bets": 75,
+        "wins": 52,
+        "hitRate": 69.3,
+        "avgOdds": 1.705,
+        "roi": 17.6,
+        "profit": 13.17,
+        "margin95": 19.0
+      },
+      "zTrain": 1.2,
+      "zAll": 2.37
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 70,
+        "wins": 50,
+        "hitRate": 71.4,
+        "avgOdds": 1.649,
+        "roi": 17.2,
+        "profit": 12.05,
+        "margin95": 18.9
+      },
+      "train": {
+        "bets": 33,
+        "wins": 21,
+        "hitRate": 63.6,
+        "avgOdds": 1.687,
+        "roi": 5.0,
+        "profit": 1.65,
+        "margin95": 28.3
+      },
+      "test": {
+        "bets": 37,
+        "wins": 29,
+        "hitRate": 78.4,
+        "avgOdds": 1.616,
+        "roi": 28.1,
+        "profit": 10.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 43,
+        "wins": 27,
+        "hitRate": 62.8,
+        "avgOdds": 1.66,
+        "roi": 3.3,
+        "profit": 1.44,
+        "margin95": 24.3
+      },
+      "zTrain": 0.35,
+      "zAll": 1.79
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 82,
+        "hitRate": 72.6,
+        "avgOdds": 1.644,
+        "roi": 16.5,
+        "profit": 18.69,
+        "margin95": 14.8
+      },
+      "train": {
+        "bets": 59,
+        "wins": 40,
+        "hitRate": 67.8,
+        "avgOdds": 1.65,
+        "roi": 7.7,
+        "profit": 4.53,
+        "margin95": 20.6
+      },
+      "test": {
+        "bets": 54,
+        "wins": 42,
+        "hitRate": 77.8,
+        "avgOdds": 1.639,
+        "roi": 26.2,
+        "profit": 14.15,
+        "margin95": 21.3
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 50,
+        "hitRate": 68.5,
+        "avgOdds": 1.662,
+        "roi": 12.4,
+        "profit": 9.05,
+        "margin95": 18.7
+      },
+      "zTrain": 0.73,
+      "zAll": 2.19
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 150,
+        "wins": 109,
+        "hitRate": 72.7,
+        "avgOdds": 1.642,
+        "roi": 15.9,
+        "profit": 23.88,
+        "margin95": 12.8
+      },
+      "train": {
+        "bets": 85,
+        "wins": 60,
+        "hitRate": 70.6,
+        "avgOdds": 1.638,
+        "roi": 11.4,
+        "profit": 9.68,
+        "margin95": 17.0
+      },
+      "test": {
+        "bets": 65,
+        "wins": 49,
+        "hitRate": 75.4,
+        "avgOdds": 1.646,
+        "roi": 21.9,
+        "profit": 14.21,
+        "margin95": 19.5
+      },
+      "late90": {
+        "bets": 96,
+        "wins": 64,
+        "hitRate": 66.7,
+        "avgOdds": 1.675,
+        "roi": 8.7,
+        "profit": 8.39,
+        "margin95": 16.4
+      },
+      "zTrain": 1.31,
+      "zAll": 2.43
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 155,
+        "wins": 111,
+        "hitRate": 71.6,
+        "avgOdds": 1.676,
+        "roi": 15.6,
+        "profit": 24.25,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 88,
+        "wins": 62,
+        "hitRate": 70.5,
+        "avgOdds": 1.676,
+        "roi": 13.5,
+        "profit": 11.88,
+        "margin95": 17.2
+      },
+      "test": {
+        "bets": 67,
+        "wins": 49,
+        "hitRate": 73.1,
+        "avgOdds": 1.676,
+        "roi": 18.5,
+        "profit": 12.37,
+        "margin95": 19.7
+      },
+      "late90": {
+        "bets": 98,
+        "wins": 65,
+        "hitRate": 66.3,
+        "avgOdds": 1.717,
+        "roi": 10.8,
+        "profit": 10.58,
+        "margin95": 16.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.37
+    },
+    {
+      "name": "slow-price lead gold>5000 min 12-30 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 175,
+        "wins": 130,
+        "hitRate": 74.3,
+        "avgOdds": 1.604,
+        "roi": 15.4,
+        "profit": 26.93,
+        "margin95": 11.5
+      },
+      "train": {
+        "bets": 93,
+        "wins": 69,
+        "hitRate": 74.2,
+        "avgOdds": 1.589,
+        "roi": 14.3,
+        "profit": 13.28,
+        "margin95": 15.6
+      },
+      "test": {
+        "bets": 82,
+        "wins": 61,
+        "hitRate": 74.4,
+        "avgOdds": 1.62,
+        "roi": 16.7,
+        "profit": 13.66,
+        "margin95": 17.0
+      },
+      "late90": {
+        "bets": 107,
+        "wins": 77,
+        "hitRate": 72.0,
+        "avgOdds": 1.623,
+        "roi": 10.5,
+        "profit": 11.2,
+        "margin95": 15.0
+      },
+      "zTrain": 1.79,
+      "zAll": 2.62
+    },
+    {
+      "name": "pre-underdog 0.35 leading gold>1500 min 25-45 odds 2.0-3.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 49,
+        "wins": 29,
+        "hitRate": 59.2,
+        "avgOdds": 2.441,
+        "roi": 44.5,
+        "profit": 21.81,
+        "margin95": 33.6
+      },
+      "train": {
+        "bets": 28,
+        "wins": 18,
+        "hitRate": 64.3,
+        "avgOdds": 2.448,
+        "roi": 58.4,
+        "profit": 16.36,
+        "margin95": 44.6
+      },
+      "test": {
+        "bets": 21,
+        "wins": 11,
+        "hitRate": 52.4,
+        "avgOdds": 2.431,
+        "roi": 26.0,
+        "profit": 5.45,
+        "margin95": 51.2
+      },
+      "late90": {
+        "bets": 34,
+        "wins": 19,
+        "hitRate": 55.9,
+        "avgOdds": 2.354,
+        "roi": 25.1,
+        "profit": 8.53,
+        "margin95": 39.1
+      },
+      "zTrain": 2.57,
+      "zAll": 2.6
+    },
+    {
+      "name": "pre-underdog 0.35 leading gold>1500 min 25-45 odds 2.0-4.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 51,
+        "wins": 29,
+        "hitRate": 56.9,
+        "avgOdds": 2.518,
+        "roi": 41.5,
+        "profit": 21.19,
+        "margin95": 33.8
+      },
+      "train": {
+        "bets": 29,
+        "wins": 18,
+        "hitRate": 62.1,
+        "avgOdds": 2.498,
+        "roi": 53.0,
+        "profit": 15.36,
+        "margin95": 44.5
+      },
+      "test": {
+        "bets": 22,
+        "wins": 11,
+        "hitRate": 50.0,
+        "avgOdds": 2.544,
+        "roi": 26.5,
+        "profit": 5.83,
+        "margin95": 51.9
+      },
+      "late90": {
+        "bets": 35,
+        "wins": 19,
+        "hitRate": 54.3,
+        "avgOdds": 2.5,
+        "roi": 28.6,
+        "profit": 10.02,
+        "margin95": 40.6
+      },
+      "zTrain": 2.33,
+      "zAll": 2.41
+    },
+    {
+      "name": "pre-underdog 0.4 leading gold>3000 min 25-45 odds 2.0-4.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 49,
+        "wins": 26,
+        "hitRate": 53.1,
+        "avgOdds": 2.456,
+        "roi": 28.2,
+        "profit": 13.8,
+        "margin95": 33.8
+      },
+      "train": {
+        "bets": 27,
+        "wins": 15,
+        "hitRate": 55.6,
+        "avgOdds": 2.423,
+        "roi": 32.1,
+        "profit": 8.66,
+        "margin95": 45.0
+      },
+      "test": {
+        "bets": 22,
+        "wins": 11,
+        "hitRate": 50.0,
+        "avgOdds": 2.496,
+        "roi": 23.4,
+        "profit": 5.14,
+        "margin95": 51.1
+      },
+      "late90": {
+        "bets": 34,
+        "wins": 20,
+        "hitRate": 58.8,
+        "avgOdds": 2.388,
+        "roi": 33.4,
+        "profit": 11.37,
+        "margin95": 39.6
+      },
+      "zTrain": 1.4,
+      "zAll": 1.63
+    },
+    {
+      "name": "towers+2 gold>0 min 30-55 odds 2.0-3.5",
+      "family": "objectives",
+      "all": {
+        "bets": 76,
+        "wins": 40,
+        "hitRate": 52.6,
+        "avgOdds": 2.388,
+        "roi": 28.2,
+        "profit": 21.4,
+        "margin95": 26.5
+      },
+      "train": {
+        "bets": 47,
+        "wins": 27,
+        "hitRate": 57.4,
+        "avgOdds": 2.403,
+        "roi": 39.5,
+        "profit": 18.55,
+        "margin95": 33.9
+      },
+      "test": {
+        "bets": 29,
+        "wins": 13,
+        "hitRate": 44.8,
+        "avgOdds": 2.364,
+        "roi": 9.8,
+        "profit": 2.85,
+        "margin95": 42.5
+      },
+      "late90": {
+        "bets": 47,
+        "wins": 26,
+        "hitRate": 55.3,
+        "avgOdds": 2.527,
+        "roi": 34.2,
+        "profit": 16.08,
+        "margin95": 35.3
+      },
+      "zTrain": 2.28,
+      "zAll": 2.08
+    },
+    {
+      "name": "pre-underdog 0.35 leading gold>0 min 25-45 odds 2.0-3.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 81,
+        "wins": 43,
+        "hitRate": 53.1,
+        "avgOdds": 2.482,
+        "roi": 26.7,
+        "profit": 21.66,
+        "margin95": 26.5
+      },
+      "train": {
+        "bets": 48,
+        "wins": 28,
+        "hitRate": 58.3,
+        "avgOdds": 2.461,
+        "roi": 40.8,
+        "profit": 19.58,
+        "margin95": 34.2
+      },
+      "test": {
+        "bets": 33,
+        "wins": 15,
+        "hitRate": 45.5,
+        "avgOdds": 2.512,
+        "roi": 6.3,
+        "profit": 2.08,
+        "margin95": 42.0
+      },
+      "late90": {
+        "bets": 56,
+        "wins": 28,
+        "hitRate": 50.0,
+        "avgOdds": 2.892,
+        "roi": 24.0,
+        "profit": 13.42,
+        "margin95": 36.0
+      },
+      "zTrain": 2.34,
+      "zAll": 1.98
+    },
+    {
+      "name": "pre-underdog 0.45 leading gold>3000 min 25-45 odds 2.0-4.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 60,
+        "wins": 32,
+        "hitRate": 53.3,
+        "avgOdds": 2.414,
+        "roi": 25.9,
+        "profit": 15.57,
+        "margin95": 30.1
+      },
+      "train": {
+        "bets": 33,
+        "wins": 18,
+        "hitRate": 54.5,
+        "avgOdds": 2.411,
+        "roi": 27.6,
+        "profit": 9.1,
+        "margin95": 40.5
+      },
+      "test": {
+        "bets": 27,
+        "wins": 14,
+        "hitRate": 51.9,
+        "avgOdds": 2.418,
+        "roi": 24.0,
+        "profit": 6.47,
+        "margin95": 44.9
+      },
+      "late90": {
+        "bets": 39,
+        "wins": 22,
+        "hitRate": 56.4,
+        "avgOdds": 2.399,
+        "roi": 25.1,
+        "profit": 9.8,
+        "margin95": 37.1
+      },
+      "zTrain": 1.33,
+      "zAll": 1.69
+    },
+    {
+      "name": "pre-underdog 0.4 leading gold>3000 min 25-45 odds 2.0-3.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 48,
+        "wins": 26,
+        "hitRate": 54.2,
+        "avgOdds": 2.372,
+        "roi": 25.5,
+        "profit": 12.22,
+        "margin95": 33.1
+      },
+      "train": {
+        "bets": 26,
+        "wins": 15,
+        "hitRate": 57.7,
+        "avgOdds": 2.32,
+        "roi": 32.5,
+        "profit": 8.46,
+        "margin95": 44.2
+      },
+      "test": {
+        "bets": 22,
+        "wins": 11,
+        "hitRate": 50.0,
+        "avgOdds": 2.434,
+        "roi": 17.1,
+        "profit": 3.76,
+        "margin95": 50.0
+      },
+      "late90": {
+        "bets": 33,
+        "wins": 20,
+        "hitRate": 60.6,
+        "avgOdds": 2.219,
+        "roi": 28.5,
+        "profit": 9.4,
+        "margin95": 37.7
+      },
+      "zTrain": 1.44,
+      "zAll": 1.51
+    }
+  ],
+  "candidates": [
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 50,
+        "wins": 39,
+        "hitRate": 78.0,
+        "avgOdds": 1.622,
+        "roi": 24.9,
+        "profit": 12.43,
+        "margin95": 21.9
+      },
+      "train": {
+        "bets": 26,
+        "wins": 20,
+        "hitRate": 76.9,
+        "avgOdds": 1.628,
+        "roi": 25.0,
+        "profit": 6.51,
+        "margin95": 30.5
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.617,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.4
+      },
+      "late90": {
+        "bets": 33,
+        "wins": 23,
+        "hitRate": 69.7,
+        "avgOdds": 1.696,
+        "roi": 11.0,
+        "profit": 3.64,
+        "margin95": 28.5
+      },
+      "zTrain": 1.61,
+      "zAll": 2.23,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2968.39,
+        "bankRoi": 196.8,
+        "bets": 50,
+        "skipped": 0,
+        "maxDdPct": 26.9,
+        "minBank": 880.59
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 6815.57,
+        "bankRoi": 581.6,
+        "bets": 50,
+        "skipped": 0,
+        "maxDdPct": 47.9,
+        "minBank": 755.2
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1680.75,
+        "bankRoi": 68.1,
+        "bets": 24,
+        "skipped": 0,
+        "maxDdPct": 14.9,
+        "minBank": 986.35
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1758.79,
+        "bankRoi": 75.9,
+        "bets": 26,
+        "skipped": 0,
+        "maxDdPct": 26.9,
+        "minBank": 880.59
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 63,
+        "wins": 49,
+        "hitRate": 77.8,
+        "avgOdds": 1.635,
+        "roi": 24.8,
+        "profit": 15.63,
+        "margin95": 19.7
+      },
+      "train": {
+        "bets": 33,
+        "wins": 25,
+        "hitRate": 75.8,
+        "avgOdds": 1.644,
+        "roi": 22.5,
+        "profit": 7.42,
+        "margin95": 27.4
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.625,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.3
+      },
+      "late90": {
+        "bets": 40,
+        "wins": 27,
+        "hitRate": 67.5,
+        "avgOdds": 1.69,
+        "roi": 6.9,
+        "profit": 2.74,
+        "margin95": 25.7
+      },
+      "zTrain": 1.61,
+      "zAll": 2.47,
+      "bank10": {
+        "start": 1000.0,
+        "end": 3932.27,
+        "bankRoi": 293.2,
+        "bets": 63,
+        "skipped": 0,
+        "maxDdPct": 26.8,
+        "minBank": 880.59
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 11112.86,
+        "bankRoi": 1011.3,
+        "bets": 63,
+        "skipped": 0,
+        "maxDdPct": 47.9,
+        "minBank": 755.2
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2074.22,
+        "bankRoi": 107.4,
+        "bets": 30,
+        "skipped": 0,
+        "maxDdPct": 14.9,
+        "minBank": 986.35
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1886.8,
+        "bankRoi": 88.7,
+        "bets": 33,
+        "skipped": 0,
+        "maxDdPct": 26.8,
+        "minBank": 880.59
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 62,
+        "wins": 48,
+        "hitRate": 77.4,
+        "avgOdds": 1.609,
+        "roi": 22.2,
+        "profit": 13.76,
+        "margin95": 19.4
+      },
+      "train": {
+        "bets": 32,
+        "wins": 24,
+        "hitRate": 75.0,
+        "avgOdds": 1.606,
+        "roi": 17.4,
+        "profit": 5.55,
+        "margin95": 27.0
+      },
+      "test": {
+        "bets": 30,
+        "wins": 24,
+        "hitRate": 80.0,
+        "avgOdds": 1.612,
+        "roi": 27.4,
+        "profit": 8.21,
+        "margin95": 28.0
+      },
+      "late90": {
+        "bets": 38,
+        "wins": 26,
+        "hitRate": 68.4,
+        "avgOdds": 1.644,
+        "roi": 6.5,
+        "profit": 2.48,
+        "margin95": 25.5
+      },
+      "zTrain": 1.26,
+      "zAll": 2.24,
+      "bank10": {
+        "start": 1000.0,
+        "end": 3305.68,
+        "bankRoi": 230.6,
+        "bets": 62,
+        "skipped": 0,
+        "maxDdPct": 26.9,
+        "minBank": 880.59
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 8065.13,
+        "bankRoi": 706.5,
+        "bets": 62,
+        "skipped": 0,
+        "maxDdPct": 47.9,
+        "minBank": 755.2
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2074.22,
+        "bankRoi": 107.4,
+        "bets": 30,
+        "skipped": 0,
+        "maxDdPct": 14.9,
+        "minBank": 986.35
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1587.75,
+        "bankRoi": 58.8,
+        "bets": 32,
+        "skipped": 0,
+        "maxDdPct": 26.9,
+        "minBank": 880.59
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 49,
+        "wins": 38,
+        "hitRate": 77.6,
+        "avgOdds": 1.589,
+        "roi": 21.6,
+        "profit": 10.56,
+        "margin95": 21.5
+      },
+      "train": {
+        "bets": 25,
+        "wins": 19,
+        "hitRate": 76.0,
+        "avgOdds": 1.578,
+        "roi": 18.5,
+        "profit": 4.64,
+        "margin95": 29.8
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.6,
+        "roi": 24.7,
+        "profit": 5.93,
+        "margin95": 31.0
+      },
+      "late90": {
+        "bets": 31,
+        "wins": 22,
+        "hitRate": 71.0,
+        "avgOdds": 1.64,
+        "roi": 10.9,
+        "profit": 3.38,
+        "margin95": 28.2
+      },
+      "zTrain": 1.22,
+      "zAll": 1.97,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2495.61,
+        "bankRoi": 149.6,
+        "bets": 49,
+        "skipped": 0,
+        "maxDdPct": 26.9,
+        "minBank": 858.35
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 4943.94,
+        "bankRoi": 394.4,
+        "bets": 49,
+        "skipped": 0,
+        "maxDdPct": 47.9,
+        "minBank": 691.07
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1680.75,
+        "bankRoi": 68.1,
+        "bets": 24,
+        "skipped": 0,
+        "maxDdPct": 14.9,
+        "minBank": 986.35
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1480.19,
+        "bankRoi": 48.0,
+        "bets": 25,
+        "skipped": 0,
+        "maxDdPct": 26.9,
+        "minBank": 858.35
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 115,
+        "wins": 85,
+        "hitRate": 73.9,
+        "avgOdds": 1.644,
+        "roi": 19.5,
+        "profit": 22.44,
+        "margin95": 14.7
+      },
+      "train": {
+        "bets": 57,
+        "wins": 41,
+        "hitRate": 71.9,
+        "avgOdds": 1.658,
+        "roi": 16.6,
+        "profit": 9.45,
+        "margin95": 21.1
+      },
+      "test": {
+        "bets": 58,
+        "wins": 44,
+        "hitRate": 75.9,
+        "avgOdds": 1.63,
+        "roi": 22.4,
+        "profit": 12.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 49,
+        "hitRate": 67.1,
+        "avgOdds": 1.674,
+        "roi": 11.0,
+        "profit": 7.99,
+        "margin95": 18.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.61,
+      "bank10": {
+        "start": 1000.0,
+        "end": 6604.05,
+        "bankRoi": 560.4,
+        "bets": 115,
+        "skipped": 0,
+        "maxDdPct": 31.0,
+        "minBank": 899.5
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 23078.88,
+        "bankRoi": 2207.9,
+        "bets": 115,
+        "skipped": 0,
+        "maxDdPct": 56.9,
+        "minBank": 799.5
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3059.64,
+        "bankRoi": 206.0,
+        "bets": 58,
+        "skipped": 0,
+        "maxDdPct": 19.0,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2139.98,
+        "bankRoi": 114.0,
+        "bets": 57,
+        "skipped": 0,
+        "maxDdPct": 31.0,
+        "minBank": 899.5
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 84,
+        "hitRate": 74.3,
+        "avgOdds": 1.624,
+        "roi": 19.0,
+        "profit": 21.48,
+        "margin95": 14.6
+      },
+      "train": {
+        "bets": 56,
+        "wins": 40,
+        "hitRate": 71.4,
+        "avgOdds": 1.628,
+        "roi": 13.4,
+        "profit": 7.49,
+        "margin95": 20.8
+      },
+      "test": {
+        "bets": 57,
+        "wins": 44,
+        "hitRate": 77.2,
+        "avgOdds": 1.619,
+        "roi": 24.5,
+        "profit": 13.99,
+        "margin95": 20.4
+      },
+      "late90": {
+        "bets": 71,
+        "wins": 48,
+        "hitRate": 67.6,
+        "avgOdds": 1.646,
+        "roi": 9.2,
+        "profit": 6.51,
+        "margin95": 18.7
+      },
+      "zTrain": 1.26,
+      "zAll": 2.56,
+      "bank10": {
+        "start": 1000.0,
+        "end": 6088.87,
+        "bankRoi": 508.9,
+        "bets": 113,
+        "skipped": 0,
+        "maxDdPct": 31.0,
+        "minBank": 899.5
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 20148.7,
+        "bankRoi": 1914.9,
+        "bets": 113,
+        "skipped": 0,
+        "maxDdPct": 56.9,
+        "minBank": 799.5
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3388.42,
+        "bankRoi": 238.8,
+        "bets": 57,
+        "skipped": 0,
+        "maxDdPct": 19.0,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1785.29,
+        "bankRoi": 78.5,
+        "bets": 56,
+        "skipped": 0,
+        "maxDdPct": 31.0,
+        "minBank": 899.5
+      }
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 72,
+        "wins": 51,
+        "hitRate": 70.8,
+        "avgOdds": 1.682,
+        "roi": 18.1,
+        "profit": 13.01,
+        "margin95": 19.1
+      },
+      "train": {
+        "bets": 34,
+        "wins": 22,
+        "hitRate": 64.7,
+        "avgOdds": 1.736,
+        "roi": 10.6,
+        "profit": 3.61,
+        "margin95": 28.8
+      },
+      "test": {
+        "bets": 38,
+        "wins": 29,
+        "hitRate": 76.3,
+        "avgOdds": 1.633,
+        "roi": 24.7,
+        "profit": 9.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 45,
+        "wins": 28,
+        "hitRate": 62.2,
+        "avgOdds": 1.705,
+        "roi": 6.5,
+        "profit": 2.92,
+        "margin95": 24.5
+      },
+      "zTrain": 0.72,
+      "zAll": 1.86,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2847.37,
+        "bankRoi": 184.7,
+        "bets": 72,
+        "skipped": 0,
+        "maxDdPct": 28.1,
+        "minBank": 899.5
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 5238.79,
+        "bankRoi": 423.9,
+        "bets": 72,
+        "skipped": 0,
+        "maxDdPct": 52.6,
+        "minBank": 781.32
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2259.96,
+        "bankRoi": 126.0,
+        "bets": 38,
+        "skipped": 0,
+        "maxDdPct": 19.1,
+        "minBank": 938.29
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1256.74,
+        "bankRoi": 25.7,
+        "bets": 34,
+        "skipped": 0,
+        "maxDdPct": 28.1,
+        "minBank": 899.5
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 116,
+        "wins": 84,
+        "hitRate": 72.4,
+        "avgOdds": 1.671,
+        "roi": 18.0,
+        "profit": 20.9,
+        "margin95": 14.9
+      },
+      "train": {
+        "bets": 61,
+        "wins": 42,
+        "hitRate": 68.9,
+        "avgOdds": 1.682,
+        "roi": 12.7,
+        "profit": 7.74,
+        "margin95": 20.7
+      },
+      "test": {
+        "bets": 55,
+        "wins": 42,
+        "hitRate": 76.4,
+        "avgOdds": 1.657,
+        "roi": 23.9,
+        "profit": 13.15,
+        "margin95": 21.4
+      },
+      "late90": {
+        "bets": 75,
+        "wins": 52,
+        "hitRate": 69.3,
+        "avgOdds": 1.705,
+        "roi": 17.6,
+        "profit": 13.17,
+        "margin95": 19.0
+      },
+      "zTrain": 1.2,
+      "zAll": 2.37,
+      "bank10": {
+        "start": 1000.0,
+        "end": 5531.35,
+        "bankRoi": 453.1,
+        "bets": 116,
+        "skipped": 0,
+        "maxDdPct": 28.6,
+        "minBank": 899.5
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 15592.04,
+        "bankRoi": 1459.2,
+        "bets": 116,
+        "skipped": 0,
+        "maxDdPct": 55.2,
+        "minBank": 799.5
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3124.01,
+        "bankRoi": 212.4,
+        "bets": 55,
+        "skipped": 0,
+        "maxDdPct": 19.0,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1759.07,
+        "bankRoi": 75.9,
+        "bets": 61,
+        "skipped": 0,
+        "maxDdPct": 28.6,
+        "minBank": 899.5
+      }
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 70,
+        "wins": 50,
+        "hitRate": 71.4,
+        "avgOdds": 1.649,
+        "roi": 17.2,
+        "profit": 12.05,
+        "margin95": 18.9
+      },
+      "train": {
+        "bets": 33,
+        "wins": 21,
+        "hitRate": 63.6,
+        "avgOdds": 1.687,
+        "roi": 5.0,
+        "profit": 1.65,
+        "margin95": 28.3
+      },
+      "test": {
+        "bets": 37,
+        "wins": 29,
+        "hitRate": 78.4,
+        "avgOdds": 1.616,
+        "roi": 28.1,
+        "profit": 10.4,
+        "margin95": 25.3
+      },
+      "late90": {
+        "bets": 43,
+        "wins": 27,
+        "hitRate": 62.8,
+        "avgOdds": 1.66,
+        "roi": 3.3,
+        "profit": 1.44,
+        "margin95": 24.3
+      },
+      "zTrain": 0.35,
+      "zAll": 1.79,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2625.78,
+        "bankRoi": 162.6,
+        "bets": 70,
+        "skipped": 0,
+        "maxDdPct": 28.1,
+        "minBank": 899.5
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 4571.67,
+        "bankRoi": 357.2,
+        "bets": 70,
+        "skipped": 0,
+        "maxDdPct": 52.6,
+        "minBank": 780.61
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2502.84,
+        "bankRoi": 150.3,
+        "bets": 37,
+        "skipped": 0,
+        "maxDdPct": 19.0,
+        "minBank": 938.29
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1048.58,
+        "bankRoi": 4.9,
+        "bets": 33,
+        "skipped": 0,
+        "maxDdPct": 28.1,
+        "minBank": 899.5
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 113,
+        "wins": 82,
+        "hitRate": 72.6,
+        "avgOdds": 1.644,
+        "roi": 16.5,
+        "profit": 18.69,
+        "margin95": 14.8
+      },
+      "train": {
+        "bets": 59,
+        "wins": 40,
+        "hitRate": 67.8,
+        "avgOdds": 1.65,
+        "roi": 7.7,
+        "profit": 4.53,
+        "margin95": 20.6
+      },
+      "test": {
+        "bets": 54,
+        "wins": 42,
+        "hitRate": 77.8,
+        "avgOdds": 1.639,
+        "roi": 26.2,
+        "profit": 14.15,
+        "margin95": 21.3
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 50,
+        "hitRate": 68.5,
+        "avgOdds": 1.662,
+        "roi": 12.4,
+        "profit": 9.05,
+        "margin95": 18.7
+      },
+      "zTrain": 0.73,
+      "zAll": 2.19,
+      "bank10": {
+        "start": 1000.0,
+        "end": 4526.95,
+        "bankRoi": 352.7,
+        "bets": 113,
+        "skipped": 0,
+        "maxDdPct": 39.1,
+        "minBank": 899.5
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 10889.79,
+        "bankRoi": 989.0,
+        "bets": 113,
+        "skipped": 0,
+        "maxDdPct": 66.7,
+        "minBank": 799.5
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3460.11,
+        "bankRoi": 246.0,
+        "bets": 54,
+        "skipped": 0,
+        "maxDdPct": 19.0,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1304.15,
+        "bankRoi": 30.4,
+        "bets": 59,
+        "skipped": 0,
+        "maxDdPct": 39.1,
+        "minBank": 899.5
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 150,
+        "wins": 109,
+        "hitRate": 72.7,
+        "avgOdds": 1.642,
+        "roi": 15.9,
+        "profit": 23.88,
+        "margin95": 12.8
+      },
+      "train": {
+        "bets": 85,
+        "wins": 60,
+        "hitRate": 70.6,
+        "avgOdds": 1.638,
+        "roi": 11.4,
+        "profit": 9.68,
+        "margin95": 17.0
+      },
+      "test": {
+        "bets": 65,
+        "wins": 49,
+        "hitRate": 75.4,
+        "avgOdds": 1.646,
+        "roi": 21.9,
+        "profit": 14.21,
+        "margin95": 19.5
+      },
+      "late90": {
+        "bets": 96,
+        "wins": 64,
+        "hitRate": 66.7,
+        "avgOdds": 1.675,
+        "roi": 8.7,
+        "profit": 8.39,
+        "margin95": 16.4
+      },
+      "zTrain": 1.31,
+      "zAll": 2.43,
+      "bank10": {
+        "start": 1000.0,
+        "end": 6944.42,
+        "bankRoi": 594.4,
+        "bets": 150,
+        "skipped": 0,
+        "maxDdPct": 38.6,
+        "minBank": 899.0
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 21353.03,
+        "bankRoi": 2035.3,
+        "bets": 150,
+        "skipped": 0,
+        "maxDdPct": 66.8,
+        "minBank": 799.0
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3354.07,
+        "bankRoi": 235.4,
+        "bets": 65,
+        "skipped": 0,
+        "maxDdPct": 27.8,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2053.59,
+        "bankRoi": 105.4,
+        "bets": 85,
+        "skipped": 0,
+        "maxDdPct": 38.6,
+        "minBank": 899.0
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 155,
+        "wins": 111,
+        "hitRate": 71.6,
+        "avgOdds": 1.676,
+        "roi": 15.6,
+        "profit": 24.25,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 88,
+        "wins": 62,
+        "hitRate": 70.5,
+        "avgOdds": 1.676,
+        "roi": 13.5,
+        "profit": 11.88,
+        "margin95": 17.2
+      },
+      "test": {
+        "bets": 67,
+        "wins": 49,
+        "hitRate": 73.1,
+        "avgOdds": 1.676,
+        "roi": 18.5,
+        "profit": 12.37,
+        "margin95": 19.7
+      },
+      "late90": {
+        "bets": 98,
+        "wins": 65,
+        "hitRate": 66.3,
+        "avgOdds": 1.717,
+        "roi": 10.8,
+        "profit": 10.58,
+        "margin95": 16.8
+      },
+      "zTrain": 1.54,
+      "zAll": 2.37,
+      "bank10": {
+        "start": 1000.0,
+        "end": 6945.13,
+        "bankRoi": 594.5,
+        "bets": 155,
+        "skipped": 0,
+        "maxDdPct": 28.1,
+        "minBank": 899.0
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 19957.39,
+        "bankRoi": 1895.7,
+        "bets": 155,
+        "skipped": 0,
+        "maxDdPct": 55.3,
+        "minBank": 799.0
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2763.5,
+        "bankRoi": 176.3,
+        "bets": 67,
+        "skipped": 0,
+        "maxDdPct": 27.8,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2486.62,
+        "bankRoi": 148.7,
+        "bets": 88,
+        "skipped": 0,
+        "maxDdPct": 28.1,
+        "minBank": 899.0
+      }
+    },
+    {
+      "name": "slow-price lead gold>5000 min 12-30 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 175,
+        "wins": 130,
+        "hitRate": 74.3,
+        "avgOdds": 1.604,
+        "roi": 15.4,
+        "profit": 26.93,
+        "margin95": 11.5
+      },
+      "train": {
+        "bets": 93,
+        "wins": 69,
+        "hitRate": 74.2,
+        "avgOdds": 1.589,
+        "roi": 14.3,
+        "profit": 13.28,
+        "margin95": 15.6
+      },
+      "test": {
+        "bets": 82,
+        "wins": 61,
+        "hitRate": 74.4,
+        "avgOdds": 1.62,
+        "roi": 16.7,
+        "profit": 13.66,
+        "margin95": 17.0
+      },
+      "late90": {
+        "bets": 107,
+        "wins": 77,
+        "hitRate": 72.0,
+        "avgOdds": 1.623,
+        "roi": 10.5,
+        "profit": 11.2,
+        "margin95": 15.0
+      },
+      "zTrain": 1.79,
+      "zAll": 2.62,
+      "bank10": {
+        "start": 1000.0,
+        "end": 8942.13,
+        "bankRoi": 794.2,
+        "bets": 175,
+        "skipped": 0,
+        "maxDdPct": 38.2,
+        "minBank": 823.01
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 32438.48,
+        "bankRoi": 3143.8,
+        "bets": 175,
+        "skipped": 0,
+        "maxDdPct": 65.2,
+        "minBank": 605.36
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3060.18,
+        "bankRoi": 206.0,
+        "bets": 82,
+        "skipped": 0,
+        "maxDdPct": 35.4,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2878.04,
+        "bankRoi": 187.8,
+        "bets": 93,
+        "skipped": 0,
+        "maxDdPct": 38.2,
+        "minBank": 823.01
+      }
+    },
+    {
+      "name": "slow-price lead gold>5000 min 18-32 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 185,
+        "wins": 136,
+        "hitRate": 73.5,
+        "avgOdds": 1.632,
+        "roi": 14.9,
+        "profit": 27.56,
+        "margin95": 11.5
+      },
+      "train": {
+        "bets": 101,
+        "wins": 73,
+        "hitRate": 72.3,
+        "avgOdds": 1.626,
+        "roi": 13.1,
+        "profit": 13.24,
+        "margin95": 15.4
+      },
+      "test": {
+        "bets": 84,
+        "wins": 63,
+        "hitRate": 75.0,
+        "avgOdds": 1.64,
+        "roi": 17.1,
+        "profit": 14.33,
+        "margin95": 17.1
+      },
+      "late90": {
+        "bets": 120,
+        "wins": 86,
+        "hitRate": 71.7,
+        "avgOdds": 1.661,
+        "roi": 10.9,
+        "profit": 13.11,
+        "margin95": 14.5
+      },
+      "zTrain": 1.67,
+      "zAll": 2.55,
+      "bank10": {
+        "start": 1000.0,
+        "end": 8929.37,
+        "bankRoi": 792.9,
+        "bets": 185,
+        "skipped": 0,
+        "maxDdPct": 37.4,
+        "minBank": 777.34
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 28348.36,
+        "bankRoi": 2734.8,
+        "bets": 185,
+        "skipped": 0,
+        "maxDdPct": 64.9,
+        "minBank": 498.24
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3267.46,
+        "bankRoi": 226.7,
+        "bets": 84,
+        "skipped": 0,
+        "maxDdPct": 29.0,
+        "minBank": 947.38
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2689.23,
+        "bankRoi": 168.9,
+        "bets": 101,
+        "skipped": 0,
+        "maxDdPct": 37.4,
+        "minBank": 777.34
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-30 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 149,
+        "wins": 108,
+        "hitRate": 72.5,
+        "avgOdds": 1.614,
+        "roi": 14.8,
+        "profit": 22.01,
+        "margin95": 12.6
+      },
+      "train": {
+        "bets": 80,
+        "wins": 57,
+        "hitRate": 71.2,
+        "avgOdds": 1.599,
+        "roi": 11.1,
+        "profit": 8.91,
+        "margin95": 17.0
+      },
+      "test": {
+        "bets": 69,
+        "wins": 51,
+        "hitRate": 73.9,
+        "avgOdds": 1.63,
+        "roi": 19.0,
+        "profit": 13.11,
+        "margin95": 18.7
+      },
+      "late90": {
+        "bets": 92,
+        "wins": 61,
+        "hitRate": 66.3,
+        "avgOdds": 1.648,
+        "roi": 6.5,
+        "profit": 5.99,
+        "margin95": 16.4
+      },
+      "zTrain": 1.29,
+      "zAll": 2.3,
+      "bank10": {
+        "start": 1000.0,
+        "end": 5852.93,
+        "bankRoi": 485.3,
+        "bets": 149,
+        "skipped": 0,
+        "maxDdPct": 30.5,
+        "minBank": 950.47
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 15711.45,
+        "bankRoi": 1471.1,
+        "bets": 149,
+        "skipped": 0,
+        "maxDdPct": 57.1,
+        "minBank": 900.92
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2969.87,
+        "bankRoi": 197.0,
+        "bets": 69,
+        "skipped": 0,
+        "maxDdPct": 30.6,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1953.28,
+        "bankRoi": 95.3,
+        "bets": 80,
+        "skipped": 0,
+        "maxDdPct": 30.5,
+        "minBank": 950.47
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-30 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 152,
+        "wins": 109,
+        "hitRate": 71.7,
+        "avgOdds": 1.636,
+        "roi": 14.6,
+        "profit": 22.13,
+        "margin95": 12.7
+      },
+      "train": {
+        "bets": 81,
+        "wins": 58,
+        "hitRate": 71.6,
+        "avgOdds": 1.621,
+        "roi": 13.4,
+        "profit": 10.86,
+        "margin95": 17.2
+      },
+      "test": {
+        "bets": 71,
+        "wins": 51,
+        "hitRate": 71.8,
+        "avgOdds": 1.653,
+        "roi": 15.9,
+        "profit": 11.27,
+        "margin95": 18.8
+      },
+      "late90": {
+        "bets": 94,
+        "wins": 61,
+        "hitRate": 64.9,
+        "avgOdds": 1.679,
+        "roi": 5.9,
+        "profit": 5.54,
+        "margin95": 16.7
+      },
+      "zTrain": 1.53,
+      "zAll": 2.25,
+      "bank10": {
+        "start": 1000.0,
+        "end": 5795.61,
+        "bankRoi": 479.6,
+        "bets": 152,
+        "skipped": 0,
+        "maxDdPct": 30.5,
+        "minBank": 950.47
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 14773.9,
+        "bankRoi": 1377.4,
+        "bets": 152,
+        "skipped": 0,
+        "maxDdPct": 57.1,
+        "minBank": 900.92
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2446.85,
+        "bankRoi": 144.7,
+        "bets": 71,
+        "skipped": 0,
+        "maxDdPct": 30.6,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2341.44,
+        "bankRoi": 134.1,
+        "bets": 81,
+        "skipped": 0,
+        "maxDdPct": 30.5,
+        "minBank": 950.47
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 10-22 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 60,
+        "wins": 52,
+        "hitRate": 86.7,
+        "avgOdds": 1.322,
+        "roi": 14.1,
+        "profit": 8.48,
+        "margin95": 14.4
+      },
+      "train": {
+        "bets": 28,
+        "wins": 24,
+        "hitRate": 85.7,
+        "avgOdds": 1.302,
+        "roi": 10.7,
+        "profit": 3.01,
+        "margin95": 20.4
+      },
+      "test": {
+        "bets": 32,
+        "wins": 28,
+        "hitRate": 87.5,
+        "avgOdds": 1.34,
+        "roi": 17.1,
+        "profit": 5.47,
+        "margin95": 20.2
+      },
+      "late90": {
+        "bets": 43,
+        "wins": 38,
+        "hitRate": 88.4,
+        "avgOdds": 1.31,
+        "roi": 15.0,
+        "profit": 6.44,
+        "margin95": 16.7
+      },
+      "zTrain": 1.03,
+      "zAll": 1.93,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2133.09,
+        "bankRoi": 113.3,
+        "bets": 60,
+        "skipped": 0,
+        "maxDdPct": 19.2,
+        "minBank": 945.68
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 4046.92,
+        "bankRoi": 304.7,
+        "bets": 60,
+        "skipped": 0,
+        "maxDdPct": 37.1,
+        "minBank": 870.44
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1639.92,
+        "bankRoi": 64.0,
+        "bets": 32,
+        "skipped": 0,
+        "maxDdPct": 19.2,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1296.93,
+        "bankRoi": 29.7,
+        "bets": 28,
+        "skipped": 0,
+        "maxDdPct": 15.1,
+        "minBank": 945.68
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-25 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 90,
+        "wins": 63,
+        "hitRate": 70.0,
+        "avgOdds": 1.656,
+        "roi": 13.8,
+        "profit": 12.41,
+        "margin95": 16.7
+      },
+      "train": {
+        "bets": 43,
+        "wins": 30,
+        "hitRate": 69.8,
+        "avgOdds": 1.683,
+        "roi": 14.6,
+        "profit": 6.28,
+        "margin95": 24.7
+      },
+      "test": {
+        "bets": 47,
+        "wins": 33,
+        "hitRate": 70.2,
+        "avgOdds": 1.632,
+        "roi": 13.0,
+        "profit": 6.13,
+        "margin95": 22.7
+      },
+      "late90": {
+        "bets": 59,
+        "wins": 37,
+        "hitRate": 62.7,
+        "avgOdds": 1.65,
+        "roi": 1.6,
+        "profit": 0.94,
+        "margin95": 20.6
+      },
+      "zTrain": 1.16,
+      "zAll": 1.61,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2529.66,
+        "bankRoi": 153.0,
+        "bets": 90,
+        "skipped": 0,
+        "maxDdPct": 33.5,
+        "minBank": 882.41
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 3706.48,
+        "bankRoi": 270.6,
+        "bets": 90,
+        "skipped": 0,
+        "maxDdPct": 61.6,
+        "minBank": 657.42
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1572.46,
+        "bankRoi": 57.2,
+        "bets": 47,
+        "skipped": 0,
+        "maxDdPct": 33.7,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1598.34,
+        "bankRoi": 59.8,
+        "bets": 43,
+        "skipped": 0,
+        "maxDdPct": 28.6,
+        "minBank": 882.41
+      }
+    },
+    {
+      "name": "gold-vs-price gap>0.25 min 12-28 odds 1.05-1.6",
+      "family": "gold-price",
+      "all": {
+        "bets": 127,
+        "wins": 97,
+        "hitRate": 76.4,
+        "avgOdds": 1.488,
+        "roi": 13.4,
+        "profit": 17.06,
+        "margin95": 12.1
+      },
+      "train": {
+        "bets": 67,
+        "wins": 51,
+        "hitRate": 76.1,
+        "avgOdds": 1.489,
+        "roi": 12.9,
+        "profit": 8.66,
+        "margin95": 16.7
+      },
+      "test": {
+        "bets": 60,
+        "wins": 46,
+        "hitRate": 76.7,
+        "avgOdds": 1.486,
+        "roi": 14.0,
+        "profit": 8.39,
+        "margin95": 17.6
+      },
+      "late90": {
+        "bets": 79,
+        "wins": 59,
+        "hitRate": 74.7,
+        "avgOdds": 1.469,
+        "roi": 6.9,
+        "profit": 5.44,
+        "margin95": 15.1
+      },
+      "zTrain": 1.51,
+      "zAll": 2.17,
+      "bank10": {
+        "start": 1000.0,
+        "end": 4006.86,
+        "bankRoi": 300.7,
+        "bets": 127,
+        "skipped": 0,
+        "maxDdPct": 28.8,
+        "minBank": 945.68
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 9090.25,
+        "bankRoi": 809.0,
+        "bets": 127,
+        "skipped": 0,
+        "maxDdPct": 55.3,
+        "minBank": 892.35
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1966.61,
+        "bankRoi": 96.7,
+        "bets": 60,
+        "skipped": 0,
+        "maxDdPct": 29.0,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2015.42,
+        "bankRoi": 101.5,
+        "bets": 67,
+        "skipped": 0,
+        "maxDdPct": 23.5,
+        "minBank": 945.68
+      }
+    },
+    {
+      "name": "slow-price lead gold>5000 min 12-25 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 117,
+        "wins": 86,
+        "hitRate": 73.5,
+        "avgOdds": 1.601,
+        "roi": 13.3,
+        "profit": 15.54,
+        "margin95": 14.0
+      },
+      "train": {
+        "bets": 62,
+        "wins": 45,
+        "hitRate": 72.6,
+        "avgOdds": 1.569,
+        "roi": 10.0,
+        "profit": 6.17,
+        "margin95": 18.8
+      },
+      "test": {
+        "bets": 55,
+        "wins": 41,
+        "hitRate": 74.5,
+        "avgOdds": 1.637,
+        "roi": 17.0,
+        "profit": 9.37,
+        "margin95": 21.1
+      },
+      "late90": {
+        "bets": 72,
+        "wins": 50,
+        "hitRate": 69.4,
+        "avgOdds": 1.597,
+        "roi": 5.8,
+        "profit": 4.2,
+        "margin95": 17.8
+      },
+      "zTrain": 1.04,
+      "zAll": 1.85,
+      "bank10": {
+        "start": 1000.0,
+        "end": 3353.21,
+        "bankRoi": 235.3,
+        "bets": 117,
+        "skipped": 0,
+        "maxDdPct": 49.5,
+        "minBank": 752.38
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 6254.26,
+        "bankRoi": 525.4,
+        "bets": 117,
+        "skipped": 0,
+        "maxDdPct": 78.4,
+        "minBank": 447.69
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2144.86,
+        "bankRoi": 114.5,
+        "bets": 55,
+        "skipped": 0,
+        "maxDdPct": 31.1,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1551.76,
+        "bankRoi": 55.2,
+        "bets": 62,
+        "skipped": 0,
+        "maxDdPct": 49.5,
+        "minBank": 752.38
+      }
+    },
+    {
+      "name": "slow-price lead gold>5000 min 15-28 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 141,
+        "wins": 103,
+        "hitRate": 73.0,
+        "avgOdds": 1.618,
+        "roi": 13.1,
+        "profit": 18.52,
+        "margin95": 13.0
+      },
+      "train": {
+        "bets": 74,
+        "wins": 55,
+        "hitRate": 74.3,
+        "avgOdds": 1.609,
+        "roi": 14.7,
+        "profit": 10.86,
+        "margin95": 17.8
+      },
+      "test": {
+        "bets": 67,
+        "wins": 48,
+        "hitRate": 71.6,
+        "avgOdds": 1.628,
+        "roi": 11.4,
+        "profit": 7.66,
+        "margin95": 19.0
+      },
+      "late90": {
+        "bets": 85,
+        "wins": 61,
+        "hitRate": 71.8,
+        "avgOdds": 1.632,
+        "roi": 9.8,
+        "profit": 8.34,
+        "margin95": 16.9
+      },
+      "zTrain": 1.62,
+      "zAll": 1.98,
+      "bank10": {
+        "start": 1000.0,
+        "end": 4177.25,
+        "bankRoi": 317.7,
+        "bets": 141,
+        "skipped": 0,
+        "maxDdPct": 38.0,
+        "minBank": 870.2
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 8272.93,
+        "bankRoi": 727.3,
+        "bets": 141,
+        "skipped": 0,
+        "maxDdPct": 65.6,
+        "minBank": 726.27
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1735.36,
+        "bankRoi": 73.5,
+        "bets": 67,
+        "skipped": 0,
+        "maxDdPct": 37.1,
+        "minBank": 921.66
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2368.9,
+        "bankRoi": 136.9,
+        "bets": 74,
+        "skipped": 0,
+        "maxDdPct": 38.0,
+        "minBank": 870.2
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-25 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 88,
+        "wins": 62,
+        "hitRate": 70.5,
+        "avgOdds": 1.63,
+        "roi": 13.0,
+        "profit": 11.45,
+        "margin95": 16.6
+      },
+      "train": {
+        "bets": 42,
+        "wins": 29,
+        "hitRate": 69.0,
+        "avgOdds": 1.643,
+        "roi": 10.3,
+        "profit": 4.32,
+        "margin95": 24.3
+      },
+      "test": {
+        "bets": 46,
+        "wins": 33,
+        "hitRate": 71.7,
+        "avgOdds": 1.618,
+        "roi": 15.5,
+        "profit": 7.13,
+        "margin95": 22.7
+      },
+      "late90": {
+        "bets": 57,
+        "wins": 36,
+        "hitRate": 63.2,
+        "avgOdds": 1.615,
+        "roi": -0.9,
+        "profit": -0.54,
+        "margin95": 20.4
+      },
+      "zTrain": 0.83,
+      "zAll": 1.54,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2331.92,
+        "bankRoi": 133.2,
+        "bets": 88,
+        "skipped": 0,
+        "maxDdPct": 33.6,
+        "minBank": 882.41
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 3233.52,
+        "bankRoi": 223.4,
+        "bets": 88,
+        "skipped": 0,
+        "maxDdPct": 61.6,
+        "minBank": 657.42
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1741.78,
+        "bankRoi": 74.2,
+        "bets": 46,
+        "skipped": 0,
+        "maxDdPct": 33.7,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1333.54,
+        "bankRoi": 33.4,
+        "bets": 42,
+        "skipped": 0,
+        "maxDdPct": 28.6,
+        "minBank": 882.41
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 84,
+        "wins": 70,
+        "hitRate": 83.3,
+        "avgOdds": 1.362,
+        "roi": 12.6,
+        "profit": 10.57,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 43,
+        "wins": 35,
+        "hitRate": 81.4,
+        "avgOdds": 1.367,
+        "roi": 10.1,
+        "profit": 4.33,
+        "margin95": 18.1
+      },
+      "test": {
+        "bets": 41,
+        "wins": 35,
+        "hitRate": 85.4,
+        "avgOdds": 1.358,
+        "roi": 15.2,
+        "profit": 6.24,
+        "margin95": 18.3
+      },
+      "late90": {
+        "bets": 61,
+        "wins": 50,
+        "hitRate": 82.0,
+        "avgOdds": 1.418,
+        "roi": 11.4,
+        "profit": 6.96,
+        "margin95": 16.2
+      },
+      "zTrain": 1.09,
+      "zAll": 1.92,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2480.86,
+        "bankRoi": 148.1,
+        "bets": 84,
+        "skipped": 0,
+        "maxDdPct": 23.1,
+        "minBank": 899.31
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 4969.38,
+        "bankRoi": 396.9,
+        "bets": 84,
+        "skipped": 0,
+        "maxDdPct": 42.9,
+        "minBank": 777.63
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1739.06,
+        "bankRoi": 73.9,
+        "bets": 41,
+        "skipped": 0,
+        "maxDdPct": 23.1,
+        "minBank": 967.29
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1419.63,
+        "bankRoi": 42.0,
+        "bets": 43,
+        "skipped": 0,
+        "maxDdPct": 19.1,
+        "minBank": 899.31
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-25 odds 1.4-3.0",
+      "family": "weaker",
+      "all": {
+        "bets": 121,
+        "wins": 85,
+        "hitRate": 70.2,
+        "avgOdds": 1.643,
+        "roi": 12.6,
+        "profit": 15.23,
+        "margin95": 14.3
+      },
+      "train": {
+        "bets": 62,
+        "wins": 45,
+        "hitRate": 72.6,
+        "avgOdds": 1.627,
+        "roi": 15.8,
+        "profit": 9.82,
+        "margin95": 19.7
+      },
+      "test": {
+        "bets": 59,
+        "wins": 40,
+        "hitRate": 67.8,
+        "avgOdds": 1.661,
+        "roi": 9.2,
+        "profit": 5.4,
+        "margin95": 20.7
+      },
+      "late90": {
+        "bets": 76,
+        "wins": 48,
+        "hitRate": 63.2,
+        "avgOdds": 1.631,
+        "roi": -0.1,
+        "profit": -0.06,
+        "margin95": 17.9
+      },
+      "zTrain": 1.58,
+      "zAll": 1.73,
+      "bank10": {
+        "start": 1000.0,
+        "end": 3108.04,
+        "bankRoi": 210.8,
+        "bets": 121,
+        "skipped": 0,
+        "maxDdPct": 44.1,
+        "minBank": 934.33
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 4843.15,
+        "bankRoi": 384.3,
+        "bets": 121,
+        "skipped": 0,
+        "maxDdPct": 74.0,
+        "minBank": 830.97
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1397.94,
+        "bankRoi": 39.8,
+        "bets": 59,
+        "skipped": 0,
+        "maxDdPct": 44.3,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2198.23,
+        "bankRoi": 119.8,
+        "bets": 62,
+        "skipped": 0,
+        "maxDdPct": 29.9,
+        "minBank": 934.33
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>6000 min 12-30 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 79,
+        "wins": 66,
+        "hitRate": 83.5,
+        "avgOdds": 1.348,
+        "roi": 11.9,
+        "profit": 9.38,
+        "margin95": 13.0
+      },
+      "train": {
+        "bets": 36,
+        "wins": 29,
+        "hitRate": 80.6,
+        "avgOdds": 1.339,
+        "roi": 6.9,
+        "profit": 2.49,
+        "margin95": 19.0
+      },
+      "test": {
+        "bets": 43,
+        "wins": 37,
+        "hitRate": 86.0,
+        "avgOdds": 1.356,
+        "roi": 16.0,
+        "profit": 6.88,
+        "margin95": 17.8
+      },
+      "late90": {
+        "bets": 57,
+        "wins": 48,
+        "hitRate": 84.2,
+        "avgOdds": 1.377,
+        "roi": 11.8,
+        "profit": 6.72,
+        "margin95": 15.9
+      },
+      "zTrain": 0.71,
+      "zAll": 1.79,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2213.64,
+        "bankRoi": 121.4,
+        "bets": 79,
+        "skipped": 0,
+        "maxDdPct": 23.1,
+        "minBank": 857.79
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 3979.6,
+        "bankRoi": 298.0,
+        "bets": 79,
+        "skipped": 0,
+        "maxDdPct": 42.9,
+        "minBank": 707.68
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1850.11,
+        "bankRoi": 85.0,
+        "bets": 43,
+        "skipped": 0,
+        "maxDdPct": 23.1,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1193.48,
+        "bankRoi": 19.3,
+        "bets": 36,
+        "skipped": 0,
+        "maxDdPct": 19.1,
+        "minBank": 857.79
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 12-25 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 117,
+        "wins": 83,
+        "hitRate": 70.9,
+        "avgOdds": 1.611,
+        "roi": 11.9,
+        "profit": 13.97,
+        "margin95": 14.2
+      },
+      "train": {
+        "bets": 61,
+        "wins": 44,
+        "hitRate": 72.1,
+        "avgOdds": 1.598,
+        "roi": 12.9,
+        "profit": 7.86,
+        "margin95": 19.4
+      },
+      "test": {
+        "bets": 56,
+        "wins": 39,
+        "hitRate": 69.6,
+        "avgOdds": 1.624,
+        "roi": 10.9,
+        "profit": 6.11,
+        "margin95": 20.7
+      },
+      "late90": {
+        "bets": 73,
+        "wins": 47,
+        "hitRate": 64.4,
+        "avgOdds": 1.586,
+        "roi": -0.7,
+        "profit": -0.54,
+        "margin95": 17.6
+      },
+      "zTrain": 1.3,
+      "zAll": 1.65,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2816.16,
+        "bankRoi": 181.6,
+        "bets": 117,
+        "skipped": 0,
+        "maxDdPct": 44.2,
+        "minBank": 934.33
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 4191.14,
+        "bankRoi": 319.1,
+        "bets": 117,
+        "skipped": 0,
+        "maxDdPct": 74.0,
+        "minBank": 830.97
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1521.86,
+        "bankRoi": 52.2,
+        "bets": 56,
+        "skipped": 0,
+        "maxDdPct": 44.4,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1833.91,
+        "bankRoi": 83.4,
+        "bets": 61,
+        "skipped": 0,
+        "maxDdPct": 29.9,
+        "minBank": 934.33
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 167,
+        "wins": 133,
+        "hitRate": 79.6,
+        "avgOdds": 1.419,
+        "roi": 11.4,
+        "profit": 19.06,
+        "margin95": 9.8
+      },
+      "train": {
+        "bets": 86,
+        "wins": 66,
+        "hitRate": 76.7,
+        "avgOdds": 1.415,
+        "roi": 6.9,
+        "profit": 5.93,
+        "margin95": 13.6
+      },
+      "test": {
+        "bets": 81,
+        "wins": 67,
+        "hitRate": 82.7,
+        "avgOdds": 1.423,
+        "roi": 16.2,
+        "profit": 13.13,
+        "margin95": 14.2
+      },
+      "late90": {
+        "bets": 116,
+        "wins": 94,
+        "hitRate": 81.0,
+        "avgOdds": 1.453,
+        "roi": 15.1,
+        "profit": 17.46,
+        "margin95": 12.2
+      },
+      "zTrain": 0.99,
+      "zAll": 2.28,
+      "bank10": {
+        "start": 1000.0,
+        "end": 4764.89,
+        "bankRoi": 376.5,
+        "bets": 167,
+        "skipped": 0,
+        "maxDdPct": 28.4,
+        "minBank": 924.52
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 12766.62,
+        "bankRoi": 1176.7,
+        "bets": 167,
+        "skipped": 0,
+        "maxDdPct": 51.2,
+        "minBank": 844.38
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3154.42,
+        "bankRoi": 215.4,
+        "bets": 81,
+        "skipped": 0,
+        "maxDdPct": 19.0,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1498.1,
+        "bankRoi": 49.8,
+        "bets": 86,
+        "skipped": 0,
+        "maxDdPct": 28.4,
+        "minBank": 924.52
+      }
+    },
+    {
+      "name": "rax>=2 t3>=0 min 18-40 odds 1.2-1.8",
+      "family": "objectives",
+      "all": {
+        "bets": 57,
+        "wins": 47,
+        "hitRate": 82.5,
+        "avgOdds": 1.367,
+        "roi": 11.0,
+        "profit": 6.28,
+        "margin95": 15.7
+      },
+      "train": {
+        "bets": 40,
+        "wins": 33,
+        "hitRate": 82.5,
+        "avgOdds": 1.374,
+        "roi": 11.8,
+        "profit": 4.71,
+        "margin95": 18.9
+      },
+      "test": {
+        "bets": 17,
+        "wins": 14,
+        "hitRate": 82.4,
+        "avgOdds": 1.353,
+        "roi": 9.2,
+        "profit": 1.57,
+        "margin95": 28.2
+      },
+      "late90": {
+        "bets": 35,
+        "wins": 31,
+        "hitRate": 88.6,
+        "avgOdds": 1.403,
+        "roi": 24.2,
+        "profit": 8.47,
+        "margin95": 21.0
+      },
+      "zTrain": 1.22,
+      "zAll": 1.37,
+      "bank10": {
+        "start": 1000.0,
+        "end": 1684.85,
+        "bankRoi": 68.5,
+        "bets": 57,
+        "skipped": 0,
+        "maxDdPct": 22.0,
+        "minBank": 1000.0
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 2421.8,
+        "bankRoi": 142.2,
+        "bets": 57,
+        "skipped": 0,
+        "maxDdPct": 44.1,
+        "minBank": 1000.0
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1131.99,
+        "bankRoi": 13.2,
+        "bets": 17,
+        "skipped": 0,
+        "maxDdPct": 15.3,
+        "minBank": 846.55
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1484.22,
+        "bankRoi": 48.4,
+        "bets": 40,
+        "skipped": 0,
+        "maxDdPct": 19.9,
+        "minBank": 1000.0
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-30 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 182,
+        "wins": 146,
+        "hitRate": 80.2,
+        "avgOdds": 1.4,
+        "roi": 11.0,
+        "profit": 20.01,
+        "margin95": 9.2
+      },
+      "train": {
+        "bets": 93,
+        "wins": 73,
+        "hitRate": 78.5,
+        "avgOdds": 1.384,
+        "roi": 7.3,
+        "profit": 6.83,
+        "margin95": 12.6
+      },
+      "test": {
+        "bets": 89,
+        "wins": 73,
+        "hitRate": 82.0,
+        "avgOdds": 1.416,
+        "roi": 14.8,
+        "profit": 13.19,
+        "margin95": 13.4
+      },
+      "late90": {
+        "bets": 124,
+        "wins": 98,
+        "hitRate": 79.0,
+        "avgOdds": 1.424,
+        "roi": 9.2,
+        "profit": 11.4,
+        "margin95": 11.5
+      },
+      "zTrain": 1.14,
+      "zAll": 2.35,
+      "bank10": {
+        "start": 1000.0,
+        "end": 5151.57,
+        "bankRoi": 415.2,
+        "bets": 182,
+        "skipped": 0,
+        "maxDdPct": 30.1,
+        "minBank": 924.52
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 14227.3,
+        "bankRoi": 1322.7,
+        "bets": 182,
+        "skipped": 0,
+        "maxDdPct": 55.2,
+        "minBank": 844.38
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 3129.75,
+        "bankRoi": 213.0,
+        "bets": 89,
+        "skipped": 0,
+        "maxDdPct": 21.9,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1630.07,
+        "bankRoi": 63.0,
+        "bets": 93,
+        "skipped": 0,
+        "maxDdPct": 30.1,
+        "minBank": 924.52
+      }
+    },
+    {
+      "name": "slow-price lead gold>5000 min 20-35 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 197,
+        "wins": 138,
+        "hitRate": 70.1,
+        "avgOdds": 1.647,
+        "roi": 10.8,
+        "profit": 21.33,
+        "margin95": 11.2
+      },
+      "train": {
+        "bets": 108,
+        "wins": 74,
+        "hitRate": 68.5,
+        "avgOdds": 1.634,
+        "roi": 8.4,
+        "profit": 9.08,
+        "margin95": 15.0
+      },
+      "test": {
+        "bets": 89,
+        "wins": 64,
+        "hitRate": 71.9,
+        "avgOdds": 1.663,
+        "roi": 13.8,
+        "profit": 12.25,
+        "margin95": 16.9
+      },
+      "late90": {
+        "bets": 122,
+        "wins": 83,
+        "hitRate": 68.0,
+        "avgOdds": 1.665,
+        "roi": 4.6,
+        "profit": 5.66,
+        "margin95": 14.5
+      },
+      "zTrain": 1.1,
+      "zAll": 1.89,
+      "bank10": {
+        "start": 1000.0,
+        "end": 4221.74,
+        "bankRoi": 322.2,
+        "bets": 197,
+        "skipped": 0,
+        "maxDdPct": 52.7,
+        "minBank": 621.29
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 4902.36,
+        "bankRoi": 390.2,
+        "bets": 197,
+        "skipped": 0,
+        "maxDdPct": 82.6,
+        "minBank": 260.72
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2520.77,
+        "bankRoi": 152.1,
+        "bets": 89,
+        "skipped": 0,
+        "maxDdPct": 42.0,
+        "minBank": 855.07
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1656.41,
+        "bankRoi": 65.6,
+        "bets": 108,
+        "skipped": 0,
+        "maxDdPct": 52.7,
+        "minBank": 621.29
+      }
+    },
+    {
+      "name": "rax>=2 t3>=1 min 18-40 odds 1.2-1.8",
+      "family": "objectives",
+      "all": {
+        "bets": 56,
+        "wins": 46,
+        "hitRate": 82.1,
+        "avgOdds": 1.365,
+        "roi": 10.3,
+        "profit": 5.78,
+        "margin95": 15.8
+      },
+      "train": {
+        "bets": 40,
+        "wins": 33,
+        "hitRate": 82.5,
+        "avgOdds": 1.374,
+        "roi": 11.8,
+        "profit": 4.71,
+        "margin95": 18.9
+      },
+      "test": {
+        "bets": 16,
+        "wins": 13,
+        "hitRate": 81.2,
+        "avgOdds": 1.343,
+        "roi": 6.7,
+        "profit": 1.07,
+        "margin95": 28.7
+      },
+      "late90": {
+        "bets": 34,
+        "wins": 30,
+        "hitRate": 88.2,
+        "avgOdds": 1.398,
+        "roi": 23.3,
+        "profit": 7.91,
+        "margin95": 21.2
+      },
+      "zTrain": 1.22,
+      "zAll": 1.28,
+      "bank10": {
+        "start": 1000.0,
+        "end": 1604.93,
+        "bankRoi": 60.5,
+        "bets": 56,
+        "skipped": 0,
+        "maxDdPct": 22.0,
+        "minBank": 1000.0
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 2201.76,
+        "bankRoi": 120.2,
+        "bets": 56,
+        "skipped": 0,
+        "maxDdPct": 44.1,
+        "minBank": 1000.0
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1078.41,
+        "bankRoi": 7.8,
+        "bets": 16,
+        "skipped": 0,
+        "maxDdPct": 15.3,
+        "minBank": 846.55
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1484.22,
+        "bankRoi": 48.4,
+        "bets": 40,
+        "skipped": 0,
+        "maxDdPct": 19.9,
+        "minBank": 1000.0
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 12-25 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 76,
+        "wins": 63,
+        "hitRate": 82.9,
+        "avgOdds": 1.329,
+        "roi": 9.8,
+        "profit": 7.43,
+        "margin95": 12.9
+      },
+      "train": {
+        "bets": 38,
+        "wins": 31,
+        "hitRate": 81.6,
+        "avgOdds": 1.32,
+        "roi": 7.1,
+        "profit": 2.71,
+        "margin95": 18.0
+      },
+      "test": {
+        "bets": 38,
+        "wins": 32,
+        "hitRate": 84.2,
+        "avgOdds": 1.338,
+        "roi": 12.4,
+        "profit": 4.71,
+        "margin95": 18.5
+      },
+      "late90": {
+        "bets": 57,
+        "wins": 47,
+        "hitRate": 82.5,
+        "avgOdds": 1.327,
+        "roi": 7.8,
+        "profit": 4.42,
+        "margin95": 14.8
+      },
+      "zTrain": 0.78,
+      "zAll": 1.49,
+      "bank10": {
+        "start": 1000.0,
+        "end": 1843.45,
+        "bankRoi": 84.3,
+        "bets": 76,
+        "skipped": 0,
+        "maxDdPct": 27.2,
+        "minBank": 945.68
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 2820.15,
+        "bankRoi": 182.0,
+        "bets": 76,
+        "skipped": 0,
+        "maxDdPct": 48.9,
+        "minBank": 889.14
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1496.93,
+        "bankRoi": 49.7,
+        "bets": 38,
+        "skipped": 0,
+        "maxDdPct": 19.2,
+        "minBank": 956.2
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1227.87,
+        "bankRoi": 22.8,
+        "bets": 38,
+        "skipped": 0,
+        "maxDdPct": 27.2,
+        "minBank": 945.68
+      }
+    },
+    {
+      "name": "weaker100 ahead gold>6000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 48,
+        "wins": 38,
+        "hitRate": 79.2,
+        "avgOdds": 1.387,
+        "roi": 9.0,
+        "profit": 4.31,
+        "margin95": 17.6
+      },
+      "train": {
+        "bets": 26,
+        "wins": 19,
+        "hitRate": 73.1,
+        "avgOdds": 1.398,
+        "roi": 1.5,
+        "profit": 0.4,
+        "margin95": 24.2
+      },
+      "test": {
+        "bets": 22,
+        "wins": 19,
+        "hitRate": 86.4,
+        "avgOdds": 1.374,
+        "roi": 17.8,
+        "profit": 3.91,
+        "margin95": 25.6
+      },
+      "late90": {
+        "bets": 33,
+        "wins": 24,
+        "hitRate": 72.7,
+        "avgOdds": 1.467,
+        "roi": 2.3,
+        "profit": 0.76,
+        "margin95": 23.3
+      },
+      "zTrain": 0.12,
+      "zAll": 1.0,
+      "bank10": {
+        "start": 1000.0,
+        "end": 1386.86,
+        "bankRoi": 38.7,
+        "bets": 48,
+        "skipped": 0,
+        "maxDdPct": 24.9,
+        "minBank": 801.51
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 1651.12,
+        "bankRoi": 65.1,
+        "bets": 48,
+        "skipped": 0,
+        "maxDdPct": 45.5,
+        "minBank": 604.26
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1421.37,
+        "bankRoi": 42.1,
+        "bets": 22,
+        "skipped": 0,
+        "maxDdPct": 19.1,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 975.93,
+        "bankRoi": -2.4,
+        "bets": 26,
+        "skipped": 0,
+        "maxDdPct": 24.9,
+        "minBank": 801.51
+      }
+    },
+    {
+      "name": "rax>=1 t3>=0 min 18-40 odds 1.2-1.8",
+      "family": "objectives",
+      "all": {
+        "bets": 79,
+        "wins": 63,
+        "hitRate": 79.7,
+        "avgOdds": 1.385,
+        "roi": 8.7,
+        "profit": 6.88,
+        "margin95": 13.7
+      },
+      "train": {
+        "bets": 55,
+        "wins": 44,
+        "hitRate": 80.0,
+        "avgOdds": 1.401,
+        "roi": 10.4,
+        "profit": 5.71,
+        "margin95": 16.7
+      },
+      "test": {
+        "bets": 24,
+        "wins": 19,
+        "hitRate": 79.2,
+        "avgOdds": 1.347,
+        "roi": 4.9,
+        "profit": 1.17,
+        "margin95": 23.6
+      },
+      "late90": {
+        "bets": 49,
+        "wins": 40,
+        "hitRate": 81.6,
+        "avgOdds": 1.455,
+        "roi": 16.5,
+        "profit": 8.08,
+        "margin95": 18.9
+      },
+      "zTrain": 1.21,
+      "zAll": 1.25,
+      "bank10": {
+        "start": 1000.0,
+        "end": 1692.33,
+        "bankRoi": 69.2,
+        "bets": 79,
+        "skipped": 0,
+        "maxDdPct": 38.3,
+        "minBank": 1000.0
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 2217.25,
+        "bankRoi": 121.7,
+        "bets": 79,
+        "skipped": 0,
+        "maxDdPct": 66.3,
+        "minBank": 1000.0
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1068.22,
+        "bankRoi": 6.8,
+        "bets": 24,
+        "skipped": 0,
+        "maxDdPct": 30.1,
+        "minBank": 719.08
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1576.44,
+        "bankRoi": 57.6,
+        "bets": 55,
+        "skipped": 0,
+        "maxDdPct": 32.1,
+        "minBank": 1000.0
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>4000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 231,
+        "wins": 180,
+        "hitRate": 77.9,
+        "avgOdds": 1.41,
+        "roi": 8.7,
+        "profit": 20.06,
+        "margin95": 8.3
+      },
+      "train": {
+        "bets": 128,
+        "wins": 99,
+        "hitRate": 77.3,
+        "avgOdds": 1.411,
+        "roi": 7.8,
+        "profit": 9.92,
+        "margin95": 11.1
+      },
+      "test": {
+        "bets": 103,
+        "wins": 81,
+        "hitRate": 78.6,
+        "avgOdds": 1.408,
+        "roi": 9.8,
+        "profit": 10.14,
+        "margin95": 12.3
+      },
+      "late90": {
+        "bets": 158,
+        "wins": 123,
+        "hitRate": 77.8,
+        "avgOdds": 1.445,
+        "roi": 9.4,
+        "profit": 14.92,
+        "margin95": 10.4
+      },
+      "zTrain": 1.37,
+      "zAll": 2.06,
+      "bank10": {
+        "start": 1000.0,
+        "end": 4623.11,
+        "bankRoi": 362.3,
+        "bets": 231,
+        "skipped": 0,
+        "maxDdPct": 30.9,
+        "minBank": 951.23
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 9401.69,
+        "bankRoi": 840.2,
+        "bets": 231,
+        "skipped": 0,
+        "maxDdPct": 58.7,
+        "minBank": 894.0
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2187.8,
+        "bankRoi": 118.8,
+        "bets": 103,
+        "skipped": 0,
+        "maxDdPct": 27.2,
+        "minBank": 962.85
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 2070.18,
+        "bankRoi": 107.0,
+        "bets": 128,
+        "skipped": 0,
+        "maxDdPct": 30.9,
+        "minBank": 951.23
+      }
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 94,
+        "wins": 72,
+        "hitRate": 76.6,
+        "avgOdds": 1.437,
+        "roi": 8.7,
+        "profit": 8.13,
+        "margin95": 13.4
+      },
+      "train": {
+        "bets": 49,
+        "wins": 35,
+        "hitRate": 71.4,
+        "avgOdds": 1.425,
+        "roi": 0.1,
+        "profit": 0.06,
+        "margin95": 18.2
+      },
+      "test": {
+        "bets": 45,
+        "wins": 37,
+        "hitRate": 82.2,
+        "avgOdds": 1.45,
+        "roi": 17.9,
+        "profit": 8.07,
+        "margin95": 19.6
+      },
+      "late90": {
+        "bets": 58,
+        "wins": 43,
+        "hitRate": 74.1,
+        "avgOdds": 1.492,
+        "roi": 7.6,
+        "profit": 4.42,
+        "margin95": 18.0
+      },
+      "zTrain": 0.01,
+      "zAll": 1.27,
+      "bank10": {
+        "start": 1000.0,
+        "end": 1806.88,
+        "bankRoi": 80.7,
+        "bets": 94,
+        "skipped": 0,
+        "maxDdPct": 37.8,
+        "minBank": 864.38
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 2295.09,
+        "bankRoi": 129.5,
+        "bets": 94,
+        "skipped": 0,
+        "maxDdPct": 66.7,
+        "minBank": 605.15
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 2034.72,
+        "bankRoi": 103.5,
+        "bets": 45,
+        "skipped": 0,
+        "maxDdPct": 19.1,
+        "minBank": 971.73
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 889.75,
+        "bankRoi": -11.0,
+        "bets": 49,
+        "skipped": 0,
+        "maxDdPct": 35.9,
+        "minBank": 889.75
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 12-30 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 114,
+        "wins": 93,
+        "hitRate": 81.6,
+        "avgOdds": 1.333,
+        "roi": 8.5,
+        "profit": 9.73,
+        "margin95": 10.6
+      },
+      "train": {
+        "bets": 56,
+        "wins": 46,
+        "hitRate": 82.1,
+        "avgOdds": 1.323,
+        "roi": 8.1,
+        "profit": 4.52,
+        "margin95": 14.9
+      },
+      "test": {
+        "bets": 58,
+        "wins": 47,
+        "hitRate": 81.0,
+        "avgOdds": 1.342,
+        "roi": 9.0,
+        "profit": 5.21,
+        "margin95": 15.1
+      },
+      "late90": {
+        "bets": 83,
+        "wins": 66,
+        "hitRate": 79.5,
+        "avgOdds": 1.359,
+        "roi": 5.0,
+        "profit": 4.11,
+        "margin95": 12.9
+      },
+      "zTrain": 1.06,
+      "zAll": 1.58,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2152.94,
+        "bankRoi": 115.3,
+        "bets": 114,
+        "skipped": 0,
+        "maxDdPct": 25.6,
+        "minBank": 937.81
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 3398.77,
+        "bankRoi": 239.9,
+        "bets": 114,
+        "skipped": 0,
+        "maxDdPct": 48.1,
+        "minBank": 829.27
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1501.95,
+        "bankRoi": 50.2,
+        "bets": 58,
+        "skipped": 0,
+        "maxDdPct": 25.7,
+        "minBank": 956.2
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1423.3,
+        "bankRoi": 42.3,
+        "bets": 56,
+        "skipped": 0,
+        "maxDdPct": 19.1,
+        "minBank": 937.81
+      }
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 120,
+        "wins": 97,
+        "hitRate": 80.8,
+        "avgOdds": 1.349,
+        "roi": 8.5,
+        "profit": 10.18,
+        "margin95": 10.6
+      },
+      "train": {
+        "bets": 64,
+        "wins": 52,
+        "hitRate": 81.2,
+        "avgOdds": 1.351,
+        "roi": 8.4,
+        "profit": 5.36,
+        "margin95": 14.5
+      },
+      "test": {
+        "bets": 56,
+        "wins": 45,
+        "hitRate": 80.4,
+        "avgOdds": 1.347,
+        "roi": 8.6,
+        "profit": 4.82,
+        "margin95": 15.4
+      },
+      "late90": {
+        "bets": 86,
+        "wins": 67,
+        "hitRate": 77.9,
+        "avgOdds": 1.394,
+        "roi": 4.2,
+        "profit": 3.58,
+        "margin95": 13.3
+      },
+      "zTrain": 1.13,
+      "zAll": 1.57,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2213.51,
+        "bankRoi": 121.4,
+        "bets": 120,
+        "skipped": 0,
+        "maxDdPct": 23.9,
+        "minBank": 899.5
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 3485.64,
+        "bankRoi": 248.6,
+        "bets": 120,
+        "skipped": 0,
+        "maxDdPct": 44.7,
+        "minBank": 799.5
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1445.82,
+        "bankRoi": 44.6,
+        "bets": 56,
+        "skipped": 0,
+        "maxDdPct": 23.3,
+        "minBank": 921.66
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1517.92,
+        "bankRoi": 51.8,
+        "bets": 64,
+        "skipped": 0,
+        "maxDdPct": 23.9,
+        "minBank": 899.5
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 12-25 odds 1.2-1.8",
+      "family": "weaker",
+      "all": {
+        "bets": 145,
+        "wins": 115,
+        "hitRate": 79.3,
+        "avgOdds": 1.392,
+        "roi": 8.2,
+        "profit": 11.95,
+        "margin95": 10.2
+      },
+      "train": {
+        "bets": 73,
+        "wins": 57,
+        "hitRate": 78.1,
+        "avgOdds": 1.372,
+        "roi": 4.9,
+        "profit": 3.58,
+        "margin95": 14.0
+      },
+      "test": {
+        "bets": 72,
+        "wins": 58,
+        "hitRate": 80.6,
+        "avgOdds": 1.412,
+        "roi": 11.6,
+        "profit": 8.37,
+        "margin95": 14.8
+      },
+      "late90": {
+        "bets": 101,
+        "wins": 78,
+        "hitRate": 77.2,
+        "avgOdds": 1.377,
+        "roi": 1.2,
+        "profit": 1.24,
+        "margin95": 12.0
+      },
+      "zTrain": 0.69,
+      "zAll": 1.59,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2458.54,
+        "bankRoi": 145.9,
+        "bets": 145,
+        "skipped": 0,
+        "maxDdPct": 33.8,
+        "minBank": 924.52
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 3735.94,
+        "bankRoi": 273.6,
+        "bets": 145,
+        "skipped": 0,
+        "maxDdPct": 61.8,
+        "minBank": 844.38
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1996.68,
+        "bankRoi": 99.7,
+        "bets": 72,
+        "skipped": 0,
+        "maxDdPct": 33.8,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1226.25,
+        "bankRoi": 22.6,
+        "bets": 73,
+        "skipped": 0,
+        "maxDdPct": 33.8,
+        "minBank": 924.52
+      }
+    },
+    {
+      "name": "weaker60 ahead gold>3000 min 10-22 odds 1.03-1.25",
+      "family": "weaker",
+      "all": {
+        "bets": 140,
+        "wins": 130,
+        "hitRate": 92.9,
+        "avgOdds": 1.166,
+        "roi": 8.1,
+        "profit": 11.4,
+        "margin95": 6.8
+      },
+      "train": {
+        "bets": 83,
+        "wins": 75,
+        "hitRate": 90.4,
+        "avgOdds": 1.172,
+        "roi": 5.7,
+        "profit": 4.74,
+        "margin95": 8.9
+      },
+      "test": {
+        "bets": 57,
+        "wins": 55,
+        "hitRate": 96.5,
+        "avgOdds": 1.158,
+        "roi": 11.7,
+        "profit": 6.65,
+        "margin95": 10.3
+      },
+      "late90": {
+        "bets": 105,
+        "wins": 97,
+        "hitRate": 92.4,
+        "avgOdds": 1.175,
+        "roi": 8.1,
+        "profit": 8.54,
+        "margin95": 8.0
+      },
+      "zTrain": 1.26,
+      "zAll": 2.36,
+      "bank10": {
+        "start": 1000.0,
+        "end": 2758.56,
+        "bankRoi": 175.9,
+        "bets": 140,
+        "skipped": 0,
+        "maxDdPct": 22.0,
+        "minBank": 924.71
+      },
+      "bank20": {
+        "start": 1000.0,
+        "end": 6860.39,
+        "bankRoi": 586.0,
+        "bets": 140,
+        "skipped": 0,
+        "maxDdPct": 43.0,
+        "minBank": 803.57
+      },
+      "testBank10": {
+        "start": 1000.0,
+        "end": 1872.38,
+        "bankRoi": 87.2,
+        "bets": 57,
+        "skipped": 0,
+        "maxDdPct": 17.6,
+        "minBank": 1000.0
+      },
+      "trainBank10": {
+        "start": 1000.0,
+        "end": 1464.01,
+        "bankRoi": 46.4,
+        "bets": 83,
+        "skipped": 0,
+        "maxDdPct": 22.0,
+        "minBank": 924.71
+      }
+    }
+  ],
+  "walkForward": {
+    "bets": {
+      "bets": 172,
+      "wins": 83,
+      "hitRate": 48.3,
+      "avgOdds": 2.2,
+      "roi": -7.2,
+      "profit": -12.41,
+      "margin95": 16.4
+    },
+    "log": [
+      {
+        "month": "2026-05",
+        "rule": "odds-crash drop>0.08 min 10-25 odds 1.8-3.5",
+        "trainZ": 1.96,
+        "train": {
+          "bets": 195,
+          "wins": 95,
+          "hitRate": 48.7,
+          "avgOdds": 2.435,
+          "roi": 16.8,
+          "profit": 32.79,
+          "margin95": 16.8
+        },
+        "next": {
+          "bets": 93,
+          "wins": 36,
+          "hitRate": 38.7,
+          "avgOdds": 2.445,
+          "roi": -13.7,
+          "profit": -12.74,
+          "margin95": 24.4
+        }
+      },
+      {
+        "month": "2026-06",
+        "rule": "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+        "trainZ": 2.32,
+        "train": {
+          "bets": 62,
+          "wins": 34,
+          "hitRate": 54.8,
+          "avgOdds": 2.508,
+          "roi": 36.2,
+          "profit": 22.47,
+          "margin95": 30.6
+        },
+        "next": {
+          "bets": 2,
+          "wins": 0,
+          "hitRate": 0.0,
+          "avgOdds": 2.19,
+          "roi": -100.0,
+          "profit": -2.0,
+          "margin95": 151.2
+        }
+      },
+      {
+        "month": "2026-07",
+        "rule": "weaker60 ahead gold>1500 min 18-35 odds 1.03-1.25",
+        "trainZ": 2.25,
+        "train": {
+          "bets": 70,
+          "wins": 67,
+          "hitRate": 95.7,
+          "avgOdds": 1.155,
+          "roi": 10.6,
+          "profit": 7.41,
+          "margin95": 9.2
+        },
+        "next": {
+          "bets": 8,
+          "wins": 8,
+          "hitRate": 100.0,
+          "avgOdds": 1.129,
+          "roi": 12.9,
+          "profit": 1.03,
+          "margin95": 24.9
+        }
+      },
+      {
+        "month": "2026-08",
+        "rule": "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+        "trainZ": 2.47,
+        "train": {
+          "bets": 85,
+          "wins": 46,
+          "hitRate": 54.1,
+          "avgOdds": 2.526,
+          "roi": 33.1,
+          "profit": 28.13,
+          "margin95": 26.3
+        },
+        "next": {
+          "bets": 16,
+          "wins": 8,
+          "hitRate": 50.0,
+          "avgOdds": 2.554,
+          "roi": 28.3,
+          "profit": 4.53,
+          "margin95": 61.1
+        }
+      },
+      {
+        "month": "2026-09",
+        "rule": "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+        "trainZ": 2.63,
+        "train": {
+          "bets": 101,
+          "wins": 54,
+          "hitRate": 53.5,
+          "avgOdds": 2.53,
+          "roi": 32.3,
+          "profit": 32.66,
+          "margin95": 24.1
+        },
+        "next": {
+          "bets": 3,
+          "wins": 2,
+          "hitRate": 66.7,
+          "avgOdds": 2.283,
+          "roi": 53.7,
+          "profit": 1.61,
+          "margin95": 128.2
+        }
+      },
+      {
+        "month": "2026-10",
+        "rule": "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+        "trainZ": 2.72,
+        "train": {
+          "bets": 104,
+          "wins": 56,
+          "hitRate": 53.8,
+          "avgOdds": 2.523,
+          "roi": 33.0,
+          "profit": 34.27,
+          "margin95": 23.7
+        },
+        "next": {
+          "bets": 15,
+          "wins": 7,
+          "hitRate": 46.7,
+          "avgOdds": 2.333,
+          "roi": 7.4,
+          "profit": 1.11,
+          "margin95": 58.4
+        }
+      },
+      {
+        "month": "2026-11",
+        "rule": "weaker60 ahead gold>1500 min 18-35 odds 1.03-1.25",
+        "trainZ": 2.75,
+        "train": {
+          "bets": 125,
+          "wins": 119,
+          "hitRate": 95.2,
+          "avgOdds": 1.153,
+          "roi": 9.6,
+          "profit": 12.02,
+          "margin95": 6.8
+        },
+        "next": {
+          "bets": 24,
+          "wins": 19,
+          "hitRate": 79.2,
+          "avgOdds": 1.142,
+          "roi": -10.0,
+          "profit": -2.4,
+          "margin95": 15.1
+        }
+      },
+      {
+        "month": "2026-12",
+        "rule": "pre-underdog 0.35 leading gold>1500 min 25-45 odds 2.0-4.5",
+        "trainZ": 3.17,
+        "train": {
+          "bets": 40,
+          "wins": 26,
+          "hitRate": 65.0,
+          "avgOdds": 2.522,
+          "roi": 61.8,
+          "profit": 24.73,
+          "margin95": 38.2
+        },
+        "next": {
+          "bets": 11,
+          "wins": 3,
+          "hitRate": 27.3,
+          "avgOdds": 2.5,
+          "roi": -32.2,
+          "profit": -3.54,
+          "margin95": 72.4
+        }
+      }
+    ],
+    "bank10": {
+      "start": 1000.0,
+      "end": 82.02,
+      "bankRoi": -91.8,
+      "bets": 172,
+      "skipped": 0,
+      "maxDdPct": 94.4,
+      "minBank": 56.03
+    }
+  },
+  "portfolio": {
+    "bets": {
+      "bets": 316,
+      "wins": 167,
+      "hitRate": 52.8,
+      "avgOdds": 2.105,
+      "roi": -3.9,
+      "profit": -12.31,
+      "margin95": 11.6
+    },
+    "log": [
+      {
+        "month": "2026-05",
+        "rules": [
+          "odds-crash drop>0.08 min 10-25 odds 1.8-3.5",
+          "gold-vs-price gap>0.25 min 18-35 odds 1.8-4.0",
+          "aegis not-behind min 8-40 odds 2.0-3.5"
+        ],
+        "bets": 111
+      },
+      {
+        "month": "2026-06",
+        "rules": [
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-3.5",
+          "aegis not-behind min 8-40 odds 2.0-3.5"
+        ],
+        "bets": 3
+      },
+      {
+        "month": "2026-07",
+        "rules": [
+          "weaker60 ahead gold>1500 min 18-35 odds 1.03-1.25",
+          "aegis not-behind min 8-40 odds 2.0-3.5",
+          "aegis not-behind min 25-45 odds 1.4-2.5"
+        ],
+        "bets": 46
+      },
+      {
+        "month": "2026-08",
+        "rules": [
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+          "weaker60 ahead gold>1500 min 18-35 odds 1.03-1.25",
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 1.5-2.5"
+        ],
+        "bets": 33
+      },
+      {
+        "month": "2026-09",
+        "rules": [
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+          "pre-underdog 0.4 leading gold>0 min 25-45 odds 2.0-4.5",
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-3.5"
+        ],
+        "bets": 3
+      },
+      {
+        "month": "2026-10",
+        "rules": [
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+          "pre-underdog 0.4 leading gold>0 min 25-45 odds 2.0-4.5",
+          "weaker60 ahead gold>1500 min 18-35 odds 1.03-1.25"
+        ],
+        "bets": 33
+      },
+      {
+        "month": "2026-11",
+        "rules": [
+          "weaker60 ahead gold>1500 min 18-35 odds 1.03-1.25",
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5",
+          "slow-price lead gold>5000 min 12-30 odds>=1.4"
+        ],
+        "bets": 55
+      },
+      {
+        "month": "2026-12",
+        "rules": [
+          "pre-underdog 0.35 leading gold>1500 min 25-45 odds 2.0-4.5",
+          "pre-underdog 0.35 leading gold>0 min 25-45 odds 2.0-3.5",
+          "pre-underdog 0.45 leading gold>0 min 25-45 odds 2.0-4.5"
+        ],
+        "bets": 32
+      }
+    ],
+    "bank10": {
+      "start": 1000.0,
+      "end": 0.44,
+      "bankRoi": -100.0,
+      "bets": 302,
+      "skipped": 14,
+      "maxDdPct": 100.0,
+      "minBank": 0.44
+    }
+  },
+  "tinySample": [
+    {
+      "name": "slow-price lead gold>7000 min 25-45 odds>=2.2",
+      "family": "slow-price",
+      "all": {
+        "bets": 13,
+        "wins": 8,
+        "hitRate": 61.5,
+        "avgOdds": 2.71,
+        "roi": 66.8,
+        "profit": 8.68,
+        "margin95": 71.1
+      },
+      "train": {
+        "bets": 6,
+        "wins": 4,
+        "hitRate": 66.7,
+        "avgOdds": 2.72,
+        "roi": 66.3,
+        "profit": 3.98,
+        "margin95": 104.9
+      },
+      "test": {
+        "bets": 7,
+        "wins": 4,
+        "hitRate": 57.1,
+        "avgOdds": 2.701,
+        "roi": 67.1,
+        "profit": 4.7,
+        "margin95": 96.6
+      },
+      "late90": {
+        "bets": 9,
+        "wins": 6,
+        "hitRate": 66.7,
+        "avgOdds": 2.426,
+        "roi": 45.7,
+        "profit": 4.11,
+        "margin95": 78.0
+      },
+      "zTrain": 1.24,
+      "zAll": 1.84
+    },
+    {
+      "name": "pre-underdog 0.3 leading gold>3000 min 25-45 odds 2.0-4.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 20,
+        "wins": 13,
+        "hitRate": 65.0,
+        "avgOdds": 2.443,
+        "roi": 60.5,
+        "profit": 12.1,
+        "margin95": 52.7
+      },
+      "train": {
+        "bets": 10,
+        "wins": 7,
+        "hitRate": 70.0,
+        "avgOdds": 2.383,
+        "roi": 60.0,
+        "profit": 6.0,
+        "margin95": 72.9
+      },
+      "test": {
+        "bets": 10,
+        "wins": 6,
+        "hitRate": 60.0,
+        "avgOdds": 2.504,
+        "roi": 61.0,
+        "profit": 6.1,
+        "margin95": 76.0
+      },
+      "late90": {
+        "bets": 14,
+        "wins": 8,
+        "hitRate": 57.1,
+        "avgOdds": 2.185,
+        "roi": 26.5,
+        "profit": 3.71,
+        "margin95": 57.0
+      },
+      "zTrain": 1.61,
+      "zAll": 2.25
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-25 odds 2.0-4.5",
+      "family": "weaker",
+      "all": {
+        "bets": 15,
+        "wins": 11,
+        "hitRate": 73.3,
+        "avgOdds": 2.19,
+        "roi": 59.9,
+        "profit": 8.99,
+        "margin95": 55.2
+      },
+      "train": {
+        "bets": 9,
+        "wins": 7,
+        "hitRate": 77.8,
+        "avgOdds": 2.179,
+        "roi": 67.4,
+        "profit": 6.07,
+        "margin95": 70.9
+      },
+      "test": {
+        "bets": 6,
+        "wins": 4,
+        "hitRate": 66.7,
+        "avgOdds": 2.207,
+        "roi": 48.7,
+        "profit": 2.92,
+        "margin95": 87.9
+      },
+      "late90": {
+        "bets": 9,
+        "wins": 7,
+        "hitRate": 77.8,
+        "avgOdds": 2.131,
+        "roi": 72.3,
+        "profit": 6.5,
+        "margin95": 69.5
+      },
+      "zTrain": 1.86,
+      "zAll": 2.13
+    },
+    {
+      "name": "slow-price lead gold>7000 min 30-55 odds>=2.2",
+      "family": "slow-price",
+      "all": {
+        "bets": 19,
+        "wins": 11,
+        "hitRate": 57.9,
+        "avgOdds": 2.776,
+        "roi": 56.2,
+        "profit": 10.68,
+        "margin95": 59.9
+      },
+      "train": {
+        "bets": 11,
+        "wins": 6,
+        "hitRate": 54.5,
+        "avgOdds": 2.83,
+        "roi": 42.9,
+        "profit": 4.72,
+        "margin95": 79.9
+      },
+      "test": {
+        "bets": 8,
+        "wins": 5,
+        "hitRate": 62.5,
+        "avgOdds": 2.702,
+        "roi": 74.5,
+        "profit": 5.96,
+        "margin95": 90.4
+      },
+      "late90": {
+        "bets": 12,
+        "wins": 7,
+        "hitRate": 58.3,
+        "avgOdds": 2.77,
+        "roi": 34.5,
+        "profit": 4.14,
+        "margin95": 75.3
+      },
+      "zTrain": 1.05,
+      "zAll": 1.84
+    },
+    {
+      "name": "pre-underdog 0.3 leading gold>3000 min 25-45 odds 2.0-3.5",
+      "family": "underdog-lead",
+      "all": {
+        "bets": 20,
+        "wins": 13,
+        "hitRate": 65.0,
+        "avgOdds": 2.374,
+        "roi": 53.6,
+        "profit": 10.72,
+        "margin95": 51.4
+      },
+      "train": {
+        "bets": 10,
+        "wins": 7,
+        "hitRate": 70.0,
+        "avgOdds": 2.383,
+        "roi": 60.0,
+        "profit": 6.0,
+        "margin95": 72.9
+      },
+      "test": {
+        "bets": 10,
+        "wins": 6,
+        "hitRate": 60.0,
+        "avgOdds": 2.366,
+        "roi": 47.2,
+        "profit": 4.72,
+        "margin95": 72.4
+      },
+      "late90": {
+        "bets": 14,
+        "wins": 8,
+        "hitRate": 57.1,
+        "avgOdds": 2.008,
+        "roi": 8.8,
+        "profit": 1.23,
+        "margin95": 52.6
+      },
+      "zTrain": 1.61,
+      "zAll": 2.04
+    },
+    {
+      "name": "slow-price lead gold>7000 min 8-40 odds>=2.2",
+      "family": "slow-price",
+      "all": {
+        "bets": 11,
+        "wins": 6,
+        "hitRate": 54.5,
+        "avgOdds": 2.749,
+        "roi": 51.7,
+        "profit": 5.69,
+        "margin95": 78.2
+      },
+      "train": {
+        "bets": 5,
+        "wins": 3,
+        "hitRate": 60.0,
+        "avgOdds": 2.824,
+        "roi": 55.6,
+        "profit": 2.78,
+        "margin95": 118.4
+      },
+      "test": {
+        "bets": 6,
+        "wins": 3,
+        "hitRate": 50.0,
+        "avgOdds": 2.687,
+        "roi": 48.5,
+        "profit": 2.91,
+        "margin95": 103.9
+      },
+      "late90": {
+        "bets": 7,
+        "wins": 4,
+        "hitRate": 57.1,
+        "avgOdds": 2.349,
+        "roi": 10.4,
+        "profit": 0.72,
+        "margin95": 86.1
+      },
+      "zTrain": 0.92,
+      "zAll": 1.3
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 18-35 odds 2.0-4.5",
+      "family": "weaker",
+      "all": {
+        "bets": 18,
+        "wins": 12,
+        "hitRate": 66.7,
+        "avgOdds": 2.291,
+        "roi": 50.0,
+        "profit": 9.0,
+        "margin95": 52.5
+      },
+      "train": {
+        "bets": 8,
+        "wins": 6,
+        "hitRate": 75.0,
+        "avgOdds": 2.26,
+        "roi": 71.9,
+        "profit": 5.75,
+        "margin95": 77.8
+      },
+      "test": {
+        "bets": 10,
+        "wins": 6,
+        "hitRate": 60.0,
+        "avgOdds": 2.316,
+        "roi": 32.5,
+        "profit": 3.25,
+        "margin95": 71.1
+      },
+      "late90": {
+        "bets": 11,
+        "wins": 8,
+        "hitRate": 72.7,
+        "avgOdds": 2.272,
+        "roi": 66.0,
+        "profit": 7.26,
+        "margin95": 66.7
+      },
+      "zTrain": 1.81,
+      "zAll": 1.87
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 10-22 odds 2.0-4.5",
+      "family": "weaker",
+      "all": {
+        "bets": 12,
+        "wins": 8,
+        "hitRate": 66.7,
+        "avgOdds": 2.217,
+        "roi": 47.8,
+        "profit": 5.74,
+        "margin95": 62.4
+      },
+      "train": {
+        "bets": 8,
+        "wins": 6,
+        "hitRate": 75.0,
+        "avgOdds": 2.196,
+        "roi": 62.9,
+        "profit": 5.03,
+        "margin95": 75.8
+      },
+      "test": {
+        "bets": 4,
+        "wins": 2,
+        "hitRate": 50.0,
+        "avgOdds": 2.258,
+        "roi": 17.8,
+        "profit": 0.71,
+        "margin95": 109.9
+      },
+      "late90": {
+        "bets": 9,
+        "wins": 7,
+        "hitRate": 77.8,
+        "avgOdds": 2.131,
+        "roi": 72.3,
+        "profit": 6.5,
+        "margin95": 69.5
+      },
+      "zTrain": 1.63,
+      "zAll": 1.5
+    },
+    {
+      "name": "weaker100 ahead gold>4000 min 12-30 odds 2.0-4.5",
+      "family": "weaker",
+      "all": {
+        "bets": 18,
+        "wins": 12,
+        "hitRate": 66.7,
+        "avgOdds": 2.203,
+        "roi": 44.4,
+        "profit": 7.99,
+        "margin95": 50.7
+      },
+      "train": {
+        "bets": 10,
+        "wins": 7,
+        "hitRate": 70.0,
+        "avgOdds": 2.175,
+        "roi": 50.7,
+        "profit": 5.07,
+        "margin95": 67.2
+      },
+      "test": {
+        "bets": 8,
+        "wins": 5,
+        "hitRate": 62.5,
+        "avgOdds": 2.237,
+        "roi": 36.5,
+        "profit": 2.92,
+        "margin95": 77.1
+      },
+      "late90": {
+        "bets": 11,
+        "wins": 7,
+        "hitRate": 63.6,
+        "avgOdds": 2.194,
+        "roi": 40.9,
+        "profit": 4.5,
+        "margin95": 64.6
+      },
+      "zTrain": 1.48,
+      "zAll": 1.72
+    },
+    {
+      "name": "slow-price lead gold>5000 min 20-35 odds>=2.2",
+      "family": "slow-price",
+      "all": {
+        "bets": 19,
+        "wins": 10,
+        "hitRate": 52.6,
+        "avgOdds": 2.745,
+        "roi": 41.7,
+        "profit": 7.92,
+        "margin95": 59.4
+      },
+      "train": {
+        "bets": 11,
+        "wins": 7,
+        "hitRate": 63.6,
+        "avgOdds": 2.708,
+        "roi": 69.7,
+        "profit": 7.67,
+        "margin95": 77.2
+      },
+      "test": {
+        "bets": 8,
+        "wins": 3,
+        "hitRate": 37.5,
+        "avgOdds": 2.796,
+        "roi": 3.1,
+        "profit": 0.25,
+        "margin95": 92.9
+      },
+      "late90": {
+        "bets": 18,
+        "wins": 9,
+        "hitRate": 50.0,
+        "avgOdds": 3.278,
+        "roi": 19.8,
+        "profit": 3.57,
+        "margin95": 69.7
+      },
+      "zTrain": 1.77,
+      "zAll": 1.38
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 18-35 odds 2.0-4.5",
+      "family": "weaker",
+      "all": {
+        "bets": 11,
+        "wins": 7,
+        "hitRate": 63.6,
+        "avgOdds": 2.213,
+        "roi": 39.5,
+        "profit": 4.35,
+        "margin95": 65.1
+      },
+      "train": {
+        "bets": 6,
+        "wins": 3,
+        "hitRate": 50.0,
+        "avgOdds": 2.27,
+        "roi": 17.5,
+        "profit": 1.05,
+        "margin95": 90.2
+      },
+      "test": {
+        "bets": 5,
+        "wins": 4,
+        "hitRate": 80.0,
+        "avgOdds": 2.144,
+        "roi": 66.0,
+        "profit": 3.3,
+        "margin95": 93.8
+      },
+      "late90": {
+        "bets": 7,
+        "wins": 3,
+        "hitRate": 42.9,
+        "avgOdds": 2.97,
+        "roi": -14.9,
+        "profit": -1.05,
+        "margin95": 104.0
+      },
+      "zTrain": 0.38,
+      "zAll": 1.19
+    },
+    {
+      "name": "weaker60 ahead gold>4000 min 10-22 odds 2.0-4.5",
+      "family": "weaker",
+      "all": {
+        "bets": 17,
+        "wins": 10,
+        "hitRate": 58.8,
+        "avgOdds": 2.284,
+        "roi": 30.4,
+        "profit": 5.17,
+        "margin95": 53.9
+      },
+      "train": {
+        "bets": 9,
+        "wins": 6,
+        "hitRate": 66.7,
+        "avgOdds": 2.174,
+        "roi": 44.8,
+        "profit": 4.03,
+        "margin95": 70.8
+      },
+      "test": {
+        "bets": 8,
+        "wins": 4,
+        "hitRate": 50.0,
+        "avgOdds": 2.406,
+        "roi": 14.3,
+        "profit": 1.14,
+        "margin95": 82.2
+      },
+      "late90": {
+        "bets": 12,
+        "wins": 8,
+        "hitRate": 66.7,
+        "avgOdds": 2.302,
+        "roi": 46.0,
+        "profit": 5.52,
+        "margin95": 64.6
+      },
+      "zTrain": 1.24,
+      "zAll": 1.11
+    },
+    {
+      "name": "slow-price lead gold>7000 min 10-22 odds>=1.4",
+      "family": "slow-price",
+      "all": {
+        "bets": 14,
+        "wins": 11,
+        "hitRate": 78.6,
+        "avgOdds": 1.616,
+        "roi": 27.1,
+        "profit": 3.8,
+        "margin95": 41.1
+      },
+      "train": {
+        "bets": 5,
+        "wins": 4,
+        "hitRate": 80.0,
+        "avgOdds": 1.657,
+        "roi": 37.6,
+        "profit": 1.88,
+        "margin95": 71.1
+      },
+      "test": {
+        "bets": 9,
+        "wins": 7,
+        "hitRate": 77.8,
+        "avgOdds": 1.594,
+        "roi": 21.3,
+        "profit": 1.92,
+        "margin95": 50.3
+      },
+      "late90": {
+        "bets": 10,
+        "wins": 9,
+        "hitRate": 90.0,
+        "avgOdds": 1.636,
+        "roi": 48.6,
+        "profit": 4.86,
+        "margin95": 49.4
+      },
+      "zTrain": 1.04,
+      "zAll": 1.29
+    },
+    {
+      "name": "comeback behind 2500+ mom 2500 min 12-25 odds 2.5-6.0",
+      "family": "comeback",
+      "all": {
+        "bets": 24,
+        "wins": 10,
+        "hitRate": 41.7,
+        "avgOdds": 3.259,
+        "roi": 26.7,
+        "profit": 6.41,
+        "margin95": 60.1
+      },
+      "train": {
+        "bets": 19,
+        "wins": 9,
+        "hitRate": 47.4,
+        "avgOdds": 3.191,
+        "roi": 46.2,
+        "profit": 8.78,
+        "margin95": 66.6
+      },
+      "test": {
+        "bets": 5,
+        "wins": 1,
+        "hitRate": 20.0,
+        "avgOdds": 3.518,
+        "roi": -47.4,
+        "profit": -2.37,
+        "margin95": 139.1
+      },
+      "late90": {
+        "bets": 19,
+        "wins": 6,
+        "hitRate": 31.6,
+        "avgOdds": 4.219,
+        "roi": 11.4,
+        "profit": 2.16,
+        "margin95": 80.7
+      },
+      "zTrain": 1.36,
+      "zAll": 0.87
+    },
+    {
+      "name": "weaker30 ahead gold>6000 min 10-22 odds 1.4-2.2",
+      "family": "weaker",
+      "all": {
+        "bets": 20,
+        "wins": 16,
+        "hitRate": 80.0,
+        "avgOdds": 1.62,
+        "roi": 26.5,
+        "profit": 5.29,
+        "margin95": 34.5
+      },
+      "train": {
+        "bets": 9,
+        "wins": 7,
+        "hitRate": 77.8,
+        "avgOdds": 1.607,
+        "roi": 21.5,
+        "profit": 1.94,
+        "margin95": 50.9
+      },
+      "test": {
+        "bets": 11,
+        "wins": 9,
+        "hitRate": 81.8,
+        "avgOdds": 1.63,
+        "roi": 30.5,
+        "profit": 3.36,
+        "margin95": 46.9
+      },
+      "late90": {
+        "bets": 13,
+        "wins": 11,
+        "hitRate": 84.6,
+        "avgOdds": 1.625,
+        "roi": 27.9,
+        "profit": 3.63,
+        "margin95": 43.0
+      },
+      "zTrain": 0.83,
+      "zAll": 1.5
+    }
+  ],
+  "comboTop": [
+    {
+      "name": "gold>4k + favourite | 15-32 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 29,
+        "wins": 27,
+        "hitRate": 93.1,
+        "avgOdds": 1.497,
+        "roi": 39.0
+      },
+      "test": {
+        "bets": 30,
+        "wins": 21,
+        "hitRate": 70.0,
+        "avgOdds": 1.553,
+        "roi": 9.7
+      },
+      "zTrain": 2.98,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + favourite | 10-25 | odds 1.20-2.20",
+      "family": "combo",
+      "train": {
+        "bets": 66,
+        "wins": 60,
+        "hitRate": 90.9,
+        "avgOdds": 1.293,
+        "roi": 17.8
+      },
+      "test": {
+        "bets": 54,
+        "wins": 39,
+        "hitRate": 72.2,
+        "avgOdds": 1.313,
+        "roi": -4.3
+      },
+      "zTrain": 2.67,
+      "idx": null
+    },
+    {
+      "name": "favourite + model+ | 8-45 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 159,
+        "wins": 114,
+        "hitRate": 71.7,
+        "avgOdds": 1.618,
+        "roi": 15.0
+      },
+      "test": {
+        "bets": 134,
+        "wins": 79,
+        "hitRate": 59.0,
+        "avgOdds": 1.651,
+        "roi": -3.3
+      },
+      "zTrain": 2.4,
+      "idx": null
+    },
+    {
+      "name": "mom+ + model+ | 10-25 | odds 1.05-1.40",
+      "family": "combo",
+      "train": {
+        "bets": 140,
+        "wins": 120,
+        "hitRate": 85.7,
+        "avgOdds": 1.293,
+        "roi": 10.8
+      },
+      "test": {
+        "bets": 88,
+        "wins": 70,
+        "hitRate": 79.5,
+        "avgOdds": 1.307,
+        "roi": 3.8
+      },
+      "zTrain": 2.36,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + favourite | 8-45 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 43,
+        "wins": 36,
+        "hitRate": 83.7,
+        "avgOdds": 1.51,
+        "roi": 25.7
+      },
+      "test": {
+        "bets": 42,
+        "wins": 28,
+        "hitRate": 66.7,
+        "avgOdds": 1.544,
+        "roi": 4.1
+      },
+      "zTrain": 2.36,
+      "idx": null
+    },
+    {
+      "name": "favourite + model+ | 20-40 | odds 1.20-2.20",
+      "family": "combo",
+      "train": {
+        "bets": 115,
+        "wins": 84,
+        "hitRate": 73.0,
+        "avgOdds": 1.593,
+        "roi": 16.8
+      },
+      "test": {
+        "bets": 97,
+        "wins": 56,
+        "hitRate": 57.7,
+        "avgOdds": 1.629,
+        "roi": -7.5
+      },
+      "zTrain": 2.34,
+      "idx": null
+    },
+    {
+      "name": "favourite + model+ | 10-25 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 121,
+        "wins": 88,
+        "hitRate": 72.7,
+        "avgOdds": 1.613,
+        "roi": 16.4
+      },
+      "test": {
+        "bets": 109,
+        "wins": 65,
+        "hitRate": 59.6,
+        "avgOdds": 1.654,
+        "roi": -1.5
+      },
+      "zTrain": 2.31,
+      "idx": null
+    },
+    {
+      "name": "mom+ + kills+ | 15-32 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 27,
+        "wins": 17,
+        "hitRate": 63.0,
+        "avgOdds": 2.43,
+        "roi": 53.0
+      },
+      "test": {
+        "bets": 26,
+        "wins": 8,
+        "hitRate": 30.8,
+        "avgOdds": 2.251,
+        "roi": -32.9
+      },
+      "zTrain": 2.3,
+      "idx": null
+    },
+    {
+      "name": "gold>2k + late | 8-45 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 28,
+        "wins": 18,
+        "hitRate": 64.3,
+        "avgOdds": 2.341,
+        "roi": 49.6
+      },
+      "test": {
+        "bets": 22,
+        "wins": 13,
+        "hitRate": 59.1,
+        "avgOdds": 2.169,
+        "roi": 29.3
+      },
+      "zTrain": 2.27,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 8-45 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 94,
+        "wins": 48,
+        "hitRate": 51.1,
+        "avgOdds": 2.585,
+        "roi": 28.9
+      },
+      "test": {
+        "bets": 70,
+        "wins": 31,
+        "hitRate": 44.3,
+        "avgOdds": 2.531,
+        "roi": 9.8
+      },
+      "zTrain": 2.22,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + favourite | 8-45 | odds 1.20-2.20",
+      "family": "combo",
+      "train": {
+        "bets": 115,
+        "wins": 98,
+        "hitRate": 85.2,
+        "avgOdds": 1.31,
+        "roi": 11.5
+      },
+      "test": {
+        "bets": 97,
+        "wins": 69,
+        "hitRate": 71.1,
+        "avgOdds": 1.325,
+        "roi": -5.9
+      },
+      "zTrain": 2.21,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + favourite | 15-32 | odds 1.20-2.20",
+      "family": "combo",
+      "train": {
+        "bets": 90,
+        "wins": 78,
+        "hitRate": 86.7,
+        "avgOdds": 1.306,
+        "roi": 12.6
+      },
+      "test": {
+        "bets": 76,
+        "wins": 55,
+        "hitRate": 72.4,
+        "avgOdds": 1.327,
+        "roi": -3.4
+      },
+      "zTrain": 2.16,
+      "idx": null
+    },
+    {
+      "name": "kills- + model+ | 15-32 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 125,
+        "wins": 60,
+        "hitRate": 48.0,
+        "avgOdds": 2.696,
+        "roi": 24.5
+      },
+      "test": {
+        "bets": 69,
+        "wins": 21,
+        "hitRate": 30.4,
+        "avgOdds": 2.663,
+        "roi": -21.7
+      },
+      "zTrain": 2.1,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 20-40 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 66,
+        "wins": 35,
+        "hitRate": 53.0,
+        "avgOdds": 2.623,
+        "roi": 32.4
+      },
+      "test": {
+        "bets": 43,
+        "wins": 19,
+        "hitRate": 44.2,
+        "avgOdds": 2.59,
+        "roi": 8.3
+      },
+      "zTrain": 2.07,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 15-32 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 66,
+        "wins": 34,
+        "hitRate": 51.5,
+        "avgOdds": 2.627,
+        "roi": 32.2
+      },
+      "test": {
+        "bets": 51,
+        "wins": 22,
+        "hitRate": 43.1,
+        "avgOdds": 2.484,
+        "roi": 2.8
+      },
+      "zTrain": 2.05,
+      "idx": null
+    },
+    {
+      "name": "mom+ + kills+ | 8-45 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 51,
+        "wins": 29,
+        "hitRate": 56.9,
+        "avgOdds": 2.395,
+        "roi": 33.8
+      },
+      "test": {
+        "bets": 38,
+        "wins": 16,
+        "hitRate": 42.1,
+        "avgOdds": 2.293,
+        "roi": -1.6
+      },
+      "zTrain": 2.05,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 10-25 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 63,
+        "wins": 32,
+        "hitRate": 50.8,
+        "avgOdds": 2.597,
+        "roi": 31.7
+      },
+      "test": {
+        "bets": 40,
+        "wins": 18,
+        "hitRate": 45.0,
+        "avgOdds": 2.465,
+        "roi": 9.3
+      },
+      "zTrain": 1.99,
+      "idx": null
+    },
+    {
+      "name": "towers+ + late | 15-32 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 32,
+        "wins": 19,
+        "hitRate": 59.4,
+        "avgOdds": 2.389,
+        "roi": 41.5
+      },
+      "test": {
+        "bets": 15,
+        "wins": 5,
+        "hitRate": 33.3,
+        "avgOdds": 2.306,
+        "roi": -28.2
+      },
+      "zTrain": 1.99,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + aegis | 10-25 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 30,
+        "wins": 25,
+        "hitRate": 83.3,
+        "avgOdds": 1.542,
+        "roi": 26.2
+      },
+      "test": {
+        "bets": 24,
+        "wins": 17,
+        "hitRate": 70.8,
+        "avgOdds": 1.55,
+        "roi": 9.4
+      },
+      "zTrain": 1.95,
+      "idx": null
+    },
+    {
+      "name": "kills- + model+ | 10-25 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 127,
+        "wins": 58,
+        "hitRate": 45.7,
+        "avgOdds": 2.758,
+        "roi": 22.6
+      },
+      "test": {
+        "bets": 74,
+        "wins": 24,
+        "hitRate": 32.4,
+        "avgOdds": 2.623,
+        "roi": -19.0
+      },
+      "zTrain": 1.92,
+      "idx": null
+    },
+    {
+      "name": "gold>2k + mom+ | 15-32 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 32,
+        "wins": 19,
+        "hitRate": 59.4,
+        "avgOdds": 2.342,
+        "roi": 39.2
+      },
+      "test": {
+        "bets": 28,
+        "wins": 13,
+        "hitRate": 46.4,
+        "avgOdds": 2.281,
+        "roi": 6.8
+      },
+      "zTrain": 1.92,
+      "idx": null
+    },
+    {
+      "name": "gold>2k + favourite | 10-25 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 77,
+        "wins": 59,
+        "hitRate": 76.6,
+        "avgOdds": 1.51,
+        "roi": 15.3
+      },
+      "test": {
+        "bets": 58,
+        "wins": 38,
+        "hitRate": 65.5,
+        "avgOdds": 1.517,
+        "roi": -0.3
+      },
+      "zTrain": 1.88,
+      "idx": null
+    },
+    {
+      "name": "gold>2k + underdog | 20-40 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 60,
+        "wins": 32,
+        "hitRate": 53.3,
+        "avgOdds": 2.406,
+        "roi": 28.7
+      },
+      "test": {
+        "bets": 39,
+        "wins": 16,
+        "hitRate": 41.0,
+        "avgOdds": 2.385,
+        "roi": -5.2
+      },
+      "zTrain": 1.88,
+      "idx": null
+    },
+    {
+      "name": "favourite + model+ | 8-45 | odds 1.20-2.20",
+      "family": "combo",
+      "train": {
+        "bets": 191,
+        "wins": 134,
+        "hitRate": 70.2,
+        "avgOdds": 1.606,
+        "roi": 10.6
+      },
+      "test": {
+        "bets": 171,
+        "wins": 102,
+        "hitRate": 59.6,
+        "avgOdds": 1.654,
+        "roi": -4.5
+      },
+      "zTrain": 1.88,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + aegis | 15-32 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 60,
+        "wins": 46,
+        "hitRate": 76.7,
+        "avgOdds": 1.549,
+        "roi": 17.9
+      },
+      "test": {
+        "bets": 51,
+        "wins": 39,
+        "hitRate": 76.5,
+        "avgOdds": 1.54,
+        "roi": 17.3
+      },
+      "zTrain": 1.87,
+      "idx": null
+    },
+    {
+      "name": "gold>2k + weaker | 20-40 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 46,
+        "wins": 25,
+        "hitRate": 54.3,
+        "avgOdds": 2.388,
+        "roi": 32.4
+      },
+      "test": {
+        "bets": 33,
+        "wins": 15,
+        "hitRate": 45.5,
+        "avgOdds": 2.346,
+        "roi": 4.7
+      },
+      "zTrain": 1.86,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + favourite | 20-40 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 36,
+        "wins": 29,
+        "hitRate": 80.6,
+        "avgOdds": 1.524,
+        "roi": 22.2
+      },
+      "test": {
+        "bets": 35,
+        "wins": 24,
+        "hitRate": 68.6,
+        "avgOdds": 1.538,
+        "roi": 6.2
+      },
+      "zTrain": 1.84,
+      "idx": null
+    },
+    {
+      "name": "gold>2k + xp>2k | 15-32 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 68,
+        "wins": 37,
+        "hitRate": 54.4,
+        "avgOdds": 2.294,
+        "roi": 25.1
+      },
+      "test": {
+        "bets": 65,
+        "wins": 24,
+        "hitRate": 36.9,
+        "avgOdds": 2.254,
+        "roi": -18.0
+      },
+      "zTrain": 1.82,
+      "idx": null
+    },
+    {
+      "name": "favourite + model+ | 10-25 | odds 1.20-2.20",
+      "family": "combo",
+      "train": {
+        "bets": 153,
+        "wins": 109,
+        "hitRate": 71.2,
+        "avgOdds": 1.609,
+        "roi": 11.4
+      },
+      "test": {
+        "bets": 135,
+        "wins": 80,
+        "hitRate": 59.3,
+        "avgOdds": 1.637,
+        "roi": -5.1
+      },
+      "zTrain": 1.8,
+      "idx": null
+    },
+    {
+      "name": "weaker + aegis | 8-45 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 62,
+        "wins": 32,
+        "hitRate": 51.6,
+        "avgOdds": 2.525,
+        "roi": 28.3
+      },
+      "test": {
+        "bets": 40,
+        "wins": 16,
+        "hitRate": 40.0,
+        "avgOdds": 2.615,
+        "roi": 0.7
+      },
+      "zTrain": 1.8,
+      "idx": null
+    }
+  ],
+  "comboHoldout": [
+    {
+      "name": "gold>4k + favourite | 15-32 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 29,
+        "wins": 27,
+        "hitRate": 93.1,
+        "avgOdds": 1.497,
+        "roi": 39.0
+      },
+      "test": {
+        "bets": 30,
+        "wins": 21,
+        "hitRate": 70.0,
+        "avgOdds": 1.553,
+        "roi": 9.7
+      },
+      "zTrain": 2.98,
+      "idx": null
+    },
+    {
+      "name": "mom+ + model+ | 10-25 | odds 1.05-1.40",
+      "family": "combo",
+      "train": {
+        "bets": 140,
+        "wins": 120,
+        "hitRate": 85.7,
+        "avgOdds": 1.293,
+        "roi": 10.8
+      },
+      "test": {
+        "bets": 88,
+        "wins": 70,
+        "hitRate": 79.5,
+        "avgOdds": 1.307,
+        "roi": 3.8
+      },
+      "zTrain": 2.36,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + favourite | 8-45 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 43,
+        "wins": 36,
+        "hitRate": 83.7,
+        "avgOdds": 1.51,
+        "roi": 25.7
+      },
+      "test": {
+        "bets": 42,
+        "wins": 28,
+        "hitRate": 66.7,
+        "avgOdds": 1.544,
+        "roi": 4.1
+      },
+      "zTrain": 2.36,
+      "idx": null
+    },
+    {
+      "name": "gold>2k + late | 8-45 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 28,
+        "wins": 18,
+        "hitRate": 64.3,
+        "avgOdds": 2.341,
+        "roi": 49.6
+      },
+      "test": {
+        "bets": 22,
+        "wins": 13,
+        "hitRate": 59.1,
+        "avgOdds": 2.169,
+        "roi": 29.3
+      },
+      "zTrain": 2.27,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 8-45 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 94,
+        "wins": 48,
+        "hitRate": 51.1,
+        "avgOdds": 2.585,
+        "roi": 28.9
+      },
+      "test": {
+        "bets": 70,
+        "wins": 31,
+        "hitRate": 44.3,
+        "avgOdds": 2.531,
+        "roi": 9.8
+      },
+      "zTrain": 2.22,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 20-40 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 66,
+        "wins": 35,
+        "hitRate": 53.0,
+        "avgOdds": 2.623,
+        "roi": 32.4
+      },
+      "test": {
+        "bets": 43,
+        "wins": 19,
+        "hitRate": 44.2,
+        "avgOdds": 2.59,
+        "roi": 8.3
+      },
+      "zTrain": 2.07,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 15-32 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 66,
+        "wins": 34,
+        "hitRate": 51.5,
+        "avgOdds": 2.627,
+        "roi": 32.2
+      },
+      "test": {
+        "bets": 51,
+        "wins": 22,
+        "hitRate": 43.1,
+        "avgOdds": 2.484,
+        "roi": 2.8
+      },
+      "zTrain": 2.05,
+      "idx": null
+    },
+    {
+      "name": "mom+ + weaker | 10-25 | odds 2.00-3.50",
+      "family": "combo",
+      "train": {
+        "bets": 63,
+        "wins": 32,
+        "hitRate": 50.8,
+        "avgOdds": 2.597,
+        "roi": 31.7
+      },
+      "test": {
+        "bets": 40,
+        "wins": 18,
+        "hitRate": 45.0,
+        "avgOdds": 2.465,
+        "roi": 9.3
+      },
+      "zTrain": 1.99,
+      "idx": null
+    },
+    {
+      "name": "gold>4k + aegis | 10-25 | odds 1.40-2.00",
+      "family": "combo",
+      "train": {
+        "bets": 30,
+        "wins": 25,
+        "hitRate": 83.3,
+        "avgOdds": 1.542,
+        "roi": 26.2
+      },
+      "test": {
+        "bets": 24,
+        "wins": 17,
+        "hitRate": 70.8,
+        "avgOdds": 1.55,
+        "roi": 9.4
+      },
+      "zTrain": 1.95,
+      "idx": null
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "mapsWithPrePrice": 1996,
+  "strongFavouriteBaseline": [
+    "pre-odds under 1.35: 435 maps, favourite won 77.9%, ROI betting before map -3.5%",
+    "pre-odds under 1.5: 832 maps, favourite won 74.6%, ROI betting before map -1.4%"
+  ],
+  "main": [
+    {
+      "rule": "pre-odds 1-1.35, behind 1000+, min 10-32",
+      "comeback": "97/171 56.7%",
+      "early": "69 bets, won 56.5%, odds 1.92, ROI -9.4% ±22.6",
+      "late": "46 bets, won 65.2%, odds 1.72, ROI 6.3% ±24.5",
+      "total": "115 bets, won 60.0%, odds 1.84, ROI -3.1% ±16.7"
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 2500+, min 10-32",
+      "comeback": "50/120 41.7%",
+      "early": "42 bets, won 50.0%, odds 2.15, ROI -3.6% ±32.4",
+      "late": "35 bets, won 48.6%, odds 2.06, ROI -7.4% ±34.0",
+      "total": "77 bets, won 49.4%, odds 2.11, ROI -5.3% ±23.5"
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 4000+, min 10-32",
+      "comeback": "26/87 29.9%",
+      "early": "29 bets, won 34.5%, odds 2.66, ROI -8.8% ±46.9",
+      "late": "19 bets, won 31.6%, odds 2.75, ROI -0.4% ±59.6",
+      "total": "48 bets, won 33.3%, odds 2.70, ROI -5.5% ±36.8"
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 6000+, min 10-32",
+      "comeback": "15/66 22.7%",
+      "early": "18 bets, won 33.3%, odds 3.93, ROI 12.3% ±79.1",
+      "late": "9 bets, won 33.3%, odds 4.27, ROI 46.9% ±118.2",
+      "total": "27 bets, won 33.3%, odds 4.05, ROI 23.9% ±65.8"
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 9000+, min 10-32",
+      "comeback": "3/39 7.7%",
+      "early": "7 bets, won 0.0%, odds 7.07, ROI -100.0% ±182.5",
+      "late": "4 bets, won 0.0%, odds 4.65, ROI -100.0% ±187.1",
+      "total": "11 bets, won 0.0%, odds 6.19, ROI -100.0% ±134.6"
+    },
+    {
+      "rule": "pre-odds 1-1.5, behind 1000+, min 10-32",
+      "comeback": "192/370 51.9%",
+      "early": "143 bets, won 53.1%, odds 1.96, ROI -10.0% ±16.1",
+      "late": "112 bets, won 52.7%, odds 1.94, ROI -7.8% ±17.9",
+      "total": "255 bets, won 52.9%, odds 1.95, ROI -9.0% ±12.0"
+    },
+    {
+      "rule": "pre-odds 1-1.5, behind 2500+, min 10-32",
+      "comeback": "104/271 38.4%",
+      "early": "85 bets, won 41.2%, odds 2.26, ROI -20.0% ±23.9",
+      "late": "81 bets, won 40.7%, odds 2.44, ROI -18.5% ±26.1",
+      "total": "166 bets, won 41.0%, odds 2.35, ROI -19.3% ±17.7"
+    },
+    {
+      "rule": "pre-odds 1-1.5, behind 4000+, min 10-32",
+      "comeback": "55/205 26.8%",
+      "early": "63 bets, won 28.6%, odds 3.08, ROI -27.0% ±35.6",
+      "late": "54 bets, won 27.8%, odds 2.80, ROI -23.6% ±35.7",
+      "total": "117 bets, won 28.2%, odds 2.95, ROI -25.5% ±25.3"
+    },
+    {
+      "rule": "pre-odds 1-1.5, behind 6000+, min 10-32",
+      "comeback": "26/156 16.7%",
+      "early": "45 bets, won 22.2%, odds 4.34, ROI -28.6% ±53.4",
+      "late": "35 bets, won 11.4%, odds 4.18, ROI -57.2% ±59.1",
+      "total": "80 bets, won 17.5%, odds 4.27, ROI -41.1% ±39.6"
+    },
+    {
+      "rule": "pre-odds 1-1.5, behind 9000+, min 10-32",
+      "comeback": "7/98 7.1%",
+      "early": "16 bets, won 6.3%, odds 7.77, ROI -67.7% ±127.5",
+      "late": "15 bets, won 0.0%, odds 5.66, ROI -100.0% ±109.3",
+      "total": "31 bets, won 3.2%, odds 6.75, ROI -83.3% ±84.4"
+    }
+  ],
+  "rulesTried": 91,
+  "profitableEarly": 3,
+  "profitableBoth": 0,
+  "averageRoiEarly": -20.6,
+  "averageRoiLate": -29.6,
+  "bestPickedOnEarly": [
+    {
+      "rule": "pre-odds 1-1.35, behind 2500+, min 10-20",
+      "comeback": "37/85 43.5%",
+      "early": "33 bets, won 54.5%, odds 2.18, ROI 3.4% ±37.0",
+      "late": "27 bets, won 44.4%, odds 2.05, ROI -21.7% ±38.6",
+      "total": "60 bets, won 50.0%, odds 2.12, ROI -7.9% ±26.8",
+      "z": 0.18,
+      "delayed30s": "47 bets, won 53.2%, odds 2.16, ROI 7.4% ±30.8",
+      "bank": {
+        "withFee": 25.86,
+        "noFee": 46.99
+      }
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 2500+, min 20-35",
+      "comeback": "37/108 34.3%",
+      "early": "32 bets, won 50.0%, odds 2.22, ROI 2.5% ±38.2",
+      "late": "21 bets, won 42.9%, odds 2.32, ROI -3.4% ±49.2",
+      "total": "53 bets, won 47.2%, odds 2.26, ROI 0.2% ±30.2",
+      "z": 0.13,
+      "delayed30s": "40 bets, won 45.0%, odds 2.39, ROI -0.8% ±36.5",
+      "bank": {
+        "withFee": 48.72,
+        "noFee": 73.04
+      }
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 1000+, min 20-35",
+      "comeback": "56/134 41.8%",
+      "early": "39 bets, won 53.8%, odds 2.01, ROI 0.2% ±31.5",
+      "late": "23 bets, won 52.2%, odds 2.15, ROI -1.2% ±43.9",
+      "total": "62 bets, won 53.2%, odds 2.06, ROI -0.3% ±25.7",
+      "z": 0.01,
+      "delayed30s": "48 bets, won 56.3%, odds 2.17, ROI 12.7% ±30.5",
+      "bank": {
+        "withFee": 42.61,
+        "noFee": 71.81
+      }
+    },
+    {
+      "rule": "pre-odds 1.5-1.8, behind 1000+, min 10-20, live odds 2+",
+      "comeback": "178/448 39.7%",
+      "early": "124 bets, won 39.5%, odds 2.85, ROI -1.6% ±24.0",
+      "late": "83 bets, won 26.5%, odds 3.12, ROI -29.0% ±31.3",
+      "total": "207 bets, won 34.3%, odds 2.96, ROI -12.6% ±19.1",
+      "z": -0.13,
+      "delayed30s": "179 bets, won 33.0%, odds 2.98, ROI -14.6% ±20.6",
+      "bank": {
+        "withFee": 0.49,
+        "noFee": 1.5
+      }
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 4000+, min 20-35",
+      "comeback": "23/89 25.8%",
+      "early": "27 bets, won 37.0%, odds 2.61, ROI -4.5% ±47.8",
+      "late": "15 bets, won 33.3%, odds 2.59, ROI 2.4% ±63.8",
+      "total": "42 bets, won 35.7%, odds 2.60, ROI -2.0% ±38.2",
+      "z": -0.18,
+      "delayed30s": "32 bets, won 34.4%, odds 2.83, ROI 1.9% ±46.9",
+      "bank": {
+        "withFee": 41.97,
+        "noFee": 61.67
+      }
+    },
+    {
+      "rule": "pre-odds 1-1.35, behind 2500+, min 10-32",
+      "comeback": "50/120 41.7%",
+      "early": "42 bets, won 50.0%, odds 2.15, ROI -3.6% ±32.4",
+      "late": "35 bets, won 48.6%, odds 2.06, ROI -7.4% ±34.0",
+      "total": "77 bets, won 49.4%, odds 2.11, ROI -5.3% ±23.5",
+      "z": -0.22,
+      "delayed30s": "62 bets, won 50.0%, odds 2.13, ROI 0.5% ±26.4",
+      "bank": {
+        "withFee": 13.86,
+        "noFee": 44.88
+      }
+    }
+  ],
+  "bothPeriods": [],
+  "bankMain": {
+    "under 1.35, behind 2500+": {
+      "withFee": 13.86,
+      "noFee": 44.88
+    },
+    "under 1.5, behind 2500+": {
+      "withFee": 0.1,
+      "noFee": 1.68
+    }
+  }
+}

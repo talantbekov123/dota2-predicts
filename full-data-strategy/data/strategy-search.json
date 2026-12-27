@@ -1,0 +1,339 @@
+{
+  "generatedAt": "2026-12-27T10:50:02.588Z",
+  "split": {
+    "searchMaps": 1285,
+    "testMaps": 787,
+    "splitDate": "2026-09-01"
+  },
+  "baselines": {
+    "allFavourites": {
+      "search": "1223 bets, hit 64.0%, odds 1.56, ROI -2.4% ±4.2",
+      "test": "773 bets, hit 63.3%, odds 1.52, ROI -6.8% ±5.1"
+    },
+    "allUnderdogs": {
+      "search": "1223 bets, hit 36.0%, odds 2.64, ROI -12.4% ±6.8",
+      "test": "773 bets, hit 36.7%, odds 2.90, ROI -3.1% ±10.2"
+    }
+  },
+  "rulesTried": 1812,
+  "rulesWithEnoughBets": 868,
+  "profitableInSearch": 124,
+  "ofThoseProfitableInTest": 47,
+  "luck": {
+    "bestZActual": 2.09,
+    "bestZFromLuckMedian": 3.11,
+    "bestZFromLuck95": 4.22,
+    "chanceLuckBeatsBest": 0.9766666666666667,
+    "profitableRulesFromLuckMedian": 310
+  },
+  "top": [
+    {
+      "rule": "pre-map: last map winner, map 2, tier T2-3, odds 1.2-1.6",
+      "search": "79 bets, hit 82.3%, odds 1.41, ROI 15.1% ±12.0",
+      "test": "53 bets, hit 73.6%, odds 1.39, ROI 1.4% ±16.5",
+      "testWith30sDelay": "53 bets, hit 73.6%, odds 1.39, ROI 1.4% ±16.5"
+    },
+    {
+      "rule": "live: leader after xp lead 9000, min 15-25, wait 0, odds 1.2-1.6",
+      "search": "51 bets, hit 86.3%, odds 1.34, ROI 15.6% ±12.9",
+      "test": "65 bets, hit 78.5%, odds 1.33, ROI 3.9% ±13.4",
+      "testWith30sDelay": "46 bets, hit 76.1%, odds 1.32, ROI -0.6% ±16.3"
+    },
+    {
+      "rule": "live: leader after gold lead 9000, min 10-20, wait 0, odds 1.01-99",
+      "search": "55 bets, hit 100.0%, odds 1.06, ROI 6.0% ±1.5",
+      "test": "31 bets, hit 93.5%, odds 1.08, ROI 0.6% ±9.5",
+      "testWith30sDelay": "22 bets, hit 90.9%, odds 1.09, ROI -1.2% ±13.5"
+    },
+    {
+      "rule": "pre-map: last map winner, map any, tier T2-3, odds 1.2-1.6",
+      "search": "96 bets, hit 79.2%, odds 1.42, ROI 11.5% ±11.6",
+      "test": "63 bets, hit 73.0%, odds 1.39, ROI 1.0% ±15.3",
+      "testWith30sDelay": "63 bets, hit 73.0%, odds 1.39, ROI 1.0% ±15.3"
+    },
+    {
+      "rule": "live: leader after gold lead 1500, min 15-25, wait 0, odds 2-99",
+      "search": "72 bets, hit 52.8%, odds 2.57, ROI 25.2% ±28.1",
+      "test": "71 bets, hit 31.0%, odds 2.62, ROI -25.5% ±26.2",
+      "testWith30sDelay": "60 bets, hit 26.7%, odds 2.66, ROI -36.9% ±27.1"
+    },
+    {
+      "rule": "pre-map: higher Elo, map 2, tier T2-3, odds 1.2-1.6",
+      "search": "69 bets, hit 81.2%, odds 1.40, ROI 13.0% ±13.0",
+      "test": "41 bets, hit 70.7%, odds 1.40, ROI -2.8% ±19.3",
+      "testWith30sDelay": "41 bets, hit 70.7%, odds 1.40, ROI -2.8% ±19.3"
+    },
+    {
+      "rule": "pre-map: higher Elo, map any, tier T2-3, odds 1.2-1.6",
+      "search": "145 bets, hit 77.9%, odds 1.40, ROI 8.5% ±9.5",
+      "test": "95 bets, hit 72.6%, odds 1.40, ROI 0.8% ±12.6",
+      "testWith30sDelay": "95 bets, hit 72.6%, odds 1.40, ROI 0.8% ±12.6"
+    },
+    {
+      "rule": "live: leader after gold lead 9000, min 15-25, wait 0, odds 1.01-99",
+      "search": "139 bets, hit 97.1%, odds 1.07, ROI 3.5% ±3.2",
+      "test": "96 bets, hit 94.8%, odds 1.09, ROI 3.2% ±5.1",
+      "testWith30sDelay": "65 bets, hit 93.8%, odds 1.08, ROI 1.9% ±6.6"
+    },
+    {
+      "rule": "live: leader after gold lead 6000, min 10-20, wait 5, odds 1.01-99",
+      "search": "105 bets, hit 89.5%, odds 1.21, ROI 7.2% ±8.5",
+      "test": "64 bets, hit 81.3%, odds 1.22, ROI -6.1% ±11.7",
+      "testWith30sDelay": "49 bets, hit 77.6%, odds 1.23, ROI -9.3% ±14.4"
+    },
+    {
+      "rule": "pre-map: favourite, map any, tier T2-3, odds 1.2-1.6",
+      "search": "222 bets, hit 75.2%, odds 1.42, ROI 6.3% ±8.1",
+      "test": "160 bets, hit 72.5%, odds 1.41, ROI 1.9% ±9.8",
+      "testWith30sDelay": "160 bets, hit 72.5%, odds 1.41, ROI 1.9% ±9.8"
+    },
+    {
+      "rule": "pre-map: radiant, map any, tier T2-3, odds 1.2-1.6",
+      "search": "122 bets, hit 77.0%, odds 1.42, ROI 8.1% ±10.6",
+      "test": "56 bets, hit 73.2%, odds 1.42, ROI 3.9% ±16.7",
+      "testWith30sDelay": "56 bets, hit 73.2%, odds 1.42, ROI 3.9% ±16.7"
+    },
+    {
+      "rule": "pre-map: radiant, map 2, tier T2-3, odds 1.2-1.6",
+      "search": "56 bets, hit 80.4%, odds 1.40, ROI 11.4% ±14.6",
+      "test": "23 bets, hit 65.2%, odds 1.42, ROI -8.1% ±27.7",
+      "testWith30sDelay": "23 bets, hit 65.2%, odds 1.42, ROI -8.1% ±27.7"
+    },
+    {
+      "rule": "live: leader after gold lead 1500, min 15-25, wait 0, odds 2-2.6",
+      "search": "53 bets, hit 54.7%, odds 2.21, ROI 20.1% ±29.6",
+      "test": "48 bets, hit 35.4%, odds 2.29, ROI -20.2% ±30.6",
+      "testWith30sDelay": "38 bets, hit 31.6%, odds 2.27, ROI -29.9% ±33.1"
+    },
+    {
+      "rule": "live: leader after xp lead 9000, min 15-25, wait 0, odds 1.01-99",
+      "search": "285 bets, hit 91.2%, odds 1.15, ROI 3.0% ±4.0",
+      "test": "247 bets, hit 88.3%, odds 1.17, ROI 1.3% ±5.0",
+      "testWith30sDelay": "164 bets, hit 89.0%, odds 1.17, ROI 2.3% ±6.0"
+    },
+    {
+      "rule": "pre-map: underdog, map any, tier T2-3, odds 1.6-2",
+      "search": "55 bets, hit 60.0%, odds 1.93, ROI 16.4% ±25.1",
+      "test": "19 bets, hit 52.6%, odds 1.95, ROI 2.5% ±43.7",
+      "testWith30sDelay": "19 bets, hit 52.6%, odds 1.95, ROI 2.5% ±43.7"
+    }
+  ],
+  "strongestInTestAmongSearchProfitable": [
+    {
+      "rule": "live: leader after xp lead 6000, min 10-20, wait 0, odds 1.2-1.6",
+      "search": "88 bets, hit 77.3%, odds 1.33, ROI 2.9% ±11.8",
+      "test": "78 bets, hit 83.3%, odds 1.36, ROI 12.1% ±11.3"
+    },
+    {
+      "rule": "live: leader after xp lead 6000, min 15-25, wait 0, odds 1.2-1.6",
+      "search": "149 bets, hit 75.2%, odds 1.36, ROI 2.2% ±9.6",
+      "test": "139 bets, hit 80.6%, odds 1.36, ROI 8.8% ±9.0"
+    },
+    {
+      "rule": "pre-map: higher Elo, map 3, tier T1, odds 1.6-2",
+      "search": "58 bets, hit 58.6%, odds 1.79, ROI 5.5% ±22.9",
+      "test": "27 bets, hit 74.1%, odds 1.75, ROI 28.5% ±29.0"
+    },
+    {
+      "rule": "pre-map: favourite, map 1, tier all, odds 1.2-1.6",
+      "search": "262 bets, hit 71.4%, odds 1.41, ROI 0.7% ±7.8",
+      "test": "172 bets, hit 76.2%, odds 1.41, ROI 7.2% ±9.1"
+    },
+    {
+      "rule": "pre-map: favourite, map 1, tier T2-3, odds 1.2-1.6",
+      "search": "92 bets, hit 76.1%, odds 1.41, ROI 6.9% ±12.4",
+      "test": "69 bets, hit 78.3%, odds 1.41, ROI 10.8% ±14.0"
+    },
+    {
+      "rule": "live: leader after gold lead 4000, min 20-32, wait 0, odds 1.2-1.6",
+      "search": "200 bets, hit 76.5%, odds 1.34, ROI 2.4% ±8.0",
+      "test": "145 bets, hit 78.6%, odds 1.34, ROI 5.6% ±9.1"
+    },
+    {
+      "rule": "pre-map: radiant, map 1, tier T2-3, odds 1.2-1.6",
+      "search": "52 bets, hit 76.9%, odds 1.42, ROI 8.1% ±16.3",
+      "test": "26 bets, hit 80.8%, odds 1.42, ROI 14.0% ±21.8"
+    },
+    {
+      "rule": "pre-map: dire, map 1, tier all, odds 1.2-1.6",
+      "search": "135 bets, hit 71.1%, odds 1.41, ROI 0.5% ±10.9",
+      "test": "103 bets, hit 75.7%, odds 1.40, ROI 6.6% ±11.8"
+    }
+  ],
+  "averageTestRoiAllRules": -11.5,
+  "candidates": [
+    {
+      "rule": "pre-map: favourite, map any, tier all, odds 1.2-1.6",
+      "search": "601 bets, hit 71.4%, odds 1.42, ROI 0.9% ±5.2",
+      "test": "414 bets, hit 70.0%, odds 1.42, ROI -1.3% ±6.3",
+      "total": "1015 bets, hit 70.8%, odds 1.42, ROI 0.0% ±4.0",
+      "totalWith30sDelay": "1015 bets, hit 70.8%, odds 1.42, ROI 0.0% ±4.0",
+      "roiAfterFeeAt10Dollars": "-5.0%",
+      "betsNeededToProve": 1731423728,
+      "byMonth": {
+        "2026-02": "26: 6.2%",
+        "2026-03": "101: -3.6%",
+        "2026-04": "127: -0.1%",
+        "2026-05": "142: -1.5%",
+        "2026-06": "8: 25.2%",
+        "2026-07": "101: 6.3%",
+        "2026-08": "96: 1.6%",
+        "2026-09": "94: 3.8%",
+        "2026-10": "89: 1.8%",
+        "2026-11": "78: -13.0%",
+        "2026-12": "153: -0.3%"
+      }
+    },
+    {
+      "rule": "pre-map: favourite, map any, tier T2-3, odds 1.2-1.6",
+      "search": "222 bets, hit 75.2%, odds 1.42, ROI 6.3% ±8.1",
+      "test": "160 bets, hit 72.5%, odds 1.41, ROI 1.9% ±9.8",
+      "total": "382 bets, hit 74.1%, odds 1.42, ROI 4.4% ±6.3",
+      "totalWith30sDelay": "382 bets, hit 74.1%, odds 1.42, ROI 4.4% ±6.3",
+      "roiAfterFeeAt10Dollars": "-0.6%",
+      "betsNeededToProve": 761,
+      "byMonth": {
+        "2026-03": "33: 11.7%",
+        "2026-04": "86: 7.5%",
+        "2026-05": "55: -7.5%",
+        "2026-06": "8: 25.2%",
+        "2026-07": "22: 17.0%",
+        "2026-08": "18: 11.3%",
+        "2026-09": "74: 6.4%",
+        "2026-10": "21: 2.8%",
+        "2026-11": "26: -10.9%",
+        "2026-12": "39: 1.3%"
+      }
+    },
+    {
+      "rule": "pre-map: favourite, map 1, tier all, odds 1.2-1.6",
+      "search": "262 bets, hit 71.4%, odds 1.41, ROI 0.7% ±7.8",
+      "test": "172 bets, hit 76.2%, odds 1.41, ROI 7.2% ±9.1",
+      "total": "434 bets, hit 73.3%, odds 1.41, ROI 3.3% ±5.9",
+      "totalWith30sDelay": "434 bets, hit 73.3%, odds 1.41, ROI 3.3% ±5.9",
+      "roiAfterFeeAt10Dollars": "-1.7%",
+      "betsNeededToProve": 1410,
+      "byMonth": {
+        "2026-02": "11: 6.8%",
+        "2026-03": "43: -1.4%",
+        "2026-04": "51: -6.7%",
+        "2026-05": "66: -4.4%",
+        "2026-06": "4: 2.7%",
+        "2026-07": "47: 12.7%",
+        "2026-08": "40: 5.1%",
+        "2026-09": "40: 9.2%",
+        "2026-10": "38: 14.1%",
+        "2026-11": "31: -11.9%",
+        "2026-12": "63: 11.1%"
+      }
+    },
+    {
+      "rule": "live: leader after xp lead 6000, min 15-25, wait 0, odds 1.2-1.6",
+      "search": "149 bets, hit 75.2%, odds 1.36, ROI 2.2% ±9.6",
+      "test": "139 bets, hit 80.6%, odds 1.36, ROI 8.8% ±9.0",
+      "total": "288 bets, hit 77.8%, odds 1.36, ROI 5.4% ±6.6",
+      "totalWith30sDelay": "215 bets, hit 79.5%, odds 1.35, ROI 6.9% ±7.4",
+      "roiAfterFeeAt10Dollars": "0.4%",
+      "betsNeededToProve": 430,
+      "byMonth": {
+        "2026-02": "12: -21.7%",
+        "2026-03": "23: 6.6%",
+        "2026-04": "29: 16.4%",
+        "2026-05": "35: -8.0%",
+        "2026-06": "6: 34.2%",
+        "2026-07": "15: -10.3%",
+        "2026-08": "29: 6.4%",
+        "2026-09": "26: 3.8%",
+        "2026-10": "29: 2.4%",
+        "2026-11": "28: -5.0%",
+        "2026-12": "56: 21.4%"
+      }
+    },
+    {
+      "rule": "live: leader after gold lead 4000, min 20-32, wait 0, odds 1.2-1.6",
+      "search": "200 bets, hit 76.5%, odds 1.34, ROI 2.4% ±8.0",
+      "test": "145 bets, hit 78.6%, odds 1.34, ROI 5.6% ±9.1",
+      "total": "345 bets, hit 77.4%, odds 1.34, ROI 3.7% ±6.0",
+      "totalWith30sDelay": "274 bets, hit 75.2%, odds 1.34, ROI 0.4% ±7.0",
+      "roiAfterFeeAt10Dollars": "-1.3%",
+      "betsNeededToProve": 900,
+      "byMonth": {
+        "2026-02": "21: 7.9%",
+        "2026-03": "32: 0.0%",
+        "2026-04": "34: -0.5%",
+        "2026-05": "48: 3.8%",
+        "2026-06": "9: -13.4%",
+        "2026-07": "24: 4.6%",
+        "2026-08": "32: 4.9%",
+        "2026-09": "20: 14.4%",
+        "2026-10": "32: -3.7%",
+        "2026-11": "35: -4.5%",
+        "2026-12": "58: 13.7%"
+      }
+    }
+  ],
+  "models": {
+    "preMap": {
+      "weights": {
+        "bias": 0.06489142578269516,
+        "market": 1.3229198023659363,
+        "eloPer100": -0.07479540991097343,
+        "lastMap": 0.019917606027024
+      },
+      "testLogLoss": {
+        "market": 0.6365608347632905,
+        "model": 0.6356694200817052
+      },
+      "bets": {
+        "edge>0%": {
+          "search": "337 bets, hit 67.1%, odds 1.54, ROI 0.7% ±7.8",
+          "test": "263 bets, hit 63.1%, odds 1.58, ROI -2.5% ±9.3"
+        },
+        "edge>3%": {
+          "search": "56 bets, hit 60.7%, odds 1.55, ROI -8.0% ±19.8",
+          "test": "68 bets, hit 67.6%, odds 1.53, ROI 0.2% ±16.8"
+        },
+        "edge>6%": {
+          "search": "4 bets, hit 25.0%, odds 1.83, ROI -55.9% ±74.8",
+          "test": "4 bets, hit 50.0%, odds 1.55, ROI -28.2% ±70.4"
+        },
+        "edge>10%": {
+          "search": "0 bets",
+          "test": "0 bets"
+        }
+      }
+    },
+    "live": {
+      "weights": {
+        "bias": -0.029131181715304884,
+        "market": 1.1952669555989794,
+        "goldPer5k": 0.02089198052544221,
+        "xpPer5k": -0.06842461978645786,
+        "goldXminute": 0.14868666367729763,
+        "eloPer100": -0.10191359281649398
+      },
+      "testLogLoss": {
+        "market": 0.5324892484568191,
+        "model": 0.528469509296254
+      },
+      "bets": {
+        "edge>0%": {
+          "search": "361 bets, hit 64.3%, odds 1.64, ROI -2.2% ±8.2",
+          "test": "273 bets, hit 62.3%, odds 1.72, ROI -2.1% ±10.2"
+        },
+        "edge>3%": {
+          "search": "141 bets, hit 65.2%, odds 1.72, ROI 5.4% ±13.7",
+          "test": "93 bets, hit 66.7%, odds 1.82, ROI 11.5% ±17.9"
+        },
+        "edge>6%": {
+          "search": "57 bets, hit 66.7%, odds 1.79, ROI 8.9% ±20.8",
+          "test": "32 bets, hit 56.3%, odds 1.92, ROI 3.2% ±36.7"
+        },
+        "edge>10%": {
+          "search": "20 bets, hit 55.0%, odds 1.95, ROI -0.2% ±42.3",
+          "test": "14 bets, hit 57.1%, odds 2.11, ROI 15.0% ±57.6"
+        }
+      }
+    }
+  }
+}

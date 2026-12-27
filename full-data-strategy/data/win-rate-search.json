@@ -1,0 +1,316 @@
+{
+  "rulesChecked": 75,
+  "profitableBothPeriods": [
+    {
+      "rule": "min 15-20, gold 3000+, xp 10000+",
+      "winEarly": "798/836 95.5%",
+      "winLate": "389/405 96.0%",
+      "breakEvenOdds": "1.045",
+      "safeMinOdds": "1.060",
+      "moneyEarly": "72 bets, won 94.4%, odds 1.091, ROI 2.2% ±6.0",
+      "moneyLate": "68 bets, won 92.6%, odds 1.141, ROI 5.3% ±7.7",
+      "moneyAll": "140 bets, won 93.6%, odds 1.115, ROI 3.7% ±4.8"
+    },
+    {
+      "rule": "min 15-20, gold 5000+, xp 10000+",
+      "winEarly": "777/814 95.5%",
+      "winLate": "369/383 96.3%",
+      "breakEvenOdds": "1.045",
+      "safeMinOdds": "1.059",
+      "moneyEarly": "70 bets, won 94.3%, odds 1.091, ROI 1.8% ±6.1",
+      "moneyLate": "54 bets, won 92.6%, odds 1.116, ROI 3.4% ±8.4",
+      "moneyAll": "124 bets, won 93.5%, odds 1.102, ROI 2.5% ±5.0"
+    },
+    {
+      "rule": "min 15-20, gold 7000+, xp 0+",
+      "winEarly": "1013/1076 94.1%",
+      "winLate": "455/483 94.2%",
+      "breakEvenOdds": "1.062",
+      "safeMinOdds": "1.077",
+      "moneyEarly": "113 bets, won 94.7%, odds 1.088, ROI 2.7% ±4.8",
+      "moneyLate": "78 bets, won 88.5%, odds 1.152, ROI 0.5% ±8.7",
+      "moneyAll": "191 bets, won 92.1%, odds 1.114, ROI 1.8% ±4.6"
+    },
+    {
+      "rule": "min 15-20, gold 7000+, xp 5000+",
+      "winEarly": "985/1043 94.4%",
+      "winLate": "448/472 94.9%",
+      "breakEvenOdds": "1.057",
+      "safeMinOdds": "1.071",
+      "moneyEarly": "105 bets, won 94.3%, odds 1.078, ROI 1.2% ±4.9",
+      "moneyLate": "73 bets, won 90.4%, odds 1.124, ROI 0.9% ±7.9",
+      "moneyAll": "178 bets, won 92.7%, odds 1.097, ROI 1.1% ±4.3"
+    },
+    {
+      "rule": "min 15-25, gold 3000+, xp 10000+",
+      "winEarly": "1685/1826 92.3%",
+      "winLate": "785/847 92.7%",
+      "breakEvenOdds": "1.082",
+      "safeMinOdds": "1.095",
+      "moneyEarly": "180 bets, won 91.7%, odds 1.126, ROI 2.5% ±4.9",
+      "moneyLate": "147 bets, won 89.8%, odds 1.162, ROI 2.7% ±6.1",
+      "moneyAll": "327 bets, won 90.8%, odds 1.142, ROI 2.6% ±3.9"
+    },
+    {
+      "rule": "min 15-25, gold 5000+, xp 5000+",
+      "winEarly": "2150/2420 88.8%",
+      "winLate": "970/1081 89.7%",
+      "breakEvenOdds": "1.122",
+      "safeMinOdds": "1.136",
+      "moneyEarly": "312 bets, won 88.1%, odds 1.149, ROI 0.2% ±4.3",
+      "moneyLate": "220 bets, won 86.8%, odds 1.168, ROI 0.3% ±5.5",
+      "moneyAll": "532 bets, won 87.6%, odds 1.157, ROI 0.2% ±3.4"
+    },
+    {
+      "rule": "min 15-25, gold 5000+, xp 10000+",
+      "winEarly": "1633/1753 93.2%",
+      "winLate": "757/809 93.6%",
+      "breakEvenOdds": "1.072",
+      "safeMinOdds": "1.084",
+      "moneyEarly": "177 bets, won 92.7%, odds 1.111, ROI 2.2% ±4.5",
+      "moneyLate": "133 bets, won 91.7%, odds 1.136, ROI 3.9% ±5.9",
+      "moneyAll": "310 bets, won 92.3%, odds 1.122, ROI 2.9% ±3.6"
+    },
+    {
+      "rule": "min 15-25, gold 7000+, xp 0+",
+      "winEarly": "1810/1968 92.0%",
+      "winLate": "792/858 92.3%",
+      "breakEvenOdds": "1.086",
+      "safeMinOdds": "1.099",
+      "moneyEarly": "208 bets, won 91.8%, odds 1.105, ROI 0.8% ±4.3",
+      "moneyLate": "152 bets, won 90.1%, odds 1.136, ROI 1.7% ±5.7",
+      "moneyAll": "360 bets, won 91.1%, odds 1.118, ROI 1.2% ±3.5"
+    },
+    {
+      "rule": "min 15-25, gold 7000+, xp 5000+",
+      "winEarly": "1756/1898 92.5%",
+      "winLate": "780/840 92.9%",
+      "breakEvenOdds": "1.080",
+      "safeMinOdds": "1.092",
+      "moneyEarly": "197 bets, won 92.4%, odds 1.096, ROI 0.6% ±4.2",
+      "moneyLate": "145 bets, won 90.3%, odds 1.120, ROI 0.8% ±5.6",
+      "moneyAll": "342 bets, won 91.5%, odds 1.106, ROI 0.7% ±3.4"
+    },
+    {
+      "rule": "min 15-25, gold 7000+, xp 10000+",
+      "winEarly": "1478/1561 94.7%",
+      "winLate": "682/712 95.8%",
+      "breakEvenOdds": "1.052",
+      "safeMinOdds": "1.063",
+      "moneyEarly": "132 bets, won 93.2%, odds 1.086, ROI 0.8% ±4.9",
+      "moneyLate": "101 bets, won 96.0%, odds 1.100, ROI 5.4% ±4.5",
+      "moneyAll": "233 bets, won 94.4%, odds 1.092, ROI 2.8% ±3.4"
+    },
+    {
+      "rule": "min 15-25, gold 9000+, xp 0+",
+      "winEarly": "1346/1410 95.5%",
+      "winLate": "598/616 97.1%",
+      "breakEvenOdds": "1.042",
+      "safeMinOdds": "1.053",
+      "moneyEarly": "110 bets, won 96.4%, odds 1.069, ROI 2.9% ±4.0",
+      "moneyLate": "71 bets, won 93.0%, odds 1.104, ROI 2.5% ±6.9",
+      "moneyAll": "181 bets, won 95.0%, odds 1.083, ROI 2.8% ±3.6"
+    },
+    {
+      "rule": "min 15-25, gold 9000+, xp 5000+",
+      "winEarly": "1333/1396 95.5%",
+      "winLate": "595/613 97.1%",
+      "breakEvenOdds": "1.042",
+      "safeMinOdds": "1.052",
+      "moneyEarly": "109 bets, won 96.3%, odds 1.068, ROI 2.8% ±4.0",
+      "moneyLate": "72 bets, won 93.1%, odds 1.102, ROI 2.4% ±6.7",
+      "moneyAll": "181 bets, won 95.0%, odds 1.082, ROI 2.7% ±3.6"
+    },
+    {
+      "rule": "min 15-25, gold 9000+, xp 10000+",
+      "winEarly": "1215/1262 96.3%",
+      "winLate": "552/566 97.5%",
+      "breakEvenOdds": "1.035",
+      "safeMinOdds": "1.045",
+      "moneyEarly": "87 bets, won 96.6%, odds 1.062, ROI 2.5% ±4.4",
+      "moneyLate": "60 bets, won 95.0%, odds 1.098, ROI 4.0% ±6.4",
+      "moneyAll": "147 bets, won 95.9%, odds 1.077, ROI 3.1% ±3.6"
+    },
+    {
+      "rule": "min 20-30, gold 3000+, xp 0+",
+      "winEarly": "2950/3611 81.7%",
+      "winLate": "1348/1628 82.8%",
+      "breakEvenOdds": "1.219",
+      "safeMinOdds": "1.235",
+      "moneyEarly": "471 bets, won 79.8%, odds 1.308, ROI 0.0% ±5.0",
+      "moneyLate": "323 bets, won 78.9%, odds 1.335, ROI 0.8% ±6.2",
+      "moneyAll": "794 bets, won 79.5%, odds 1.319, ROI 0.3% ±3.9"
+    },
+    {
+      "rule": "min 20-30, gold 3000+, xp 10000+",
+      "winEarly": "2339/2585 90.5%",
+      "winLate": "1094/1212 90.3%",
+      "breakEvenOdds": "1.106",
+      "safeMinOdds": "1.118",
+      "moneyEarly": "256 bets, won 88.3%, odds 1.158, ROI 1.1% ±4.9",
+      "moneyLate": "180 bets, won 87.2%, odds 1.169, ROI 0.2% ±6.0",
+      "moneyAll": "436 bets, won 87.8%, odds 1.163, ROI 0.7% ±3.8"
+    },
+    {
+      "rule": "min 20-30, gold 5000+, xp 10000+",
+      "winEarly": "2269/2478 91.6%",
+      "winLate": "1057/1161 91.0%",
+      "breakEvenOdds": "1.094",
+      "safeMinOdds": "1.106",
+      "moneyEarly": "237 bets, won 89.5%, odds 1.129, ROI 0.0% ±4.6",
+      "moneyLate": "165 bets, won 89.1%, odds 1.148, ROI 1.6% ±5.8",
+      "moneyAll": "402 bets, won 89.3%, odds 1.137, ROI 0.7% ±3.6"
+    },
+    {
+      "rule": "min 25-35, gold 9000+, xp 5000+",
+      "winEarly": "2426/2581 94.0%",
+      "winLate": "1116/1180 94.6%",
+      "breakEvenOdds": "1.062",
+      "safeMinOdds": "1.071",
+      "moneyEarly": "189 bets, won 92.6%, odds 1.086, ROI 0.3% ±4.2",
+      "moneyLate": "96 bets, won 92.7%, odds 1.112, ROI 2.9% ±6.0",
+      "moneyAll": "285 bets, won 92.6%, odds 1.095, ROI 1.2% ±3.4"
+    },
+    {
+      "rule": "min 25-35, gold 9000+, xp 10000+",
+      "winEarly": "2327/2461 94.6%",
+      "winLate": "1079/1137 94.9%",
+      "breakEvenOdds": "1.056",
+      "safeMinOdds": "1.065",
+      "moneyEarly": "164 bets, won 92.7%, odds 1.084, ROI 0.1% ±4.5",
+      "moneyLate": "91 bets, won 94.5%, odds 1.110, ROI 4.7% ±5.5",
+      "moneyAll": "255 bets, won 93.3%, odds 1.093, ROI 1.8% ±3.5"
+    }
+  ],
+  "highestWinRate": [
+    {
+      "rule": "min 15-20, gold 12000+, xp 0+",
+      "winEarly": "231/232 99.6%",
+      "winLate": "92/92 100.0%",
+      "breakEvenOdds": "1.003",
+      "safeMinOdds": "1.018",
+      "moneyEarly": "3 bets, won 100.0%, odds 1.030, ROI 3.0% ±0.8",
+      "moneyLate": "2 bets, won 100.0%, odds 1.080, ROI 8.0% ±6.7",
+      "moneyAll": "5 bets, won 100.0%, odds 1.050, ROI 5.0% ±3.2"
+    },
+    {
+      "rule": "min 15-20, gold 12000+, xp 5000+",
+      "winEarly": "231/232 99.6%",
+      "winLate": "92/92 100.0%",
+      "breakEvenOdds": "1.003",
+      "safeMinOdds": "1.018",
+      "moneyEarly": "3 bets, won 100.0%, odds 1.030, ROI 3.0% ±0.8",
+      "moneyLate": "2 bets, won 100.0%, odds 1.080, ROI 8.0% ±6.7",
+      "moneyAll": "5 bets, won 100.0%, odds 1.050, ROI 5.0% ±3.2"
+    },
+    {
+      "rule": "min 15-20, gold 12000+, xp 10000+",
+      "winEarly": "226/227 99.6%",
+      "winLate": "90/90 100.0%",
+      "breakEvenOdds": "1.003",
+      "safeMinOdds": "1.018",
+      "moneyEarly": "2 bets, won 100.0%, odds 1.030, ROI 2.9% ±1.5",
+      "moneyLate": "2 bets, won 100.0%, odds 1.080, ROI 8.0% ±6.7",
+      "moneyAll": "4 bets, won 100.0%, odds 1.055, ROI 5.5% ±4.0"
+    },
+    {
+      "rule": "min 15-25, gold 15000+, xp 0+",
+      "winEarly": "422/424 99.5%",
+      "winLate": "177/177 100.0%",
+      "breakEvenOdds": "1.003",
+      "safeMinOdds": "1.012",
+      "moneyEarly": "8 bets, won 100.0%, odds 1.040, ROI 4.0% ±3.1",
+      "moneyLate": "5 bets, won 100.0%, odds 1.073, ROI 7.3% ±7.2",
+      "moneyAll": "13 bets, won 100.0%, odds 1.053, ROI 5.3% ±3.3"
+    },
+    {
+      "rule": "min 15-25, gold 15000+, xp 5000+",
+      "winEarly": "422/424 99.5%",
+      "winLate": "177/177 100.0%",
+      "breakEvenOdds": "1.003",
+      "safeMinOdds": "1.012",
+      "moneyEarly": "8 bets, won 100.0%, odds 1.040, ROI 4.0% ±3.1",
+      "moneyLate": "5 bets, won 100.0%, odds 1.073, ROI 7.3% ±7.2",
+      "moneyAll": "13 bets, won 100.0%, odds 1.053, ROI 5.3% ±3.3"
+    },
+    {
+      "rule": "min 15-25, gold 15000+, xp 10000+",
+      "winEarly": "420/422 99.5%",
+      "winLate": "174/174 100.0%",
+      "breakEvenOdds": "1.003",
+      "safeMinOdds": "1.012",
+      "moneyEarly": "8 bets, won 100.0%, odds 1.040, ROI 4.0% ±3.1",
+      "moneyLate": "4 bets, won 100.0%, odds 1.037, ROI 3.7% ±1.5",
+      "moneyAll": "12 bets, won 100.0%, odds 1.039, ROI 3.9% ±2.1"
+    },
+    {
+      "rule": "min 20-30, gold 15000+, xp 0+",
+      "winEarly": "1026/1034 99.2%",
+      "winLate": "448/452 99.1%",
+      "breakEvenOdds": "1.008",
+      "safeMinOdds": "1.014",
+      "moneyEarly": "19 bets, won 100.0%, odds 1.036, ROI 3.6% ±1.9",
+      "moneyLate": "12 bets, won 91.7%, odds 1.061, ROI -2.6% ±17.7",
+      "moneyAll": "31 bets, won 96.8%, odds 1.045, ROI 1.2% ±6.9"
+    },
+    {
+      "rule": "min 20-30, gold 15000+, xp 5000+",
+      "winEarly": "1025/1033 99.2%",
+      "winLate": "448/452 99.1%",
+      "breakEvenOdds": "1.008",
+      "safeMinOdds": "1.014",
+      "moneyEarly": "19 bets, won 100.0%, odds 1.036, ROI 3.6% ±1.9",
+      "moneyLate": "12 bets, won 91.7%, odds 1.061, ROI -2.6% ±17.7",
+      "moneyAll": "31 bets, won 96.8%, odds 1.045, ROI 1.2% ±6.9"
+    }
+  ],
+  "eligible": 3,
+  "chosen": {
+    "rule": "min 15-25, gold 9000+, xp 0+",
+    "winEarly": "1346/1410 95.5%",
+    "winLate": "598/616 97.1%",
+    "breakEvenOdds": "1.042",
+    "safeMinOdds": "1.053",
+    "moneyEarly": "110 bets, won 96.4%, odds 1.069, ROI 2.9% ±4.0",
+    "moneyLate": "71 bets, won 93.0%, odds 1.104, ROI 2.5% ±6.9",
+    "moneyAll": "181 bets, won 95.0%, odds 1.083, ROI 2.8% ±3.6"
+  },
+  "chosenDelayed30s": "126 bets, won 94.4%, odds 1.083, ROI 2.2% ±4.6",
+  "chosenDelayedLate": "49 bets, won 91.8%, odds 1.096, ROI 0.9% ±8.8",
+  "chosenOdds>=1.03": {
+    "early": "74 bets, won 94.6%, odds 1.093, ROI 3.5% ±5.9",
+    "late": "64 bets, won 92.2%, odds 1.113, ROI 2.5% ±7.6"
+  },
+  "chosenOdds>=1.05": {
+    "early": "51 bets, won 94.1%, odds 1.118, ROI 5.3% ±7.6",
+    "late": "50 bets, won 92.0%, odds 1.134, ROI 4.2% ±8.9"
+  },
+  "chosenOdds>=1.08": {
+    "early": "33 bets, won 93.9%, odds 1.148, ROI 8.0% ±10.0",
+    "late": "33 bets, won 90.9%, odds 1.169, ROI 6.2% ±11.9"
+  },
+  "chosenOdds>=1.1": {
+    "early": "22 bets, won 95.5%, odds 1.177, ROI 12.4% ±11.3",
+    "late": "26 bets, won 88.5%, odds 1.190, ROI 5.4% ±15.2"
+  },
+  "bank100": {
+    "10% stake": {
+      "withFee": {
+        "end": 39.57,
+        "maxDrawdownPct": 62.6,
+        "feesPaid": 90.5
+      },
+      "noFee": 155.65,
+      "noFeeLateOnly": 115.86
+    },
+    "25% stake": {
+      "withFee": {
+        "end": 73.55,
+        "maxDrawdownPct": 63,
+        "feesPaid": 90.5
+      },
+      "noFee": 233.6,
+      "noFeeLateOnly": 125.39
+    }
+  }
+}

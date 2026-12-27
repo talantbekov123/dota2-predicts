@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dota 2 strategies</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Strategy"></nav>
+
+    <header class="top">
+      <div>
+        <p class="kicker">Pinnacle map winner · 2026</p>
+        <h1 id="title"></h1>
+        <p class="lede" id="rule"></p>
+        <p class="lede">Start <span id="startBank">$1,000</span>, stake <span class="stakePct">10%</span> of the current bank on each bet, and hold to the map result.</p>
+      </div>
+      <dl class="stats" id="stats"></dl>
+    </header>
+
+    <section class="chart-panel">
+      <div class="chart-head">
+        <div>
+          <h2>2026 bank</h2>
+          <p class="hint" id="chartHint">Hover a bet on the year chart for the full ticket.</p>
+        </div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Starting bank">
+            <button type="button" class="seg-btn" data-bank="100">$100 bank</button>
+            <button type="button" class="seg-btn active" data-bank="1000">$1,000 bank</button>
+            <button type="button" class="seg-btn" data-bank="10000">$10,000 bank</button>
+          </div>
+          <div class="seg" role="group" aria-label="Stake per bet">
+            <button type="button" class="seg-btn" data-stake="2">2% stake</button>
+            <button type="button" class="seg-btn" data-stake="5">5%</button>
+            <button type="button" class="seg-btn active" data-stake="10">10%</button>
+            <button type="button" class="seg-btn" data-stake="20">20%</button>
+          </div>
+          <div class="seg" role="group" aria-label="Fee per bet">
+            <button type="button" class="seg-btn active" data-fee="fee">$0.50 fee</button>
+            <button type="button" class="seg-btn" data-fee="noFee">No fee</button>
+          </div>
+          <div class="seg" role="group" aria-label="Chart scale">
+            <button type="button" class="seg-btn active" data-scale="linear">Linear</button>
+            <button type="button" class="seg-btn" data-scale="log">Log scale</button>
+          </div>
+          <div class="seg" role="group" aria-label="Bet filter">
+            <button type="button" class="seg-btn active" data-filter="all">All bets</button>
+            <button type="button" class="seg-btn" data-filter="win">Wins</button>
+            <button type="button" class="seg-btn" data-filter="loss">Losses</button>
+          </div>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i class="swatch bank"></i> Bank after bet</span>
+        <span><i class="swatch win"></i> Win</span>
+        <span><i class="swatch loss"></i> Loss</span>
+      </div>
+      <div class="months" id="months"></div>
+      <div class="chart-wrap">
+        <canvas id="yearChart" width="1200" height="420"></canvas>
+        <div id="tooltip" class="tooltip" hidden></div>
+      </div>
+      <p class="caption">
+        Source: full-data-strategy backtest · Pinnacle live map-winner prices · 1 Jan 2026 to 26 Dec 2026.
+        The chart is bank after each bet. Bet times are shifted to when odds react to the game, including pauses, and each bet is settled only after its map ends. ROI is before fees; the ± is its 95% range.
+      </p>
+    </section>
+
+    <section class="split">
+      <article class="detail" id="detail">
+        <h2>Bet details</h2>
+        <p class="hint">Hover a marker on the year chart, or pick a row in the bet tape.</p>
+      </article>
+      <article class="tape">
+        <div class="tape-head">
+          <h2>Bet tape</h2>
+          <p class="hint" id="tapeCount"></p>
+        </div>
+        <div class="tape-list" id="tape"></div>
+      </article>
+    </section>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

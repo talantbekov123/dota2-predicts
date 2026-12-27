@@ -1,0 +1,1180 @@
+{
+  "generatedAt": "2026-12-26T20:15:10.541Z",
+  "maps": 1916,
+  "mapsWithOdds": 866,
+  "evaluated": 172800,
+  "baseline": {
+    "rule": {
+      "leadNeed": 2500,
+      "minMinute": 10,
+      "maxMinute": 32,
+      "waitAhead": 8,
+      "waitBet": 2,
+      "stillAheadGold": 1,
+      "minOdds": 2,
+      "maxOdds": null,
+      "mapNo": null,
+      "skipMap1": false,
+      "leadGrew": false,
+      "xpAgree": false,
+      "notShortened": false
+    },
+    "all": {
+      "bets": 154,
+      "wins": 104,
+      "losses": 50,
+      "hitRate": 67.5,
+      "avgOdds": 2.63,
+      "profit": 110.75,
+      "roi": 71.9
+    },
+    "folder": {
+      "bets": 31,
+      "wins": 21,
+      "losses": 10,
+      "hitRate": 67.7,
+      "avgOdds": 2.38,
+      "profit": 17.2,
+      "roi": 55.5
+    },
+    "lab": {
+      "bets": 123,
+      "wins": 83,
+      "losses": 40,
+      "hitRate": 67.5,
+      "avgOdds": 2.69,
+      "profit": 93.55,
+      "roi": 76.1
+    },
+    "bank": 1246697.63
+  },
+  "bestHonest": [
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 1,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 41,
+        "wins": 36,
+        "losses": 5,
+        "hitRate": 87.8,
+        "avgOdds": 2.95,
+        "profit": 66.01,
+        "roi": 161
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 33,
+        "wins": 28,
+        "losses": 5,
+        "hitRate": 84.8,
+        "avgOdds": 3.04,
+        "profit": 53.53,
+        "roi": 162.2
+      },
+      "bank": 31706.92
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 1000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 41,
+        "wins": 36,
+        "losses": 5,
+        "hitRate": 87.8,
+        "avgOdds": 2.95,
+        "profit": 66.01,
+        "roi": 161
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 33,
+        "wins": 28,
+        "losses": 5,
+        "hitRate": 84.8,
+        "avgOdds": 3.04,
+        "profit": 53.53,
+        "roi": 162.2
+      },
+      "bank": 31706.92
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 41,
+        "wins": 36,
+        "losses": 5,
+        "hitRate": 87.8,
+        "avgOdds": 2.95,
+        "profit": 66.01,
+        "roi": 161
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 33,
+        "wins": 28,
+        "losses": 5,
+        "hitRate": 84.8,
+        "avgOdds": 3.04,
+        "profit": 53.53,
+        "roi": 162.2
+      },
+      "bank": 31706.92
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2500,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 41,
+        "wins": 36,
+        "losses": 5,
+        "hitRate": 87.8,
+        "avgOdds": 2.95,
+        "profit": 66.01,
+        "roi": 161
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 33,
+        "wins": 28,
+        "losses": 5,
+        "hitRate": 84.8,
+        "avgOdds": 3.04,
+        "profit": 53.53,
+        "roi": 162.2
+      },
+      "bank": 31706.92
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 1,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": false,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 42,
+        "wins": 37,
+        "losses": 5,
+        "hitRate": 88.1,
+        "avgOdds": 2.93,
+        "profit": 67.28,
+        "roi": 160.2
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 34,
+        "wins": 29,
+        "losses": 5,
+        "hitRate": 85.3,
+        "avgOdds": 3.02,
+        "profit": 54.8,
+        "roi": 161.2
+      },
+      "bank": 35733.33
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 1000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": false,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 42,
+        "wins": 37,
+        "losses": 5,
+        "hitRate": 88.1,
+        "avgOdds": 2.93,
+        "profit": 67.28,
+        "roi": 160.2
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 34,
+        "wins": 29,
+        "losses": 5,
+        "hitRate": 85.3,
+        "avgOdds": 3.02,
+        "profit": 54.8,
+        "roi": 161.2
+      },
+      "bank": 35733.33
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": false,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 42,
+        "wins": 37,
+        "losses": 5,
+        "hitRate": 88.1,
+        "avgOdds": 2.93,
+        "profit": 67.28,
+        "roi": 160.2
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 34,
+        "wins": 29,
+        "losses": 5,
+        "hitRate": 85.3,
+        "avgOdds": 3.02,
+        "profit": 54.8,
+        "roi": 161.2
+      },
+      "bank": 35733.33
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2500,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": false,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 42,
+        "wins": 37,
+        "losses": 5,
+        "hitRate": 88.1,
+        "avgOdds": 2.93,
+        "profit": 67.28,
+        "roi": 160.2
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 34,
+        "wins": 29,
+        "losses": 5,
+        "hitRate": 85.3,
+        "avgOdds": 3.02,
+        "profit": 54.8,
+        "roi": 161.2
+      },
+      "bank": 35733.33
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2500,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 43,
+        "wins": 37,
+        "losses": 6,
+        "hitRate": 86,
+        "avgOdds": 3.04,
+        "profit": 67.88,
+        "roi": 157.9
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 35,
+        "wins": 29,
+        "losses": 6,
+        "hitRate": 82.9,
+        "avgOdds": 3.15,
+        "profit": 55.4,
+        "roi": 158.3
+      },
+      "bank": 36747.84
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2500,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": false,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 47,
+        "wins": 41,
+        "losses": 6,
+        "hitRate": 87.2,
+        "avgOdds": 2.99,
+        "profit": 73.58,
+        "roi": 156.6
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.56,
+        "profit": 12.48,
+        "roi": 156
+      },
+      "lab": {
+        "bets": 39,
+        "wins": 33,
+        "losses": 6,
+        "hitRate": 84.6,
+        "avgOdds": 3.08,
+        "profit": 61.1,
+        "roi": 156.7
+      },
+      "bank": 62503.76
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 1,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 43,
+        "wins": 37,
+        "losses": 6,
+        "hitRate": 86,
+        "avgOdds": 2.93,
+        "profit": 66.16,
+        "roi": 153.9
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.55,
+        "profit": 12.37,
+        "roi": 154.6
+      },
+      "lab": {
+        "bets": 35,
+        "wins": 29,
+        "losses": 6,
+        "hitRate": 82.9,
+        "avgOdds": 3.02,
+        "profit": 53.79,
+        "roi": 153.7
+      },
+      "bank": 31804.17
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 1000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 43,
+        "wins": 37,
+        "losses": 6,
+        "hitRate": 86,
+        "avgOdds": 2.93,
+        "profit": 66.16,
+        "roi": 153.9
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.55,
+        "profit": 12.37,
+        "roi": 154.6
+      },
+      "lab": {
+        "bets": 35,
+        "wins": 29,
+        "losses": 6,
+        "hitRate": 82.9,
+        "avgOdds": 3.02,
+        "profit": 53.79,
+        "roi": 153.7
+      },
+      "bank": 31804.17
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 43,
+        "wins": 37,
+        "losses": 6,
+        "hitRate": 86,
+        "avgOdds": 2.93,
+        "profit": 66.16,
+        "roi": 153.9
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.55,
+        "profit": 12.37,
+        "roi": 154.6
+      },
+      "lab": {
+        "bets": 35,
+        "wins": 29,
+        "losses": 6,
+        "hitRate": 82.9,
+        "avgOdds": 3.02,
+        "profit": 53.79,
+        "roi": 153.7
+      },
+      "bank": 31804.17
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 2500,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 43,
+        "wins": 37,
+        "losses": 6,
+        "hitRate": 86,
+        "avgOdds": 2.93,
+        "profit": 66.16,
+        "roi": 153.9
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.55,
+        "profit": 12.37,
+        "roi": 154.6
+      },
+      "lab": {
+        "bets": 35,
+        "wins": 29,
+        "losses": 6,
+        "hitRate": 82.9,
+        "avgOdds": 3.02,
+        "profit": 53.79,
+        "roi": 153.7
+      },
+      "bank": 31804.17
+    },
+    {
+      "rule": {
+        "leadNeed": 4000,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 8,
+        "waitBet": 2,
+        "stillAheadGold": 1,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": true,
+        "xpAgree": false,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 44,
+        "wins": 38,
+        "losses": 6,
+        "hitRate": 86.4,
+        "avgOdds": 2.92,
+        "profit": 67.43,
+        "roi": 153.3
+      },
+      "folder": {
+        "bets": 8,
+        "wins": 8,
+        "losses": 0,
+        "hitRate": 100,
+        "avgOdds": 2.55,
+        "profit": 12.37,
+        "roi": 154.6
+      },
+      "lab": {
+        "bets": 36,
+        "wins": 30,
+        "losses": 6,
+        "hitRate": 83.3,
+        "avgOdds": 3,
+        "profit": 55.06,
+        "roi": 152.9
+      },
+      "bank": 35842.95
+    }
+  ],
+  "bestHighVolume": [
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 2000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 80,
+        "wins": 67,
+        "losses": 13,
+        "hitRate": 83.8,
+        "avgOdds": 2.88,
+        "profit": 110.79,
+        "roi": 138.5
+      },
+      "folder": {
+        "bets": 14,
+        "wins": 13,
+        "losses": 1,
+        "hitRate": 92.9,
+        "avgOdds": 2.8,
+        "profit": 22.67,
+        "roi": 161.9
+      },
+      "lab": {
+        "bets": 66,
+        "wins": 54,
+        "losses": 12,
+        "hitRate": 81.8,
+        "avgOdds": 2.9,
+        "profit": 88.12,
+        "roi": 133.5
+      },
+      "bank": 1858314.91
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 1000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 83,
+        "wins": 69,
+        "losses": 14,
+        "hitRate": 83.1,
+        "avgOdds": 2.9,
+        "profit": 114.53,
+        "roi": 138
+      },
+      "folder": {
+        "bets": 14,
+        "wins": 13,
+        "losses": 1,
+        "hitRate": 92.9,
+        "avgOdds": 2.8,
+        "profit": 22.67,
+        "roi": 161.9
+      },
+      "lab": {
+        "bets": 69,
+        "wins": 56,
+        "losses": 13,
+        "hitRate": 81.2,
+        "avgOdds": 2.92,
+        "profit": 91.86,
+        "roi": 133.1
+      },
+      "bank": 2555245.28
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 1,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 84,
+        "wins": 69,
+        "losses": 15,
+        "hitRate": 82.1,
+        "avgOdds": 2.92,
+        "profit": 113.53,
+        "roi": 135.2
+      },
+      "folder": {
+        "bets": 14,
+        "wins": 13,
+        "losses": 1,
+        "hitRate": 92.9,
+        "avgOdds": 2.8,
+        "profit": 22.67,
+        "roi": 161.9
+      },
+      "lab": {
+        "bets": 70,
+        "wins": 56,
+        "losses": 14,
+        "hitRate": 80,
+        "avgOdds": 2.94,
+        "profit": 90.86,
+        "roi": 129.8
+      },
+      "bank": 2299541.71
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 1000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 88,
+        "wins": 72,
+        "losses": 16,
+        "hitRate": 81.8,
+        "avgOdds": 2.88,
+        "profit": 116.84,
+        "roi": 132.8
+      },
+      "folder": {
+        "bets": 16,
+        "wins": 14,
+        "losses": 2,
+        "hitRate": 87.5,
+        "avgOdds": 2.76,
+        "profit": 23.34,
+        "roi": 145.9
+      },
+      "lab": {
+        "bets": 72,
+        "wins": 58,
+        "losses": 14,
+        "hitRate": 80.6,
+        "avgOdds": 2.9,
+        "profit": 93.5,
+        "roi": 129.9
+      },
+      "bank": 3099349.82
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 2000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 84,
+        "wins": 69,
+        "losses": 15,
+        "hitRate": 82.1,
+        "avgOdds": 2.86,
+        "profit": 111.32,
+        "roi": 132.5
+      },
+      "folder": {
+        "bets": 15,
+        "wins": 13,
+        "losses": 2,
+        "hitRate": 86.7,
+        "avgOdds": 2.76,
+        "profit": 21.56,
+        "roi": 143.7
+      },
+      "lab": {
+        "bets": 69,
+        "wins": 56,
+        "losses": 13,
+        "hitRate": 81.2,
+        "avgOdds": 2.88,
+        "profit": 89.76,
+        "roi": 130.1
+      },
+      "bank": 1912859.05
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 10,
+        "maxMinute": 28,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 2000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 80,
+        "wins": 65,
+        "losses": 15,
+        "hitRate": 81.3,
+        "avgOdds": 2.87,
+        "profit": 104.92,
+        "roi": 131.2
+      },
+      "folder": {
+        "bets": 15,
+        "wins": 13,
+        "losses": 2,
+        "hitRate": 86.7,
+        "avgOdds": 2.76,
+        "profit": 21.56,
+        "roi": 143.7
+      },
+      "lab": {
+        "bets": 65,
+        "wins": 52,
+        "losses": 13,
+        "hitRate": 80,
+        "avgOdds": 2.9,
+        "profit": 83.36,
+        "roi": 128.2
+      },
+      "bank": 1058660.96
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 10,
+        "maxMinute": 28,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 1000,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 83,
+        "wins": 67,
+        "losses": 16,
+        "hitRate": 80.7,
+        "avgOdds": 2.89,
+        "profit": 108.56,
+        "roi": 130.8
+      },
+      "folder": {
+        "bets": 16,
+        "wins": 14,
+        "losses": 2,
+        "hitRate": 87.5,
+        "avgOdds": 2.76,
+        "profit": 23.34,
+        "roi": 145.9
+      },
+      "lab": {
+        "bets": 67,
+        "wins": 53,
+        "losses": 14,
+        "hitRate": 79.1,
+        "avgOdds": 2.92,
+        "profit": 85.22,
+        "roi": 127.2
+      },
+      "bank": 1443828.33
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 1,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 89,
+        "wins": 72,
+        "losses": 17,
+        "hitRate": 80.9,
+        "avgOdds": 2.9,
+        "profit": 115.84,
+        "roi": 130.2
+      },
+      "folder": {
+        "bets": 16,
+        "wins": 14,
+        "losses": 2,
+        "hitRate": 87.5,
+        "avgOdds": 2.76,
+        "profit": 23.34,
+        "roi": 145.9
+      },
+      "lab": {
+        "bets": 73,
+        "wins": 58,
+        "losses": 15,
+        "hitRate": 79.5,
+        "avgOdds": 2.93,
+        "profit": 92.5,
+        "roi": 126.7
+      },
+      "bank": 2789226.31
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 10,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 2500,
+        "minOdds": 2.2,
+        "maxOdds": null,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 81,
+        "wins": 67,
+        "losses": 14,
+        "hitRate": 82.7,
+        "avgOdds": 2.81,
+        "profit": 105.41,
+        "roi": 130.1
+      },
+      "folder": {
+        "bets": 14,
+        "wins": 12,
+        "losses": 2,
+        "hitRate": 85.7,
+        "avgOdds": 2.53,
+        "profit": 16.59,
+        "roi": 118.5
+      },
+      "lab": {
+        "bets": 67,
+        "wins": 55,
+        "losses": 12,
+        "hitRate": 82.1,
+        "avgOdds": 2.87,
+        "profit": 88.82,
+        "roi": 132.6
+      },
+      "bank": 1181286.29
+    },
+    {
+      "rule": {
+        "leadNeed": 3500,
+        "minMinute": 12,
+        "maxMinute": 32,
+        "waitAhead": 6,
+        "waitBet": 2,
+        "stillAheadGold": 1,
+        "minOdds": 2.2,
+        "maxOdds": 4.5,
+        "mapNo": null,
+        "skipMap1": false,
+        "leadGrew": false,
+        "xpAgree": true,
+        "notShortened": false
+      },
+      "all": {
+        "bets": 81,
+        "wins": 67,
+        "losses": 14,
+        "hitRate": 82.7,
+        "avgOdds": 2.81,
+        "profit": 103.92,
+        "roi": 128.3
+      },
+      "folder": {
+        "bets": 13,
+        "wins": 12,
+        "losses": 1,
+        "hitRate": 92.3,
+        "avgOdds": 2.56,
+        "profit": 17.7,
+        "roi": 136.2
+      },
+      "lab": {
+        "bets": 68,
+        "wins": 55,
+        "losses": 13,
+        "hitRate": 80.9,
+        "avgOdds": 2.86,
+        "profit": 86.22,
+        "roi": 126.8
+      },
+      "bank": 1085009.54
+    }
+  ]
+}

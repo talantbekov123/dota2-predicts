@@ -1,0 +1,421 @@
+{
+  "generatedAt": "2026-12-26T23:00:15.690Z",
+  "source": "oddspapi",
+  "bookmaker": "pinnacle+30",
+  "window": {
+    "from": "2026-01-01T00:00:00.000Z",
+    "to": "2026-12-21T16:05:52.000Z"
+  },
+  "downloadedMaps": 5445,
+  "downloadedSeries": 2538,
+  "oddspapiFixturesInWindow": 2822,
+  "matchedSeries": 1699,
+  "seriesWithHistoricalOdds": 1150,
+  "seriesWithMapOdds": 906,
+  "mapsWithMapWinnerOdds": 2037,
+  "mapsWithSeriesOddsOnly": 481,
+  "mapsWithNoFixture": 1760,
+  "mapsWithFixtureNoHistory": 1167,
+  "byTournament": {
+    "ESL Challenger China Season 2": {
+      "series": 31,
+      "maps": 48,
+      "matchedSeries": 10,
+      "seriesWithHistoricalOdds": 3,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "Asia Pacific Predator League 2026": {
+      "series": 24,
+      "maps": 27,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "EPL Championship 2025-2026": {
+      "series": 56,
+      "maps": 135,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "FISSURE Universe: Episode 8": {
+      "series": 40,
+      "maps": 96,
+      "matchedSeries": 40,
+      "seriesWithHistoricalOdds": 31,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "CCT Season 2: South America Series 2": {
+      "series": 23,
+      "maps": 53,
+      "matchedSeries": 2,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "European Pro League 2025-2026": {
+      "series": 194,
+      "maps": 463,
+      "matchedSeries": 162,
+      "seriesWithHistoricalOdds": 88,
+      "seriesWithMapOdds": 59,
+      "mapsWithMapWinnerOdds": 132
+    },
+    "EPL World Series: Southeast Asia 2025-2026": {
+      "series": 159,
+      "maps": 329,
+      "matchedSeries": 106,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "BLAST SLAM VI": {
+      "series": 78,
+      "maps": 100,
+      "matchedSeries": 78,
+      "seriesWithHistoricalOdds": 75,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "DreamLeague Division 2 Season 3": {
+      "series": 37,
+      "maps": 89,
+      "matchedSeries": 34,
+      "seriesWithHistoricalOdds": 27,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "Lunar Snake Trophy 6": {
+      "series": 33,
+      "maps": 67,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "CCT Season 2 Series 7": {
+      "series": 24,
+      "maps": 57,
+      "matchedSeries": 23,
+      "seriesWithHistoricalOdds": 12,
+      "seriesWithMapOdds": 4,
+      "mapsWithMapWinnerOdds": 7
+    },
+    "DreamLeague Season 28": {
+      "series": 93,
+      "maps": 195,
+      "matchedSeries": 57,
+      "seriesWithHistoricalOdds": 47,
+      "seriesWithMapOdds": 31,
+      "mapsWithMapWinnerOdds": 71
+    },
+    "CCT Season 2: South America Series 3": {
+      "series": 24,
+      "maps": 57,
+      "matchedSeries": 8,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "PGL Wallachia Season 7": {
+      "series": 47,
+      "maps": 124,
+      "matchedSeries": 46,
+      "seriesWithHistoricalOdds": 41,
+      "seriesWithMapOdds": 41,
+      "mapsWithMapWinnerOdds": 104
+    },
+    "CCT Season 2 Series 8": {
+      "series": 24,
+      "maps": 56,
+      "matchedSeries": 23,
+      "seriesWithHistoricalOdds": 19,
+      "seriesWithMapOdds": 19,
+      "mapsWithMapWinnerOdds": 44
+    },
+    "PREMIER SERIES": {
+      "series": 69,
+      "maps": 165,
+      "matchedSeries": 33,
+      "seriesWithHistoricalOdds": 28,
+      "seriesWithMapOdds": 14,
+      "mapsWithMapWinnerOdds": 35
+    },
+    "1win Streamers League #1": {
+      "series": 20,
+      "maps": 46,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "Tennisi Stampede Champions Season 2": {
+      "series": 13,
+      "maps": 28,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "ESL One Birmingham 2026": {
+      "series": 70,
+      "maps": 142,
+      "matchedSeries": 68,
+      "seriesWithHistoricalOdds": 54,
+      "seriesWithMapOdds": 53,
+      "mapsWithMapWinnerOdds": 106
+    },
+    "CCT Season 2: South America Series 4": {
+      "series": 26,
+      "maps": 50,
+      "matchedSeries": 18,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "ESL Challenger China Season 3 x ACL 2026": {
+      "series": 27,
+      "maps": 46,
+      "matchedSeries": 12,
+      "seriesWithHistoricalOdds": 5,
+      "seriesWithMapOdds": 5,
+      "mapsWithMapWinnerOdds": 11
+    },
+    "PGL Wallachia Season 8": {
+      "series": 47,
+      "maps": 119,
+      "matchedSeries": 47,
+      "seriesWithHistoricalOdds": 47,
+      "seriesWithMapOdds": 43,
+      "mapsWithMapWinnerOdds": 108
+    },
+    "DreamLeague Division 2 Season 4": {
+      "series": 77,
+      "maps": 170,
+      "matchedSeries": 75,
+      "seriesWithHistoricalOdds": 36,
+      "seriesWithMapOdds": 34,
+      "mapsWithMapWinnerOdds": 76
+    },
+    "1win Essence I": {
+      "series": 36,
+      "maps": 87,
+      "matchedSeries": 31,
+      "seriesWithHistoricalOdds": 29,
+      "seriesWithMapOdds": 24,
+      "mapsWithMapWinnerOdds": 56
+    },
+    "Lunar Trophy": {
+      "series": 44,
+      "maps": 78,
+      "matchedSeries": 20,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "DreamLeague Season 29": {
+      "series": 79,
+      "maps": 185,
+      "matchedSeries": 73,
+      "seriesWithHistoricalOdds": 70,
+      "seriesWithMapOdds": 68,
+      "mapsWithMapWinnerOdds": 159
+    },
+    "BetBoom Streamers Battle 13": {
+      "series": 22,
+      "maps": 58,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "BLAST SLAM VII": {
+      "series": 82,
+      "maps": 102,
+      "matchedSeries": 63,
+      "seriesWithHistoricalOdds": 59,
+      "seriesWithMapOdds": 32,
+      "mapsWithMapWinnerOdds": 41
+    },
+    "Esports World Cup 2026": {
+      "series": 79,
+      "maps": 157,
+      "matchedSeries": 55,
+      "seriesWithHistoricalOdds": 50,
+      "seriesWithMapOdds": 50,
+      "mapsWithMapWinnerOdds": 99
+    },
+    "EPL Masters I": {
+      "series": 70,
+      "maps": 167,
+      "matchedSeries": 47,
+      "seriesWithHistoricalOdds": 28,
+      "seriesWithMapOdds": 28,
+      "mapsWithMapWinnerOdds": 67
+    },
+    "1win Essence II": {
+      "series": 28,
+      "maps": 60,
+      "matchedSeries": 20,
+      "seriesWithHistoricalOdds": 20,
+      "seriesWithMapOdds": 20,
+      "mapsWithMapWinnerOdds": 42
+    },
+    "Asgard Championship": {
+      "series": 15,
+      "maps": 32,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "Games of the Future 2026": {
+      "series": 32,
+      "maps": 72,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "The International 2026": {
+      "series": 59,
+      "maps": 147,
+      "matchedSeries": 51,
+      "seriesWithHistoricalOdds": 49,
+      "seriesWithMapOdds": 49,
+      "mapsWithMapWinnerOdds": 119
+    },
+    "EPL Masters II-IV": {
+      "series": 203,
+      "maps": 439,
+      "matchedSeries": 134,
+      "seriesWithHistoricalOdds": 56,
+      "seriesWithMapOdds": 56,
+      "mapsWithMapWinnerOdds": 122
+    },
+    "NEXUS SERIES I": {
+      "series": 11,
+      "maps": 27,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "WINLINE Star Series Season 4": {
+      "series": 14,
+      "maps": 27,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "PGL Wallachia Season 9": {
+      "series": 49,
+      "maps": 114,
+      "matchedSeries": 49,
+      "seriesWithHistoricalOdds": 49,
+      "seriesWithMapOdds": 49,
+      "mapsWithMapWinnerOdds": 113
+    },
+    "BetBoom Streamers Battle 15": {
+      "series": 47,
+      "maps": 70,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "BLAST SLAM VIII": {
+      "series": 37,
+      "maps": 87,
+      "matchedSeries": 37,
+      "seriesWithHistoricalOdds": 37,
+      "seriesWithMapOdds": 37,
+      "mapsWithMapWinnerOdds": 87
+    },
+    "NEXUS SERIES II": {
+      "series": 17,
+      "maps": 37,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "1win Streamers League #3": {
+      "series": 22,
+      "maps": 60,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "PARI Universe": {
+      "series": 37,
+      "maps": 84,
+      "matchedSeries": 36,
+      "seriesWithHistoricalOdds": 36,
+      "seriesWithMapOdds": 36,
+      "mapsWithMapWinnerOdds": 81
+    },
+    "DreamLeague Division 2 Series 5": {
+      "series": 80,
+      "maps": 176,
+      "matchedSeries": 36,
+      "seriesWithHistoricalOdds": 13,
+      "seriesWithMapOdds": 13,
+      "mapsWithMapWinnerOdds": 28
+    },
+    "1win Essence III": {
+      "series": 48,
+      "maps": 120,
+      "matchedSeries": 20,
+      "seriesWithHistoricalOdds": 17,
+      "seriesWithMapOdds": 17,
+      "mapsWithMapWinnerOdds": 45
+    },
+    "BLAST SLAM IX": {
+      "series": 39,
+      "maps": 83,
+      "matchedSeries": 39,
+      "seriesWithHistoricalOdds": 32,
+      "seriesWithMapOdds": 32,
+      "mapsWithMapWinnerOdds": 67
+    },
+    "DreamLeague Season 30": {
+      "series": 86,
+      "maps": 204,
+      "matchedSeries": 86,
+      "seriesWithHistoricalOdds": 86,
+      "seriesWithMapOdds": 86,
+      "mapsWithMapWinnerOdds": 202
+    },
+    "PREMIER SERIES 2": {
+      "series": 20,
+      "maps": 45,
+      "matchedSeries": 16,
+      "seriesWithHistoricalOdds": 6,
+      "seriesWithMapOdds": 6,
+      "mapsWithMapWinnerOdds": 15
+    },
+    "IESF World Esports Championship 2026": {
+      "series": 37,
+      "maps": 45,
+      "matchedSeries": 36,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    },
+    "1win Streamers League #4": {
+      "series": 9,
+      "maps": 20,
+      "matchedSeries": 8,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsWithMapWinnerOdds": 0
+    }
+  }
+}

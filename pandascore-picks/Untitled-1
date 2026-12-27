@@ -1,0 +1,5 @@
+curl -s -X POST https://api.stratz.com/graphql \
+  -H "Authorization: Bearer YOUR_STRATZ_TOKEN" \
+  -H "Content-Type: application/json" \
+  -H "User-Agent: STRATZ_API" \
+  -d '{"query":"query($leagueId:Int!){ league(id:$leagueId){ id displayName matches(request:{take:1}){ id startDateTime radiantTeam{name} direTeam{name} players{heroId isRadiant} pickBans{heroId isPick isRadiant order} } } }","variables":{"leagueId":20283}}'

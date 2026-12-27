@@ -1,0 +1,17 @@
+{
+  "total": 5657,
+  "saved": 5657,
+  "copiedBacktest": 0,
+  "copiedRootCache": 0,
+  "fetchedThisRun": 212,
+  "failedThisRun": 0,
+  "byTier": {
+    "1": 1909,
+    "2": 931,
+    "3": 2817
+  },
+  "lastMatchId": 9171044881,
+  "failures": [],
+  "updatedAt": "2026-12-27T01:51:09.279Z",
+  "done": true
+}

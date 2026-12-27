@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strategy Lab</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Strategy Lab</h1>
+      <p class="hint">Separate server for testing prediction strategies on cached matches and odds.</p>
+
+      <section class="panel">
+        <h2>Pinnacle comeback test</h2>
+        <p class="hint">
+          Scan finished Dota games until 50 valid Pinnacle favorites at 1.35 or shorter are found. Then check how often those favorites drifted to 2.00+ and whether they still won.
+        </p>
+        <button type="button" id="runComeback">Scan until 50 favorites</button>
+        <p id="comebackStatus"></p>
+        <section id="comebackSummary" class="summary"></section>
+        <div class="charts">
+          <canvas id="funnelChart" height="140"></canvas>
+          <canvas id="rateChart" height="140"></canvas>
+        </div>
+        <div class="match-toolbar">
+          <h3>Matches used</h3>
+          <div class="filters" id="matchFilters">
+            <button type="button" class="filter active" data-filter="all">All</button>
+            <button type="button" class="filter" data-filter="pinnacle">Pinnacle odds</button>
+            <button type="button" class="filter" data-filter="favorite">Fav ≤ 1.35</button>
+            <button type="button" class="filter" data-filter="drift">Drifted to 2+</button>
+          </div>
+        </div>
+        <p id="matchCount" class="hint">Run the scan to see every match.</p>
+        <div id="comebackMatches" class="match-list"></div>
+      </section>
+
+      <h2>Cached strategy backtest</h2>
+
+      <form id="controls">
+        <label>
+          Strategy
+          <select id="algorithm"></select>
+        </label>
+        <label>
+          Match list
+          <select id="matchFile"></select>
+        </label>
+        <label>
+          Start bank
+          <input id="bank" type="number" min="1" step="1" value="1000" />
+        </label>
+        <label>
+          Stake %
+          <input id="stakePct" type="number" min="1" max="100" step="1" value="5" />
+        </label>
+        <button type="submit">Run test</button>
+      </form>
+
+      <p id="status"></p>
+      <section id="summary" class="summary"></section>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Match</th>
+              <th>Teams</th>
+              <th>Pick</th>
+              <th>Odds</th>
+              <th>Result</th>
+              <th>P/L</th>
+              <th>Bank</th>
+            </tr>
+          </thead>
+          <tbody id="rows">
+            <tr><td colspan="7">Run a test to see results.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

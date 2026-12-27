@@ -1,0 +1,529 @@
+{
+  "source": "opendota",
+  "year": 2026,
+  "start": "2026-01-01T00:00:00Z",
+  "endExclusive": "2027-01-01T00:00:00Z",
+  "tournaments": [
+    {
+      "name": "BLAST SLAM VI",
+      "tier": 1,
+      "leagueIds": [
+        19099
+      ],
+      "matchesIn2026": 100,
+      "firstMatch": "2026-02-03T08:57:34.000Z",
+      "lastMatch": "2026-02-15T20:00:30.000Z"
+    },
+    {
+      "name": "DreamLeague Season 28",
+      "tier": 1,
+      "leagueIds": [
+        19269
+      ],
+      "matchesIn2026": 195,
+      "firstMatch": "2026-02-16T10:55:43.000Z",
+      "lastMatch": "2026-03-01T18:10:52.000Z"
+    },
+    {
+      "name": "PGL Wallachia Season 7",
+      "tier": 1,
+      "leagueIds": [
+        19435
+      ],
+      "matchesIn2026": 124,
+      "firstMatch": "2026-03-07T08:00:32.000Z",
+      "lastMatch": "2026-03-15T20:24:44.000Z"
+    },
+    {
+      "name": "ESL One Birmingham 2026",
+      "tier": 1,
+      "leagueIds": [
+        19422
+      ],
+      "matchesIn2026": 142,
+      "firstMatch": "2026-03-22T11:59:56.000Z",
+      "lastMatch": "2026-03-29T19:34:20.000Z"
+    },
+    {
+      "name": "PGL Wallachia Season 8",
+      "tier": 1,
+      "leagueIds": [
+        19543
+      ],
+      "matchesIn2026": 119,
+      "firstMatch": "2026-04-18T07:00:08.000Z",
+      "lastMatch": "2026-04-26T14:11:01.000Z"
+    },
+    {
+      "name": "DreamLeague Season 29",
+      "tier": 1,
+      "leagueIds": [
+        19696
+      ],
+      "matchesIn2026": 185,
+      "firstMatch": "2026-05-13T09:55:01.000Z",
+      "lastMatch": "2026-05-24T19:22:34.000Z"
+    },
+    {
+      "name": "BLAST SLAM VII",
+      "tier": 1,
+      "leagueIds": [
+        19101
+      ],
+      "matchesIn2026": 102,
+      "firstMatch": "2026-05-26T07:57:11.000Z",
+      "lastMatch": "2026-06-07T18:32:25.000Z"
+    },
+    {
+      "name": "Esports World Cup 2026",
+      "tier": 1,
+      "leagueIds": [
+        19785
+      ],
+      "matchesIn2026": 157,
+      "firstMatch": "2026-07-07T09:24:39.000Z",
+      "lastMatch": "2026-07-19T17:49:01.000Z"
+    },
+    {
+      "name": "1win Essence II",
+      "tier": 1,
+      "leagueIds": [
+        20009
+      ],
+      "matchesIn2026": 60,
+      "firstMatch": "2026-07-30T09:03:26.000Z",
+      "lastMatch": "2026-08-05T19:53:46.000Z"
+    },
+    {
+      "name": "The International 2026",
+      "tier": 1,
+      "leagueIds": [
+        19719
+      ],
+      "matchesIn2026": 147,
+      "firstMatch": "2026-08-13T03:03:26.000Z",
+      "lastMatch": "2026-08-23T12:08:38.000Z"
+    },
+    {
+      "name": "BLAST SLAM VIII",
+      "tier": 1,
+      "leagueIds": [
+        19102
+      ],
+      "matchesIn2026": 87,
+      "firstMatch": "2026-09-29T09:55:59.000Z",
+      "lastMatch": "2026-10-11T18:32:14.000Z"
+    },
+    {
+      "name": "PARI Universe",
+      "tier": 1,
+      "leagueIds": [
+        20395
+      ],
+      "matchesIn2026": 84,
+      "firstMatch": "2026-10-22T08:13:11.000Z",
+      "lastMatch": "2026-11-01T15:49:50.000Z"
+    },
+    {
+      "name": "1win Essence III",
+      "tier": 1,
+      "leagueIds": [
+        20486
+      ],
+      "matchesIn2026": 120,
+      "firstMatch": "2026-11-07T10:05:57.000Z",
+      "lastMatch": "2026-11-18T18:31:04.000Z"
+    },
+    {
+      "name": "BLAST SLAM IX",
+      "tier": 1,
+      "leagueIds": [
+        20208
+      ],
+      "matchesIn2026": 83,
+      "firstMatch": "2026-11-20T10:57:50.000Z",
+      "lastMatch": "2026-11-29T21:23:42.000Z"
+    },
+    {
+      "name": "DreamLeague Season 30",
+      "tier": 1,
+      "leagueIds": [
+        20635
+      ],
+      "matchesIn2026": 204,
+      "firstMatch": "2026-12-02T10:55:00.000Z",
+      "lastMatch": "2026-12-13T21:12:19.000Z"
+    },
+    {
+      "name": "FISSURE Universe: Episode 8",
+      "tier": 2,
+      "leagueIds": [
+        19239
+      ],
+      "matchesIn2026": 96,
+      "firstMatch": "2026-01-21T09:17:46.000Z",
+      "lastMatch": "2026-02-01T21:38:05.000Z"
+    },
+    {
+      "name": "ESL Challenger China Season 2",
+      "tier": 2,
+      "leagueIds": [
+        19130
+      ],
+      "matchesIn2026": 48,
+      "firstMatch": "2026-01-02T07:01:47.000Z",
+      "lastMatch": "2026-02-01T12:25:06.000Z"
+    },
+    {
+      "name": "DreamLeague Division 2 Season 3",
+      "tier": 2,
+      "leagueIds": [
+        19290
+      ],
+      "matchesIn2026": 89,
+      "firstMatch": "2026-02-04T11:57:59.000Z",
+      "lastMatch": "2026-02-12T19:59:34.000Z"
+    },
+    {
+      "name": "PREMIER SERIES",
+      "tier": 2,
+      "leagueIds": [
+        19255
+      ],
+      "matchesIn2026": 165,
+      "firstMatch": "2026-03-16T08:17:12.000Z",
+      "lastMatch": "2026-04-11T15:12:01.000Z"
+    },
+    {
+      "name": "ESL Challenger China Season 3 x ACL 2026",
+      "tier": 2,
+      "leagueIds": [
+        19575
+      ],
+      "matchesIn2026": 46,
+      "firstMatch": "2026-04-17T06:09:00.000Z",
+      "lastMatch": "2026-05-03T14:25:35.000Z"
+    },
+    {
+      "name": "1win Essence I",
+      "tier": 2,
+      "leagueIds": [
+        19656
+      ],
+      "matchesIn2026": 87,
+      "firstMatch": "2026-05-02T09:02:18.000Z",
+      "lastMatch": "2026-05-11T17:12:10.000Z"
+    },
+    {
+      "name": "Games of the Future 2026",
+      "tier": 2,
+      "leagueIds": [
+        19917
+      ],
+      "matchesIn2026": 72,
+      "firstMatch": "2026-07-31T05:33:24.000Z",
+      "lastMatch": "2026-08-05T14:55:22.000Z"
+    },
+    {
+      "name": "PGL Wallachia Season 9",
+      "tier": 2,
+      "leagueIds": [
+        20279
+      ],
+      "matchesIn2026": 114,
+      "firstMatch": "2026-09-19T07:00:37.000Z",
+      "lastMatch": "2026-09-27T14:59:44.000Z"
+    },
+    {
+      "name": "IESF World Esports Championship 2026",
+      "tier": 2,
+      "leagueIds": [
+        20368
+      ],
+      "matchesIn2026": 47,
+      "firstMatch": "2026-12-16T03:23:21.000Z",
+      "lastMatch": "2026-12-20T04:20:02.000Z"
+    },
+    {
+      "name": "EPL Masters I",
+      "tier": 2,
+      "leagueIds": [
+        19944
+      ],
+      "matchesIn2026": 167,
+      "firstMatch": "2026-07-20T07:09:18.000Z",
+      "lastMatch": "2026-08-12T15:40:30.000Z"
+    },
+    {
+      "name": "Asia Pacific Predator League 2026",
+      "tier": 3,
+      "leagueIds": [
+        18999
+      ],
+      "matchesIn2026": 27,
+      "firstMatch": "2026-01-06T12:23:14.000Z",
+      "lastMatch": "2026-01-11T13:54:12.000Z"
+    },
+    {
+      "name": "EPL Championship 2025-2026",
+      "tier": 3,
+      "leagueIds": [
+        18941
+      ],
+      "matchesIn2026": 136,
+      "firstMatch": "2026-01-09T13:05:50.000Z",
+      "lastMatch": "2026-12-10T20:30:11.000Z"
+    },
+    {
+      "name": "CCT Season 2: South America Series 2",
+      "tier": 3,
+      "leagueIds": [
+        19147
+      ],
+      "matchesIn2026": 53,
+      "firstMatch": "2026-01-21T13:43:21.000Z",
+      "lastMatch": "2026-01-31T19:40:17.000Z"
+    },
+    {
+      "name": "European Pro League 2025-2026",
+      "tier": 3,
+      "leagueIds": [
+        18866
+      ],
+      "matchesIn2026": 463,
+      "firstMatch": "2026-01-31T13:06:09.000Z",
+      "lastMatch": "2026-06-16T17:44:47.000Z"
+    },
+    {
+      "name": "EPL World Series: Southeast Asia 2025-2026",
+      "tier": 3,
+      "leagueIds": [
+        18865
+      ],
+      "matchesIn2026": 326,
+      "firstMatch": "2026-02-02T04:02:22.000Z",
+      "lastMatch": "2026-06-15T13:11:00.000Z"
+    },
+    {
+      "name": "Lunar Snake Trophy 6",
+      "tier": 3,
+      "leagueIds": [
+        19054,
+        19273
+      ],
+      "matchesIn2026": 69,
+      "firstMatch": "2026-02-07T03:17:21.000Z",
+      "lastMatch": "2026-03-05T11:51:58.000Z"
+    },
+    {
+      "name": "CCT Season 2 Series 7",
+      "tier": 3,
+      "leagueIds": [
+        19322
+      ],
+      "matchesIn2026": 57,
+      "firstMatch": "2026-02-12T09:29:00.000Z",
+      "lastMatch": "2026-02-20T15:30:02.000Z"
+    },
+    {
+      "name": "CCT Season 2: South America Series 3",
+      "tier": 3,
+      "leagueIds": [
+        19361
+      ],
+      "matchesIn2026": 57,
+      "firstMatch": "2026-02-28T13:08:01.000Z",
+      "lastMatch": "2026-03-08T18:17:29.000Z"
+    },
+    {
+      "name": "CCT Season 2 Series 8",
+      "tier": 3,
+      "leagueIds": [
+        19421
+      ],
+      "matchesIn2026": 56,
+      "firstMatch": "2026-03-12T09:02:09.000Z",
+      "lastMatch": "2026-03-20T13:25:13.000Z"
+    },
+    {
+      "name": "CCT Season 2: South America Series 4",
+      "tier": 3,
+      "leagueIds": [
+        19503
+      ],
+      "matchesIn2026": 50,
+      "firstMatch": "2026-04-09T16:05:36.000Z",
+      "lastMatch": "2026-04-17T20:55:28.000Z"
+    },
+    {
+      "name": "Tennisi Stampede Champions Season 2",
+      "tier": 3,
+      "leagueIds": [
+        19378
+      ],
+      "matchesIn2026": 28,
+      "firstMatch": "2026-03-16T15:43:25.000Z",
+      "lastMatch": "2026-03-27T16:02:53.000Z"
+    },
+    {
+      "name": "DreamLeague Division 2 Season 4",
+      "tier": 3,
+      "leagueIds": [
+        19532
+      ],
+      "matchesIn2026": 170,
+      "firstMatch": "2026-04-19T08:55:04.000Z",
+      "lastMatch": "2026-05-01T15:55:19.000Z"
+    },
+    {
+      "name": "Lunar Trophy",
+      "tier": 3,
+      "leagueIds": [
+        19545
+      ],
+      "matchesIn2026": 79,
+      "firstMatch": "2026-05-09T04:08:01.000Z",
+      "lastMatch": "2026-05-29T07:13:57.000Z"
+    },
+    {
+      "name": "Horse Trophy",
+      "tier": 3,
+      "leagueIds": [
+        19937
+      ],
+      "matchesIn2026": 0,
+      "firstMatch": null,
+      "lastMatch": null
+    },
+    {
+      "name": "DreamLeague Division 2 Series 5",
+      "tier": 3,
+      "leagueIds": [
+        20511
+      ],
+      "matchesIn2026": 176,
+      "firstMatch": "2026-11-07T09:59:10.000Z",
+      "lastMatch": "2026-11-20T19:15:14.000Z"
+    },
+    {
+      "name": "PREMIER SERIES 2",
+      "tier": 3,
+      "leagueIds": [
+        19635
+      ],
+      "matchesIn2026": 106,
+      "firstMatch": "2026-12-14T08:19:03.000Z",
+      "lastMatch": "2026-12-26T18:41:52.000Z"
+    },
+    {
+      "name": "EPL Masters II-IV",
+      "tier": 3,
+      "leagueIds": [
+        19944
+      ],
+      "matchesIn2026": 498,
+      "firstMatch": "2026-08-24T07:02:04.000Z",
+      "lastMatch": "2026-12-26T18:23:21.000Z"
+    },
+    {
+      "name": "Asgard Championship",
+      "tier": 3,
+      "leagueIds": [
+        20026
+      ],
+      "matchesIn2026": 32,
+      "firstMatch": "2026-07-30T09:08:48.000Z",
+      "lastMatch": "2026-08-03T18:02:58.000Z"
+    },
+    {
+      "name": "NEXUS SERIES I",
+      "tier": 3,
+      "leagueIds": [
+        20206
+      ],
+      "matchesIn2026": 27,
+      "firstMatch": "2026-09-06T17:12:10.000Z",
+      "lastMatch": "2026-09-13T01:35:19.000Z"
+    },
+    {
+      "name": "NEXUS SERIES II",
+      "tier": 3,
+      "leagueIds": [
+        20334
+      ],
+      "matchesIn2026": 37,
+      "firstMatch": "2026-10-10T20:04:34.000Z",
+      "lastMatch": "2026-10-21T23:25:31.000Z"
+    },
+    {
+      "name": "WINLINE Star Series Season 4",
+      "tier": 3,
+      "leagueIds": [
+        20159
+      ],
+      "matchesIn2026": 27,
+      "firstMatch": "2026-09-10T12:27:38.000Z",
+      "lastMatch": "2026-09-13T18:27:46.000Z"
+    },
+    {
+      "name": "WINLINE Star Series Season 5",
+      "tier": 3,
+      "leagueIds": [
+        20680
+      ],
+      "matchesIn2026": 63,
+      "firstMatch": "2026-12-20T10:33:55.000Z",
+      "lastMatch": "2026-12-26T18:56:37.000Z"
+    },
+    {
+      "name": "1win Streamers League #1",
+      "tier": 3,
+      "leagueIds": [
+        19464
+      ],
+      "matchesIn2026": 46,
+      "firstMatch": "2026-03-16T12:06:44.000Z",
+      "lastMatch": "2026-03-22T20:32:38.000Z"
+    },
+    {
+      "name": "1win Streamers League #3",
+      "tier": 3,
+      "leagueIds": [
+        20406
+      ],
+      "matchesIn2026": 60,
+      "firstMatch": "2026-10-12T14:01:05.000Z",
+      "lastMatch": "2026-10-18T22:24:04.000Z"
+    },
+    {
+      "name": "1win Streamers League #4",
+      "tier": 3,
+      "leagueIds": [
+        20667
+      ],
+      "matchesIn2026": 46,
+      "firstMatch": "2026-12-17T13:17:57.000Z",
+      "lastMatch": "2026-12-22T18:34:39.000Z"
+    },
+    {
+      "name": "BetBoom Streamers Battle 13",
+      "tier": 3,
+      "leagueIds": [
+        19742
+      ],
+      "matchesIn2026": 58,
+      "firstMatch": "2026-05-18T14:32:04.000Z",
+      "lastMatch": "2026-05-24T22:20:24.000Z"
+    },
+    {
+      "name": "BetBoom Streamers Battle 15",
+      "tier": 3,
+      "leagueIds": [
+        20176
+      ],
+      "matchesIn2026": 70,
+      "firstMatch": "2026-09-21T13:00:25.000Z",
+      "lastMatch": "2026-10-03T19:45:22.000Z"
+    }
+  ]
+}

@@ -9,6 +9,9 @@ matches-short.json
 .env
 **/.env
 
+# Runtime bot state (optional — contains picks, not secrets)
+# telegram-picks/picks.json
+
 # Dependencies
 node_modules/
 **/node_modules/

@@ -27,19 +27,16 @@ const OPENDOTA_BASE = 'https://api.opendota.com/api';
 const ODDSPAPI_BASE = 'https://api.oddspapi.io/v4';
 // Можно временно переопределить другим ключом: ODDSPAPI_KEY=... node meta_odds.js
 const ODDSPAPI_KEY =
-  process.env.ODDSPAPI_KEY || '787ac7d0-4861-4333-9e92-6a968de18e53';
+  process.env.ODDSPAPI_KEY || '780fe6f7-6591-4bf0-a990-525844200b9e';
 
 const DOTA_SPORT_ID = 16; // esport-dota
 /**
  * Букмекеры в порядке приоритета.
  *
- * ВАЖНО: после апгрейда ключа 787ac7d0 подписка даёт доступ ровно к
- * одному слагу — 'pinnacle+30' (это Pinnacle с модифицированной маржой,
- * ОТДЕЛЬНЫЙ слаг от обычного 'pinnacle'!). Проверено через /account:
- * active-подписка этого ключа содержит bookmakers:{"pinnacle+30":...}
- * и больше ничего — ни 'pinnacle', ни '1xbet', ни 'bet365' этим ключом
- * не открыты (раньше был отдельный free-план с доступом к 348 букмекерам,
- * включая 1xbet, но после апгрейда он стал is_active:false).
+ * ВАЖНО: активная подписка этого ключа даёт доступ ровно к одному слагу —
+ * 'pinnacle+30' (Pinnacle-линия OddsPapi, ОТДЕЛЬНЫЙ слаг от обычного
+ * 'pinnacle'). Проверено через /account: bookmakers:{"pinnacle+30":...}.
+ * Обычный 'pinnacle', '1xbet' и 'bet365' этим ключом закрыты (403).
  * 'pinnacle' / '1xbet' / 'bet365' оставлены как fallback-кандидаты на
  * случай смены подписки — restricted (403) по ним просто пропускается
  * (см. fetchMergedByBookmaker), так что держать их в списке безвредно.

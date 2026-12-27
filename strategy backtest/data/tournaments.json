@@ -1,0 +1,158 @@
+{
+  "source": "opendota",
+  "start": "2026-01-01T00:00:00Z",
+  "endInclusive": "2026-04-01T23:59:59Z",
+  "tournaments": [
+    {
+      "name": "BLAST SLAM VI",
+      "liquipedia": "https://liquipedia.net/dota2/BLAST/SLAM/6",
+      "leagueIds": [
+        19099
+      ],
+      "matchesInWindow": 100,
+      "firstMatch": "2026-02-03T08:57:34.000Z",
+      "lastMatch": "2026-02-15T20:00:30.000Z"
+    },
+    {
+      "name": "DreamLeague Season 28",
+      "liquipedia": "https://liquipedia.net/dota2/DreamLeague/28",
+      "leagueIds": [
+        19269
+      ],
+      "matchesInWindow": 195,
+      "firstMatch": "2026-02-16T10:55:43.000Z",
+      "lastMatch": "2026-03-01T18:10:52.000Z"
+    },
+    {
+      "name": "PGL Wallachia Season 7",
+      "liquipedia": "https://liquipedia.net/dota2/PGL/Wallachia/7",
+      "leagueIds": [
+        19435
+      ],
+      "matchesInWindow": 124,
+      "firstMatch": "2026-03-07T08:00:32.000Z",
+      "lastMatch": "2026-03-15T20:24:44.000Z"
+    },
+    {
+      "name": "FISSURE Universe: Episode 8",
+      "liquipedia": "https://liquipedia.net/dota2/FISSURE/Universe/8",
+      "leagueIds": [
+        19239
+      ],
+      "matchesInWindow": 96,
+      "firstMatch": "2026-01-21T09:17:46.000Z",
+      "lastMatch": "2026-02-01T21:38:05.000Z"
+    },
+    {
+      "name": "ESL Challenger China Season 2",
+      "liquipedia": "https://liquipedia.net/dota2/ESL/Challenger_China/2",
+      "leagueIds": [
+        19130
+      ],
+      "matchesInWindow": 48,
+      "firstMatch": "2026-01-02T07:01:47.000Z",
+      "lastMatch": "2026-02-01T12:25:06.000Z"
+    },
+    {
+      "name": "DreamLeague Division 2 Season 3",
+      "liquipedia": "https://liquipedia.net/dota2/DreamLeague/Division_2/3",
+      "leagueIds": [
+        19290
+      ],
+      "matchesInWindow": 89,
+      "firstMatch": "2026-02-04T11:57:59.000Z",
+      "lastMatch": "2026-02-12T19:59:34.000Z"
+    },
+    {
+      "name": "Asia Pacific Predator League 2026",
+      "liquipedia": "https://liquipedia.net/dota2/Predator_League/2026/Asia_Pacific",
+      "leagueIds": [
+        18999
+      ],
+      "matchesInWindow": 27,
+      "firstMatch": "2026-01-06T12:23:14.000Z",
+      "lastMatch": "2026-01-11T13:54:12.000Z"
+    },
+    {
+      "name": "EPL Championship Season 1",
+      "liquipedia": "https://liquipedia.net/dota2/EPL/Championship/1",
+      "leagueIds": [
+        18941
+      ],
+      "matchesInWindow": 70,
+      "firstMatch": "2026-01-09T13:05:50.000Z",
+      "lastMatch": "2026-01-28T23:11:28.000Z"
+    },
+    {
+      "name": "CCT Season 2: South America Series 2",
+      "liquipedia": "https://liquipedia.net/dota2/CCT/Season_2/South_America/2",
+      "leagueIds": [
+        19147
+      ],
+      "matchesInWindow": 53,
+      "firstMatch": "2026-01-21T13:43:21.000Z",
+      "lastMatch": "2026-01-31T19:40:17.000Z"
+    },
+    {
+      "name": "European Pro League Season 34",
+      "liquipedia": "https://liquipedia.net/dota2/European_Pro_League/34",
+      "leagueIds": [
+        18866
+      ],
+      "matchesInWindow": 106,
+      "firstMatch": "2026-01-31T13:06:09.000Z",
+      "lastMatch": "2026-02-17T21:24:27.000Z"
+    },
+    {
+      "name": "CCT Season 2 Series 7",
+      "liquipedia": "https://liquipedia.net/dota2/CCT/Season_2/Europe/7",
+      "leagueIds": [
+        19322
+      ],
+      "matchesInWindow": 57,
+      "firstMatch": "2026-02-12T09:29:00.000Z",
+      "lastMatch": "2026-02-20T15:30:02.000Z"
+    },
+    {
+      "name": "EPL World Series: Southeast Asia Season 12",
+      "liquipedia": "https://liquipedia.net/dota2/EPL/World_Series/Southeast_Asia/12",
+      "leagueIds": [
+        18865
+      ],
+      "matchesInWindow": 67,
+      "firstMatch": "2026-02-02T04:02:22.000Z",
+      "lastMatch": "2026-02-21T10:30:00.000Z"
+    },
+    {
+      "name": "EPL Championship Season 2",
+      "liquipedia": "https://liquipedia.net/dota2/EPL/Championship/2",
+      "leagueIds": [
+        18941
+      ],
+      "matchesInWindow": 65,
+      "firstMatch": "2026-02-19T13:01:19.000Z",
+      "lastMatch": "2026-02-28T19:10:53.000Z"
+    },
+    {
+      "name": "Lunar Snake Trophy 6",
+      "liquipedia": "https://liquipedia.net/dota2/Cringe_Station/Lunar_Snake_Trophy/6",
+      "leagueIds": [
+        19054,
+        19273
+      ],
+      "matchesInWindow": 69,
+      "firstMatch": "2026-02-07T03:17:21.000Z",
+      "lastMatch": "2026-03-05T11:51:58.000Z"
+    },
+    {
+      "name": "CCT Season 2: South America Series 3",
+      "liquipedia": "https://liquipedia.net/dota2/CCT/Season_2/South_America/3",
+      "leagueIds": [
+        19361
+      ],
+      "matchesInWindow": 57,
+      "firstMatch": "2026-02-28T13:08:01.000Z",
+      "lastMatch": "2026-03-08T18:17:29.000Z"
+    }
+  ]
+}

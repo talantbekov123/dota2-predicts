@@ -1,0 +1,11 @@
+{
+  "name": "telegram-picks",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Telegram bot to set Dota hero picks for the prediction pipeline",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "show": "node show_picks.js"
+  }
+}

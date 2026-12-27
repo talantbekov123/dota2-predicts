@@ -1,0 +1,29 @@
+{
+  "year": 2026,
+  "matchCount": 5657,
+  "saved": 5657,
+  "missing": 0,
+  "byTier": {
+    "1": 1909,
+    "2": 931,
+    "3": 2817
+  },
+  "tournaments": 52,
+  "tournamentsWithMatches": 51,
+  "firstMatch": "2026-01-02T07:01:47.000Z",
+  "lastMatch": "2026-12-26T18:56:37.000Z",
+  "reusedSources": [
+    "strategy backtest/data/matches",
+    "matches-cache.json"
+  ],
+  "opendotaGaps": [
+    "Horse Trophy / Lunar Horse Trophy 7-8",
+    "1xBet Choco Cup",
+    "WINLINE Star Series Season 2 and Season 3",
+    "BetBoom Streamers Battle 14",
+    "1win Streamers League #2",
+    "EPL 2026-2027 season leagues"
+  ],
+  "updatedAt": "2026-12-27T01:51:09.280Z",
+  "done": true
+}

@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-12-26T17:33:45.886Z",
+  "source": "oddspapi",
+  "bookmaker": "pinnacle+30",
+  "window": {
+    "from": "2026-01-01T00:00:00.000Z",
+    "to": "2026-04-02T00:00:00.000Z"
+  },
+  "opendotaMaps": 1223,
+  "opendotaSeries": 595,
+  "oddspapiFixturesInWindow": 697,
+  "matchedSeries": 357,
+  "seriesWithHistoricalOdds": 252,
+  "seriesWithMapOdds": 76,
+  "mapsInSeriesWithOdds": 513,
+  "byTournament": {
+    "ESL Challenger China Season 2": {
+      "series": 31,
+      "maps": 48,
+      "matchedSeries": 10,
+      "seriesWithHistoricalOdds": 3,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 7
+    },
+    "Asia Pacific Predator League 2026": {
+      "series": 24,
+      "maps": 27,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 0
+    },
+    "EPL Championship Season 1": {
+      "series": 29,
+      "maps": 70,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 0
+    },
+    "FISSURE Universe: Episode 8": {
+      "series": 40,
+      "maps": 96,
+      "matchedSeries": 40,
+      "seriesWithHistoricalOdds": 31,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 77
+    },
+    "CCT Season 2: South America Series 2": {
+      "series": 23,
+      "maps": 53,
+      "matchedSeries": 2,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 0
+    },
+    "European Pro League Season 34": {
+      "series": 44,
+      "maps": 106,
+      "matchedSeries": 39,
+      "seriesWithHistoricalOdds": 16,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 37
+    },
+    "EPL World Series: Southeast Asia Season 12": {
+      "series": 41,
+      "maps": 69,
+      "matchedSeries": 20,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 0
+    },
+    "BLAST SLAM VI": {
+      "series": 78,
+      "maps": 100,
+      "matchedSeries": 78,
+      "seriesWithHistoricalOdds": 75,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 88
+    },
+    "DreamLeague Division 2 Season 3": {
+      "series": 37,
+      "maps": 89,
+      "matchedSeries": 34,
+      "seriesWithHistoricalOdds": 27,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 67
+    },
+    "Lunar Snake Trophy 6": {
+      "series": 33,
+      "maps": 67,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 0
+    },
+    "CCT Season 2 Series 7": {
+      "series": 24,
+      "maps": 57,
+      "matchedSeries": 23,
+      "seriesWithHistoricalOdds": 12,
+      "seriesWithMapOdds": 4,
+      "mapsInSeriesWithOdds": 26
+    },
+    "DreamLeague Season 28": {
+      "series": 93,
+      "maps": 195,
+      "matchedSeries": 57,
+      "seriesWithHistoricalOdds": 47,
+      "seriesWithMapOdds": 31,
+      "mapsInSeriesWithOdds": 106
+    },
+    "EPL Championship Season 2": {
+      "series": 27,
+      "maps": 65,
+      "matchedSeries": 0,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 0
+    },
+    "CCT Season 2: South America Series 3": {
+      "series": 24,
+      "maps": 57,
+      "matchedSeries": 8,
+      "seriesWithHistoricalOdds": 0,
+      "seriesWithMapOdds": 0,
+      "mapsInSeriesWithOdds": 0
+    },
+    "PGL Wallachia Season 7": {
+      "series": 47,
+      "maps": 124,
+      "matchedSeries": 46,
+      "seriesWithHistoricalOdds": 41,
+      "seriesWithMapOdds": 41,
+      "mapsInSeriesWithOdds": 105
+    }
+  }
+}

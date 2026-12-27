@@ -1,0 +1,9 @@
+{
+  "name": "strategy-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Separate server to run and test Dota prediction strategies",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
